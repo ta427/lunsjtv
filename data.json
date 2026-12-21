@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "roomsUpdated": "14:55",
+  "roomsUpdated": "15:51",
   "newsUpdated": "08:45",
   "rooms": [
     {
@@ -49,8 +49,16 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "14:55",
+  "tickerUpdated": "15:51",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Starship-oppskyting stanset av drivstofflekkasje og vær"
+    },
+    {
+      "time": "I dag",
+      "text": "Bombegruppe rykket ut til tunnel i Bergen"
+    },
     {
       "time": "I dag",
       "text": "Rederiene betalte én milliard mer enn vedtatt"
@@ -66,10 +74,6 @@
     {
       "time": "09:02",
       "text": "Statsministeren varsler endringer i regjeringen"
-    },
-    {
-      "time": "08:37",
-      "text": "Alvorlig ulykke på Jæren – én fløyet til sykehus"
     },
     {
       "time": "08:32",
@@ -94,10 +98,6 @@
     {
       "time": "I dag",
       "text": "Frankrike tok EM-gull i kvinnehåndball – Norge ble nummer fire"
-    },
-    {
-      "time": "I dag",
-      "text": "Lastebil på tvers stenger E134 i Ullensvang"
     }
   ],
   "fagUpdated": "21.12 kl. 13:20",
@@ -145,8 +145,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "KmCoig2srYhmwB4fZ0iq+r/S/jWZnaOtevg8vu8Pop6kpDGMVN02Gg+3HkTb9/DZqgL5yJFh7ZN4vHTi4AjRXHrUNhbxA+nj8aurpx06u+4/tWWmboXfNpmCZ8ppqhmWqwGMp1XNMldL0CanMGLAMwmtFtGZJtdXXK+x/S6iPvjK1rQNCok/ha/FOmO/DRqJY68wLgj/plNGWuvxdVwAGUKWQmE3wfQOnZWslcmyn3fEbkLXRdmoY60kW6nlwpZkIbHJS4Bt0lCQY6IV4Hm7wCrCMZRxzaswtJXnePsx3PT6bFAMoz4uESRK6jADq13VCdwGZimsW3Ju/UIMYedptg==",
-    "iv": "BkPP4XmNORC2yBu2",
-    "ct": "c/7KsRNev1rq7m6Q7GreTRVUXIlUJ79VtsZxN9oEc7kp6CJNVNdLBVT//c02hxGPcsLUwVTnenJpp1B/pmWLovS30Z19Yj4x0S7uP5z8h/UcbG8w3TBs4usA6fcS6U7VHSI3SD4bePzqxl2e4kfoO9W0SbjyHc1LFUffB0a6qZzkAJ1MmQroSug1lxkDvuuBP28/SOHlRO0BcreQFYk+FnmP5ROcvusG0hllKRY="
+    "ek": "uLbN+NFPHHewRSRJf7+TvQvl90n98hZvgEpVcKpHx0eF0XlcAF9RBskkIVIt8hsktHjg9fDMH3LT/HcQ9tV/a+421GW3Wgu6wLtE1xA1ShyafiGxSo6+TEiyXnc0US+jGTgFVbKZ0PH44AwvF3Ffbo3bRljdzLHGrKHpz4uYstogfcsJnPk27USRRolXpez8KRLFR4j1sg3xGyp2fBWfFFY6F/X07r1lesk2LLJxlDbI6E9ZEf32JzE6Dq8+asjR1k+moaTXDU1Pw1wAJJaJJKTFeB1rwGGcxkIimO8m32ZWGlJyveCJawKCuDxMqSaVgwziqZI4EdZYTFmdFnwp9A==",
+    "iv": "5zSL7MDlnprUjF9X",
+    "ct": "bQr5Zp+H503utJiQqX0LSSgsYTJkpXmCNTqqGjMD7ACFaQsL0aupr+5aRame5FxY+HlhiV2XY9RyTtb2GnsPL3zqx6gCiCFuAXRLwNiZlbXFbAALC9RoP0moiUC/9elQpIZzCcqVXym8SFJU3CELVgBgZyyEz5A9vknmNDNXW+P2IVNmB96Ud3bKxEvECVzeOWdu+GpzSjR++PUMuvyCv1bu3O5bLqpo8jBGLOY="
   }
 }
