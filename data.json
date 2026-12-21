@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "roomsUpdated": "13:56",
+  "roomsUpdated": "14:55",
   "newsUpdated": "08:45",
   "rooms": [
     {
@@ -49,8 +49,20 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "13:56",
+  "tickerUpdated": "14:55",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Rederiene betalte én milliard mer enn vedtatt"
+    },
+    {
+      "time": "I dag",
+      "text": "Støre om Norges nye rolle: «Tar våre egne valg»"
+    },
+    {
+      "time": "I dag",
+      "text": "Nora Mørk tviler på nytt OL etter EM"
+    },
     {
       "time": "09:02",
       "text": "Statsministeren varsler endringer i regjeringen"
@@ -86,18 +98,6 @@
     {
       "time": "I dag",
       "text": "Lastebil på tvers stenger E134 i Ullensvang"
-    },
-    {
-      "time": "I dag",
-      "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
-    },
-    {
-      "time": "I dag",
-      "text": "Mehl uttaler seg om mulig lederkandidatur i Senterpartiet"
-    },
-    {
-      "time": "I dag",
-      "text": "Tuberville stemte mot å overstyre Trumps veto"
     }
   ],
   "fagUpdated": "21.12 kl. 13:20",
@@ -145,8 +145,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "hu9/90H3tOET4o4PTK2BYQdxoQtXG9hznCARY4ApcCpTTASABlZE+bqoZ0JrfTOLigjobZMXnJLSdrKANumQAQbGuaqkoeZe4x38oYB1H7Jj+UhgV2Nhy23pIITr26x66Gq8G8vER5ni79SFvZt6ETp0hp4XkovuaZTuzihU488iX0B7NYP7HwiAWFTv27EYS1UPYZ+dzAdnsOzAslqmscz5b+mJ0GQEaTISOkNvcvX4NdXs+pkqCbtPJYkwOZAMWSKPBJ59kr9BRz0x9IuqfvyVUbjjNyjKSUnGRaHF6cK2/oMwrekcV6g4YC3TkQZYW4+QF0R9dBtRms6S/H/Pqg==",
-    "iv": "uP/cS4zn5kuOY4m+",
-    "ct": "blXImu+M8b6dictqXxJtWJhH4Of+m+1wPMupy2/JJ2NlDlzqSAgEwwRXFwGswz5PBccBkgOpvtAWpm+7BvBE+zVzQQ6XdbvTR2EpdlHt9+hodjaZVJUG8X+oGTj5/ew6nOBdD/lzRmYl9IYvzw6u0L5dG9QbsIlTW8fg8WEE4L7TRduUDFJp2QLHTR9aScv4fu3B1pwajrluSE0MJHcGfbwFtvdxvE2TdwBxl50="
+    "ek": "KmCoig2srYhmwB4fZ0iq+r/S/jWZnaOtevg8vu8Pop6kpDGMVN02Gg+3HkTb9/DZqgL5yJFh7ZN4vHTi4AjRXHrUNhbxA+nj8aurpx06u+4/tWWmboXfNpmCZ8ppqhmWqwGMp1XNMldL0CanMGLAMwmtFtGZJtdXXK+x/S6iPvjK1rQNCok/ha/FOmO/DRqJY68wLgj/plNGWuvxdVwAGUKWQmE3wfQOnZWslcmyn3fEbkLXRdmoY60kW6nlwpZkIbHJS4Bt0lCQY6IV4Hm7wCrCMZRxzaswtJXnePsx3PT6bFAMoz4uESRK6jADq13VCdwGZimsW3Ju/UIMYedptg==",
+    "iv": "BkPP4XmNORC2yBu2",
+    "ct": "c/7KsRNev1rq7m6Q7GreTRVUXIlUJ79VtsZxN9oEc7kp6CJNVNdLBVT//c02hxGPcsLUwVTnenJpp1B/pmWLovS30Z19Yj4x0S7uP5z8h/UcbG8w3TBs4usA6fcS6U7VHSI3SD4bePzqxl2e4kfoO9W0SbjyHc1LFUffB0a6qZzkAJ1MmQroSug1lxkDvuuBP28/SOHlRO0BcreQFYk+FnmP5ROcvusG0hllKRY="
   }
 }
