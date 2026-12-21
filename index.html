@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunsjrom-TV</title>
+<meta name="claude:search" content="Infoskjerm for lunsjrommet på en TV: stor klokke og dato, status for møterommene med tidslinje for dagen, oversikt over hvem som har booket rommene i dag, dagens lunsj fra kantina en kort nyhetsoppsummering siste fagnytt fra Revisorforeningen og Regnskap Norge og en ukekalender med helligdager, regnskapsfrister og faste aktiviteter. Lys, avrundet stil i mørkegrønt og sennep.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9f0f1;--panel:#fff;--line:#dfe6e6;--ink:#000;--dim:#577671;--dark:#232f2d;--green:#35534f;--teal:#4b766f;--free:#4b766f;--busy:#9a7309;--light:#f8f8f8}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(14px,1.05vw,22px)/1.4 Roboto,system-ui,sans-serif;overflow:hidden}
+h2{font:700 1.2em/1.1 Comfortaa,sans-serif;margin:0 0 .5em;color:var(--green)}
+.top{display:flex;align-items:center;justify-content:space-between;background:var(--dark);color:#fff;padding:.6vw 2vw;border-radius:0 0 1.2vw 1.2vw;margin:0 1.2vw}
+.brand{font:700 1.7vw/1 Comfortaa,sans-serif;letter-spacing:-.02em}
+.top .sub{font:600 1.1vw Comfortaa,sans-serif;opacity:.8}
+#logo{display:flex;align-items:center;gap:1vw}
+#logo img{height:2.6vw;width:auto;display:block}
+.brand small{font:500 .9vw Roboto;opacity:.75;margin-left:.8vw;letter-spacing:0}
+.wrap{display:grid;row-gap:1vw;grid-template-columns:minmax(0,23fr) minmax(0,35fr) minmax(0,21fr) minmax(0,21fr);grid-template-rows:minmax(0,1fr) auto;gap:1.4vw;height:calc(100vh - 3.8vw - 3.2vw);padding:1vw 2vw 1vw}
+.col{display:flex;flex-direction:column;gap:1vw;overflow:hidden;min-height:0}
+.card{background:var(--panel);padding:1.1vw 1.4vw;border-radius:1.2vw}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:900px){body{overflow:auto}.wrap{grid-template-columns:1fr;height:auto}.wrap>section,.wrap>.week{grid-row:auto!important;grid-column:auto!important}.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body class="locked">
+<style>
+body.locked .wrap,body.locked .ticker,body.locked .top .sub{visibility:hidden}
+#lock{position:fixed;inset:0;display:none;place-items:center;background:var(--dark);color:#fff;z-index:10;padding:24px}
+body.locked #lock{display:grid}
+#lock form{width:min(460px,100%);display:grid;gap:14px}
+#lock h1{font:700 clamp(24px,2.2vw,40px)/1.15 Comfortaa,sans-serif;margin:0}
+#lock p{margin:0;opacity:.8}
+#lock input[type=password]{font:16px Roboto;padding:14px 16px;border-radius:12px;border:0;width:100%}
+#lock label.chk{display:flex;gap:10px;align-items:center;opacity:.9}
+#lock button{font:700 16px Comfortaa,sans-serif;padding:14px 18px;border-radius:99px;border:0;background:var(--busy);color:#fff;cursor:pointer;min-height:44px}
+#lock button:focus-visible,#lock input:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}
+#lock textarea{width:100%;height:120px;font:12px/1.3 monospace;border-radius:12px;padding:10px}
+#lock .err{color:#ffb4a8;min-height:1.4em}
+#lock img{height:64px;width:auto;justify-self:start}
+</style>
+<div id="lock"><form id="lockForm" autocomplete="off">
+  <img src="logo.png" alt="MPR Gruppen">
+  <h1 id="lockTitle">Infoskjerm</h1>
+  <p id="lockText">Skriv inn passordet for å vise skjermen.</p>
+  <input type="password" id="pw1" placeholder="Passord" autocomplete="current-password" required>
+  <input type="password" id="pw2" placeholder="Gjenta passord" autocomplete="new-password" hidden>
+  <label class="chk"><input type="checkbox" id="remember" checked> Husk på denne skjermen</label>
+  <button type="submit" id="lockBtn">Lås opp</button>
+  <div class="err" id="lockErr"></div>
+  <div id="setupOut" hidden>
+    <p>Kopier teksten under og lim den inn i chatten med Claude. Den inneholder ikke passordet.</p>
+    <textarea id="blob" readonly></textarea>
+    <button type="button" id="copyBlob">Kopier</button>
+  </div>
+</form></div>
+<header class="top"><div class="sub">Infoskjerm · St. Olavs gate</div><div class="brand" id="logo"><span>mpr gruppen<small>Regnskap · Revisjon · Rådgivning</small></span><img src="logo.png" alt="MPR Gruppen"></div></header>
+<div class="wrap">
+
+<style>
+.hero{background:var(--green);color:#fff;border-radius:1.2vw;padding:1.1vw 1.4vw;flex:none}
+#clock{font:700 4.6vw/0.95 Comfortaa,sans-serif;font-variant-numeric:tabular-nums;margin:0;letter-spacing:-.03em}
+#date{font:600 1.15vw/1.2 Comfortaa,sans-serif;margin:.5vw 0 0}
+#week{opacity:.75;margin-top:.2vw;font-size:.9em}
+.lunch .dish{font:700 1.35vw/1.2 Comfortaa,sans-serif;color:var(--dark);margin:0 0 .6vw}
+.lunch p{margin:0 0 .4vw}.lunch{min-height:0;overflow:hidden}
+.tag{display:inline-block;background:var(--bg);border-radius:99px;padding:.15em .8em;margin:.3em .3em 0 0;color:var(--green);font-size:.9em}
+.next{margin-top:.6vw;padding-top:.6vw;border-top:1px solid var(--line);color:var(--dim)}
+.next b{color:var(--ink);font-weight:600}
+</style>
+<section class="col">
+  <div class="hero">
+    <p id="clock">--:--</p>
+    <p id="date"></p>
+    <div id="week"></div>
+  </div>
+  <div class="card lunch" style="flex:1">
+    <h2>Dagens lunsj</h2>
+    <div id="lunch"><p style="color:var(--dim)">Henter meny …</p></div>
+  </div>
+</section>
+
+<style>
+.room{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.15vw 1vw;padding:.55vw 0;border-bottom:1px solid var(--line)}
+.room:last-of-type{border-bottom:0}
+.room .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:700 1.2vw/1.2 Comfortaa,sans-serif;color:var(--dark)}
+.room .until{color:var(--dim);grid-column:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.92em}
+.state{grid-row:1/3;grid-column:2;font:700 1.05vw/1 Comfortaa,sans-serif;padding:.55vw 1.1vw;border-radius:99px;color:#fff;background:#8a9a98;text-align:center;min-width:8vw}
+.state.free{background:var(--free)}.state.busy{background:var(--busy)}
+.tl{grid-column:1/3;position:relative;height:.9vw;background:#cfe0dc;border-radius:99px;margin-top:.3vw;overflow:hidden}
+.tl i{position:absolute;top:0;bottom:0;background:var(--busy)}
+.tl .past{position:absolute;top:0;bottom:0;left:0;background:rgba(255,255,255,.55)}
+.tl .now{position:absolute;top:-2px;bottom:-2px;width:3px;background:var(--dark)}
+.hours{display:flex;justify-content:space-between;color:var(--dim);font-size:.72em;grid-column:1/3;font-variant-numeric:tabular-nums}
+.agenda{flex:1;overflow:hidden;min-height:0}
+.ev{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;align-items:baseline;gap:1vw;padding:.35vw 0;border-bottom:1px solid var(--line)}
+.ev:last-child{border-bottom:0}
+.ev time{font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+.ev.done{opacity:.4}.ev.live time{color:var(--busy)}
+.ev small{color:var(--dim);text-align:right}
+.fresh{color:var(--dim);font-size:.75em;margin-top:.2vw}
+</style>
+<section class="col">
+  <div class="card">
+    <h2>Møterom</h2>
+    <div id="rooms"></div>
+    <div class="fresh" id="roomsFresh"></div>
+  </div>
+  <div class="card agenda">
+    <h2>Bookinger i dag</h2>
+    <div id="agenda"><p style="color:var(--dim)">Henter bookinger …</p></div>
+  </div>
+</section>
+
+<style>
+.news{flex:1;overflow:hidden}
+.n{padding:.6vw 0;font-size:.92em;border-bottom:1px solid var(--line)}
+.n:last-child{border-bottom:0}
+.n b{display:block;font:700 1.05vw/1.25 Comfortaa,sans-serif;color:var(--dark);margin-bottom:.3vw}
+.n span{color:#222}
+.n small{color:var(--dim);margin-left:.4em}
+</style>
+<section class="col">
+  <div class="card news">
+    <h2>Dagens nyheter</h2>
+    <div id="news"></div>
+    <div class="fresh" id="newsFresh"></div>
+  </div>
+</section>
+
+<style>
+.f{padding:.55vw 0;font-size:.92em;border-bottom:1px solid var(--line)}
+.f:last-child{border-bottom:0}
+.f .meta{display:flex;gap:.6vw;align-items:center;font-size:.8em;color:var(--dim);margin-bottom:.2vw}
+.f .src{background:var(--bg);color:var(--green);border-radius:99px;padding:.05em .7em;font-weight:500}
+.f .src.rn{background:#f3ead2;color:#7a5b07}
+.f p{margin:0;font-weight:500;color:var(--dark)}
+</style>
+<section class="col">
+  <div class="card news">
+    <h2>Fagnytt</h2>
+    <div id="fag"></div>
+    <div class="fresh" id="fagFresh"></div>
+  </div>
+</section>
+
+<style>
+.wrap>section:nth-of-type(3),.wrap>section:nth-of-type(4){grid-row:1/3}
+.week{grid-column:1/3;grid-row:2;background:var(--panel);border-radius:1.2vw;padding:.8vw 1.2vw .9vw}
+.week .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:1vw;margin-bottom:.4vw}
+.week h2{margin:0}
+.week .nextdl{color:var(--dim)}.week .nextdl b{color:#7a5b07}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.6vw}
+.day{background:var(--light);border-radius:.8vw;padding:.45vw .5vw;height:9.6vw;overflow:hidden}
+.day.today{outline:3px solid var(--green);background:#fff}
+.day.hol{background:#f6ecec}
+.day.past{opacity:.5}
+.day .d{font:700 .8em Comfortaa,sans-serif;color:var(--dark);margin-bottom:.3vw;display:flex;justify-content:space-between}
+.day .d span{color:var(--dim);font-weight:600}
+.it2{font-size:.62em;line-height:1.2;overflow-wrap:anywhere;padding:.15vw 0 .15vw .6vw;border-left:3px solid var(--teal);margin-top:.25vw}
+.it2.frist{border-color:var(--busy);font-weight:600}
+.it2.hol{border-color:#b5473a;font-weight:600;color:#8a2f25}
+.it2.ev1{border-color:#c06c84;font-weight:600}
+.it2.info{border-color:#c9d3d2;color:var(--dim)}
+.it2 small{display:block;color:var(--dim);font-weight:400}
+</style>
+<div class="week">
+  <div class="hd"><h2 id="weekTitle">Denne uken</h2><div class="nextdl" id="nextDl"></div></div>
+  <div class="days" id="days"></div>
+</div>
+
+</div>
+
+<style>
+.ticker{position:fixed;left:0;right:0;bottom:0;height:3.2vw;background:var(--dark);color:#fff;display:flex;align-items:center;overflow:hidden}
+.ticker .lbl{flex:none;height:100%;display:flex;align-items:center;padding:0 1.4vw;background:var(--busy);font:700 1.1vw Comfortaa,sans-serif;z-index:1}
+.ticker .rail{flex:1;overflow:hidden;white-space:nowrap}
+.ticker .move{display:inline-block;white-space:nowrap;animation:tick var(--dur,90s) linear infinite;font-size:1.25vw}
+.ticker .it{margin-right:3vw}
+.ticker .it b{color:#e9c46a;margin-right:.6vw;font-variant-numeric:tabular-nums}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:900px){.ticker{position:static;height:auto;padding:.6em 0}}
+</style>
+<div class="ticker"><div class="lbl">Siste fra VG</div><div class="rail"><div class="move" id="tick"></div></div></div>
+
+<script>
+{
+/* Data leses fra data.json, som oppdateres automatisk hver time på hverdager. */
+const DAY_START = 8, DAY_END = 17;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const pad = n => String(n).padStart(2, "0");
+const hm = d => pad(d.getHours()) + ":" + pad(d.getMinutes());
+const localISO = d => d.getFullYear() + "-" + pad(d.getMonth()+1) + "-" + pad(d.getDate());
+const at = t => { const [h,m] = String(t).split(":").map(Number); const d = new Date(); d.setHours(h, m||0, 0, 0); return d; };
+const TODAY = localISO(new Date());
+let DATA = null, KEYS = null, PRIV = null;
+
+/* ---------- Passord og kryptering (Web Crypto) ---------- */
+const C = crypto.subtle, te = new TextEncoder();
+const b64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const LS = "lunsjtv.pk";
+async function pwKey(pw, salt, iter){
+  const base = await C.importKey("raw", te.encode(pw), "PBKDF2", false, ["deriveKey"]);
+  return C.deriveKey({ name:"PBKDF2", salt, iterations:iter, hash:"SHA-256" }, base, { name:"AES-GCM", length:256 }, false, ["encrypt","decrypt"]);
+}
+const importPriv = raw => C.importKey("pkcs8", raw, { name:"RSA-OAEP", hash:"SHA-256" }, false, ["decrypt"]);
+async function makeKeys(pw){
+  const kp = await C.generateKey({ name:"RSA-OAEP", modulusLength:2048, publicExponent:new Uint8Array([1,0,1]), hash:"SHA-256" }, true, ["encrypt","decrypt"]);
+  const pk = await C.exportKey("pkcs8", kp.privateKey), pub = await C.exportKey("spki", kp.publicKey);
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12)), iter = 310000;
+  const wrapped = await C.encrypt({ name:"AES-GCM", iv }, await pwKey(pw, salt, iter), pk);
+  return { v:1, iter, salt:b64(salt), iv:b64(iv), wrapped:b64(wrapped), pub:b64(pub) };
+}
+async function unlock(pw){
+  const k = await pwKey(pw, unb64(KEYS.salt), KEYS.iter);
+  const pk = await C.decrypt({ name:"AES-GCM", iv:unb64(KEYS.iv) }, k, unb64(KEYS.wrapped));
+  PRIV = await importPriv(pk);
+  if ($("remember").checked) { try { localStorage.setItem(LS, JSON.stringify({ pub:KEYS.pub, pk:b64(pk) })); } catch(e){} }
+}
+async function decryptRooms(enc){
+  const raw = await C.decrypt({ name:"RSA-OAEP" }, PRIV, unb64(enc.ek));
+  const k = await C.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+  const pt = await C.decrypt({ name:"AES-GCM", iv:unb64(enc.iv) }, k, unb64(enc.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+function isoWeek(d){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y)/864e5+1)/7)}
+function tick(){
+  const d = new Date();
+  $("clock").textContent = hm(d);
+  const s = d.toLocaleDateString("nb-NO", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+  $("date").textContent = s.charAt(0).toUpperCase() + s.slice(1);
+  $("week").textContent = "Uke " + isoWeek(d);
+  if (localISO(d) !== TODAY && d.getHours() >= 5) location.reload();
+}
+
+function renderDaily(){
+  const ok = DATA && DATA.date === TODAY;
+  const L = ok ? DATA.lunch : null;
+  $("lunch").innerHTML = L && L.title
+    ? `<p class="dish">${esc(L.title)}</p><p>${esc(L.desc)}</p>${(L.allergens||[]).map(a=>`<span class="tag">${esc(a)}</span>`).join("")}`
+      + (L.tomorrow ? `<div class="next">I morgen: <b>${esc(L.tomorrow)}</b></div>` : "")
+    : `<p style="color:var(--dim)">Menyen for i dag er ikke lagt ut ennå.</p>`;
+  const N = ok ? (DATA.news||[]) : [];
+  $("news").innerHTML = N.length
+    ? N.map(n=>`<div class="n"><b>${esc(n.title)}</b><span>${esc(n.text)}</span><small>${esc(n.src)}</small></div>`).join("")
+    : `<p style="color:var(--dim)">Nyhetene for i dag er ikke oppdatert ennå.</p>`;
+  const T = ok ? (DATA.ticker||[]) : [];
+  const one = T.map(t => `<span class="it"><b>${esc(t.time)}</b>${esc(t.text)}</span>`).join("");
+  const el = $("tick");
+  if (el.dataset.k !== one) { el.dataset.k = one; el.innerHTML = one ? one + one : `<span class="it">Ingen oppdateringer ennå</span>`; el.style.setProperty("--dur", Math.max(40, T.length * 9) + "s"); }
+  const F = DATA?.fag || [];
+  $("fag").innerHTML = F.length
+    ? F.map(f=>`<div class="f"><div class="meta"><span class="src ${/regnskap/i.test(f.src)?"rn":""}">${esc(f.src)}</span>${esc(f.date)}</div><p>${esc(f.text)}</p></div>`).join("")
+    : `<p style="color:var(--dim)">Ingen fagnyheter ennå.</p>`;
+  $("fagFresh").textContent = DATA?.fagUpdated ? "Oppdatert " + esc(DATA.fagUpdated) : "";
+  $("newsFresh").textContent = ok && DATA.newsUpdated ? "Oppdatert " + esc(DATA.newsUpdated) : "";
+}
+
+function renderRooms(){
+  const now = new Date(), s = at(DAY_START+":00"), e = at(DAY_END+":00"), span = e - s;
+  const pct = d => Math.max(0, Math.min(100, (d - s) / span * 100));
+  const hours = []; for (let h = DAY_START; h <= DAY_END; h++) hours.push(`<span>${pad(h)}</span>`);
+  const ok = DATA && DATA.date === TODAY;
+  const rooms = DATA?.rooms || [];
+  $("rooms").innerHTML = rooms.map(r => {
+    const bk = ok ? (r.bookings||[]).map(b => ({ s: at(b.start), e: at(b.end), who: b.who||"" })).sort((a,b)=>a.s-b.s) : [];
+    let cls = "", label = "—", until = "Ikke oppdatert i dag";
+    if (ok) {
+      const cur = bk.find(b => b.s <= now && now < b.e), nxt = bk.find(b => b.s > now);
+      if (cur) { cls = "busy"; label = "BOOKET"; until = (cur.who ? "Booket av " + cur.who + " · " : "") + "ledig igjen kl. " + hm(cur.e); }
+      else { cls = "free"; label = "LEDIG"; until = nxt ? "Ledig til kl. " + hm(nxt.s) : "Ledig resten av dagen"; }
+    }
+    const bars = bk.map(b => `<i style="left:${pct(b.s)}%;width:${pct(b.e)-pct(b.s)}%"></i>`).join("");
+    return `<div class="room"><div class="name">${esc(r.name)}</div><div class="state ${cls}">${label}</div><div class="until">${esc(until)}</div>
+      <div class="tl">${bars}<span class="past" style="width:${pct(now)}%"></span><span class="now" style="left:${pct(now)}%"></span></div>
+      <div class="hours">${hours.join("")}</div></div>`;
+  }).join("");
+  $("roomsFresh").textContent = ok && DATA.roomsUpdated ? "Oppdatert kl. " + esc(DATA.roomsUpdated) + " · sennep = booket" : "";
+
+  const rows = ok ? rooms.flatMap(r => (r.bookings||[]).map(b => ({ room: r.name, s: at(b.start), e: at(b.end), who: b.who||"" }))).sort((a,b)=>a.s-b.s) : [];
+  $("agenda").innerHTML = rows.length ? rows.map(b => {
+    const c = b.e <= now ? "done" : (b.s <= now ? "live" : "");
+    return `<div class="ev ${c}"><time>${hm(b.s)}–${hm(b.e)}</time><div>${esc(b.room)}</div><small>${b.who ? "Booket av " + esc(b.who) : "Booket"}</small></div>`;
+  }).join("") : `<p style="color:var(--dim)">${ok ? "Ingen rom er booket i dag." : "Ikke oppdatert i dag."}</p>`;
+}
+
+async function load(){
+  try {
+    const r = await fetch("data.json", { cache: "no-store" });
+    if (r.ok) {
+      const d = await r.json();
+      if (d.roomsEnc && PRIV) { try { d.rooms = await decryptRooms(d.roomsEnc); } catch(e) { d.rooms = []; } }
+      if (d.roomsEnc && !PRIV) d.rooms = [];
+      DATA = d;
+    }
+  } catch (e) {}
+  renderDaily(); renderRooms();
+}
+/* ---------- Ukekalender ---------- */
+let RECUR = [];
+/* Faste aktiviteter og enkelthendelser hentes kryptert fra calendar.enc.json */
+let EVENTS = [];
+const ymd = d => localISO(d);
+const mk = (y,m,d) => new Date(y, m-1, d);
+const addD = (d,n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x; };
+function easter(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return mk(y,mo,da)}
+const holCache = {};
+function holidays(y){
+  if (holCache[y]) return holCache[y];
+  const E = easter(y), H = {};
+  [[mk(y,1,1),"Nyttårsdag"],[addD(E,-3),"Skjærtorsdag"],[addD(E,-2),"Langfredag"],[E,"1. påskedag"],[addD(E,1),"2. påskedag"],
+   [mk(y,5,1),"Arbeidernes dag"],[mk(y,5,17),"Grunnlovsdag"],[addD(E,39),"Kristi himmelfartsdag"],[addD(E,49),"1. pinsedag"],[addD(E,50),"2. pinsedag"],
+   [mk(y,12,25),"1. juledag"],[mk(y,12,26),"2. juledag"]].forEach(([d,n]) => { H[ymd(d)] = H[ymd(d)] ? H[ymd(d)] + " / " + n : n; });
+  return holCache[y] = H;
+}
+/* Fridager hos oss (ikke offisielle helligdager – flytter ikke offentlige frister) */
+const OWN = { "12-24":"Julaften", "12-31":"Nyttårsaften" };
+const isHol = d => !!holidays(d.getFullYear())[ymd(d)];
+const workday = d => { let x = new Date(d); while (x.getDay()===0 || x.getDay()===6 || isHol(x)) x = addD(x,1); return x; };
+function deadlines(y){
+  const L = [
+    [1,31,"Aksjonærregisteroppgaven",true],[2,10,"Mva-melding 6. termin ("+(y-1)+")",true],[3,10,"Mva-melding årstermin",true],
+    [4,10,"Mva-melding 1. termin",true],[4,30,"Skattemelding lønnstakere og pensjonister",true],[5,31,"Skattemelding næring (ENK og selskap)",true],
+    [6,10,"Mva-melding 2. termin",true],[7,31,"Årsregnskap til Regnskapsregisteret",false],[8,31,"Mva-melding 3. termin",true],
+    [10,10,"Mva-melding 4. termin",true],[12,10,"Mva-melding 5. termin",true]
+  ];
+  const MND = ["desember","januar","februar","mars","april","mai","juni","juli","august","september","oktober","november"];
+  for (let m = 1; m <= 12; m++) L.push([m,5,"A-melding for "+MND[m-1],true]);
+  L.push([2,15,"Forskuddsskatt AS, 1. termin",true],[4,15,"Forskuddsskatt AS, 2. termin",true]);
+  [3,6,9,12].forEach((m,i) => L.push([m,15,"Forskuddsskatt ENK/personlig, "+(i+1)+". termin",true]));
+  return L.map(([m,d,t,shift]) => ({ date: shift ? workday(mk(y,m,d)) : mk(y,m,d), text:t }));
+}
+function renderWeek(){
+  const now = new Date(); const t0 = mk(now.getFullYear(), now.getMonth()+1, now.getDate());
+  const mon = addD(t0, -((t0.getDay()+6)%7));
+  const ys = [mon.getFullYear(), addD(mon,6).getFullYear(), mon.getFullYear()+1];
+  const dls = [...new Set(ys)].flatMap(deadlines);
+  const names = ["Man","Tir","Ons","Tor","Fre","Lør","Søn"];
+  $("weekTitle").textContent = "Uke " + isoWeek(mon);
+  $("days").innerHTML = names.map((n,i) => {
+    const d = addD(mon,i), key = ymd(d), hol = holidays(d.getFullYear())[key] || OWN[key.slice(5)];
+    const items = [];
+    if (hol) items.push(`<div class="it2 hol">${esc(hol)}</div>`);
+    dls.filter(x => ymd(x.date) === key).forEach(x => items.push(`<div class="it2 frist">Frist: ${esc(x.text)}</div>`));
+    EVENTS.filter(e => e.date === key).forEach(e => items.push(`<div class="it2 ev1">${e.time ? esc(e.time)+" " : ""}${esc(e.text)}</div>`));
+    if (!hol) RECUR.filter(r => r.dow === d.getDay()).forEach(r => items.push(`<div class="it2">${r.time ? esc(r.time)+" " : ""}${esc(r.text)}${r.where ? `<small>${esc(r.where)}</small>` : ""}</div>`));
+    const cls = ["day", key===ymd(t0)?"today":"", hol?"hol":"", d<t0?"past":""].join(" ");
+    return `<div class="${cls}"><div class="d">${n} <span>${d.getDate()}.${d.getMonth()+1}.</span></div>${items.join("")}</div>`;
+  }).join("");
+  const nx = dls.filter(x => x.date >= t0).sort((a,b)=>a.date-b.date)[0];
+  $("nextDl").innerHTML = nx ? `Neste frist: <b>${esc(nx.text)}</b> · ${nx.date.toLocaleDateString("nb-NO",{weekday:"long",day:"numeric",month:"long"})}` : "";
+}
+
+async function loadCal(){
+  try {
+    const r = await fetch("calendar.enc.json", { cache:"no-store" });
+    if (r.ok && PRIV) { const c = await decryptRooms(await r.json()); RECUR = c.recur || []; EVENTS = c.events || []; }
+  } catch(e) {}
+  renderWeek();
+}
+function start(){
+  renderWeek(); loadCal();
+  document.body.classList.remove("locked");
+  load(); setInterval(load, 5 * 60 * 1000); setInterval(renderRooms, 30000);
+}
+tick(); setInterval(tick, 10000);
+
+(async () => {
+  try { const r = await fetch("keys.json", { cache:"no-store" }); if (r.ok) KEYS = await r.json(); } catch(e) {}
+  const form = $("lockForm"), err = $("lockErr");
+  if (!KEYS) {
+    $("lockTitle").textContent = "Velg passord for skjermen";
+    $("lockText").textContent = "Passordet blir bare i denne nettleseren. Bruk minst 10 tegn.";
+    $("pw1").autocomplete = "new-password"; $("pw2").hidden = false; $("pw2").required = true;
+    $("lockBtn").textContent = "Lag nøkkel"; $("remember").parentElement.hidden = true;
+    form.addEventListener("submit", async e => {
+      e.preventDefault(); err.textContent = "";
+      const a = $("pw1").value, b = $("pw2").value;
+      if (a.length < 10) { err.textContent = "Passordet må ha minst 10 tegn."; return; }
+      if (a !== b) { err.textContent = "Passordene er ikke like."; return; }
+      $("lockBtn").disabled = true; $("lockBtn").textContent = "Lager nøkkel …";
+      const k = await makeKeys(a);
+      $("pw1").value = $("pw2").value = "";
+      $("blob").value = JSON.stringify(k);
+      $("setupOut").hidden = false; $("lockBtn").hidden = true; $("pw1").hidden = $("pw2").hidden = true;
+      $("lockText").textContent = "Nøkkelen er laget. Husk passordet – det kan ikke hentes frem igjen.";
+    });
+    $("copyBlob").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("blob").value); $("copyBlob").textContent = "Kopiert"; } catch(e) { $("blob").select(); } });
+    return;
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(LS) || "null");
+    if (saved && saved.pub === KEYS.pub) { PRIV = await importPriv(unb64(saved.pk)); start(); return; }
+  } catch(e) {}
+  form.addEventListener("submit", async e => {
+    e.preventDefault(); err.textContent = ""; $("lockBtn").disabled = true;
+    try { await unlock($("pw1").value); $("pw1").value = ""; start(); }
+    catch(x) { err.textContent = "Feil passord."; $("pw1").select(); }
+    $("lockBtn").disabled = false;
+  });
+  $("pw1").focus();
+})();
+}
+</script>
+</body>
+</html>

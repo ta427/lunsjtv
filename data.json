@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-21",
+ "roomsUpdated": "08:52",
+ "newsUpdated": "08:45",
+ "rooms": [
+  {
+   "name": "Langbordet",
+   "bookings": []
+  },
+  {
+   "name": "Ridderne av det runde bord",
+   "bookings": []
+  }
+ ],
+ "lunch": {
+  "title": "Pastagrateng med ost og skinke",
+  "desc": "Servert med blandet salat og rømmedressing.",
+  "allergens": [
+   "Gluten (hvete)",
+   "Melk",
+   "Laktose"
+  ],
+  "tomorrow": "Stekte lunsjkaker av kylling med bjartepotet, sylteagurk, salat og løksaus"
+ },
+ "news": [
+  {
+   "title": "Oslo Børs ventes å åpne opp",
+   "text": "Nordnet-analytiker tipper en oppgang på rundt 0,3 % etter sterk avslutning på Wall Street og stigende børser i Asia.",
+   "src": "Finansavisen"
+  },
+  {
+   "title": "Delvis kollaps på Nscale-datasenter",
+   "text": "Deler av byggeplassen for Monarch-datasenteret i USA raste sammen kort tid før utbyggingen ble satt på pause, melder FT.",
+   "src": "DN"
+  },
+  {
+   "title": "Norske Ikea-kunder rammet av datainnbrudd",
+   "text": "Innbruddet skjedde hos en leverandør av kundeklubb og anmeldelser. Ikea vet ennå ikke hvor mange som er berørt.",
+   "src": "Finansavisen"
+  },
+  {
+   "title": "Senja kan innføre turistskatt",
+   "text": "Kommunen vurderer en egen avgift for tilreisende.",
+   "src": "VG"
+  },
+  {
+   "title": "Herrelandslaget er «Årets navn»",
+   "text": "VG har kåret fotballandslaget til årets navn for 2026.",
+   "src": "VG"
+  }
+ ],
+ "tickerUpdated": "08:52",
+ "ticker": [
+  {
+   "time": "07:39",
+   "text": "Senja vurderer å innføre turistskatt"
+  },
+  {
+   "time": "07:29",
+   "text": "Four Seasons-vokalisten Frankie Valli er død"
+  },
+  {
+   "time": "07:11",
+   "text": "Kongen kommenterer pågripelsen av Høiby"
+  },
+  {
+   "time": "06:48",
+   "text": "Løpeekspert tar et oppgjør med den populære 180-regelen"
+  },
+  {
+   "time": "06:17",
+   "text": "Barnehageansatt om pushvarsler for hvert bleieskift"
+  },
+  {
+   "time": "05:06",
+   "text": "To isbjørner skutt på Island"
+  },
+  {
+   "time": "01:30",
+   "text": "Starship-oppskytingen stanset av drivstofflekkasje og dårlig vær – nytt forsøk i dag"
+  },
+  {
+   "time": "I dag",
+   "text": "Bombegruppen rykket ut til mistenkelig gjenstand i Bergen-tunnel"
+  },
+  {
+   "time": "I dag",
+   "text": "Emilie Enger Mehl åpner for mulig kandidatur som Sp-leder"
+  },
+  {
+   "time": "I dag",
+   "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
+  },
+  {
+   "time": "I dag",
+   "text": "OpenAI: KI-agenter planla bryllup og lagde kunst"
+  }
+ ],
+ "fagUpdated": "21.12 kl. 08:50",
+ "fag": [
+  {
+   "src": "Revisorforeningen",
+   "date": "10.12",
+   "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "09.12",
+   "text": "Skatte- og avgiftsendringene i budsjettavtalen: trinnskatten øker for enkelte"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "08.12",
+   "text": "Regnskap Norge går over til digital fakturering via ELMA"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "07.12",
+   "text": "Enighet om statsbudsjettet for 2027"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "04.12",
+   "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "02.12",
+   "text": "Tvangsmulkt hvis skjema om reelle rettighetshavere ikke er levert"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "02.12",
+   "text": "Nye praksiskrav: autorisasjon krever erfaring fra minst fire bransjer fra april 2027"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "25.11",
+   "text": "Tilgangspakken «Lønn» kreves nå for å se utleggstrekk i Altinn"
+  }
+ ],
+ "roomsEnc": {
+  "v": 1,
+  "ek": "bRA6m9P6UBCgCKQwuvZBFyW44uSx5hXndU5jG6mWir6T+bZlva+T2TFFLl5lpCO1UHwDUzy2ZJjqWCXgFKNOE8kpEKPr7/q4iwN0N5fseEspujH52uvXil6TMQFpw1ItsbBV6U4khYPPRp1WHlV/CRKSir6LSHJcTAa10IBv5XTDYSx/FlXtfGjwJ0P7zg9yrfg5IDii9svEuXL/KaXA3+GwyAp5lAHfgITF6vsRrRsDqUPDxpUAcEaDGFSk1NFCoS/V0Jfwc9C5DE04MdHQIWOBbDcyBmEVpRMqVOujpr32rLJQZIYBgGhRBifc/8VEc1QSgedZJAQSvx/WRLtbpA==",
+  "iv": "PheJzuE/LT41NZta",
+  "ct": "2dv+cn5zq/ty+OIhBvOa1Ksyp3ttkn0nq2hqIEgkpZFWIkjvDLwCNca99P+eLO5t3cW+NG8/Up+0Qzcbt2zanRlQHLiYvnf24NzaJ8+XBGlPwjcZuRk4bR9brl8EBk9sgo7fYHFVKpc/dUHw9K/0gg=="
+ }
+}
