@@ -13,12 +13,12 @@
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(14px,1.05vw,22px)/1.4 Roboto,system-ui,sans-serif;overflow:hidden}
 h2{font:700 1.2em/1.1 Comfortaa,sans-serif;margin:0 0 .5em;color:var(--green)}
-.top{display:flex;align-items:center;justify-content:flex-start;background:var(--dark);color:#ffffff;padding:.6vw 2vw;border-radius:0 0 1.2vw 1.2vw;margin:0 1.2vw}
+.top{display:flex;align-items:center;justify-content:space-between;background:var(--dark);color:#ffffff;padding:.6vw 2vw;border-radius:0 0 1.2vw 1.2vw;margin:0 1.2vw}
 .brand{font:700 1.7vw/1 Comfortaa,sans-serif;letter-spacing:-.02em}
 .top .sub{font:600 1.1vw Comfortaa,sans-serif;opacity:.8}
 #logo{display:flex;align-items:center;gap:1vw}
 #logo img{height:2.6vw;width:auto;display:block}
-.brand small{font:500 .9vw Roboto;opacity:.75;margin-left:.8vw;letter-spacing:0}
+.top .tagline{font:500 1.1vw Roboto;opacity:.75;letter-spacing:0}
 .wrap{display:grid;row-gap:1vw;grid-template-columns:minmax(0,23fr) minmax(0,35fr) minmax(0,21fr) minmax(0,21fr);grid-template-rows:minmax(0,1fr) auto;gap:1.4vw;height:calc(100vh - 3.8vw - 3.2vw);padding:1vw 2vw 1vw}
 .col{display:flex;flex-direction:column;gap:1vw;overflow:hidden;min-height:0}
 .card{background:var(--panel);padding:1.1vw 1.4vw;border-radius:1.2vw}
@@ -57,7 +57,7 @@ body.locked #lock{display:grid}
     <button type="button" id="copyBlob">Kopier</button>
   </div>
 </form></div>
-<header class="top"><div class="brand" id="logo"><span>mpr gruppen<small>Regnskap · Revisjon · Rådgivning</small></span><img src="logo.png" alt="MPR Gruppen"></div></header>
+<header class="top"><div class="brand" id="logo"><span>mpr gruppen</span><img src="logo.png" alt="MPR Gruppen"></div><small class="tagline">Regnskap · Revisjon · Rådgivning</small></header>
 <div class="wrap">
 
 <style>
