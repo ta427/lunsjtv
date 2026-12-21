@@ -367,6 +367,10 @@ async function loadCal(){
     const rb = await fetch("birthdays.enc.json", { cache:"no-store" });
     if (rb.ok && PRIV) { const c = await decryptRooms(await rb.json()); BDAYS = c.birthdays || []; }
   } catch(e) {}
+  try {
+    const re = await fetch("events.enc.json", { cache:"no-store" });
+    if (re.ok && PRIV) { const c = await decryptRooms(await re.json()); EVENTS = EVENTS.concat(c.events || []); }
+  } catch(e) {}
   renderWeek();
 }
 function start(){
