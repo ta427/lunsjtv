@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "roomsUpdated": "10:22",
+ "roomsUpdated": "11:03",
  "newsUpdated": "08:45",
  "rooms": [
   {
@@ -49,7 +49,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:22",
+ "tickerUpdated": "11:03",
  "ticker": [
   {
    "time": "09:02",
@@ -90,6 +90,14 @@
   {
    "time": "I dag",
    "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
+  },
+  {
+   "time": "I dag",
+   "text": "Mehl uttaler seg om mulig lederkandidatur i Senterpartiet"
+  },
+  {
+   "time": "I dag",
+   "text": "Nora Mørk tviler på å spille et nytt OL"
   }
  ],
  "fagUpdated": "21.12 kl. 08:50",
@@ -137,8 +145,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "MHJfetOuONx3mrfq7YMlCr0RXTQPSaEXXajZdXtW8Z42feChvgHt6Rf35IIacxTdXdO0rst8Jan+1MotnKXjMSwfjiB9dXIYUcJMn7paLBnvdB4rl8LcGSBd8s2POK4sFgq3G9cXhPudJ2VLfaS6v/KTbi66KCD6mfokp1QujKHhsqm2rGKoEeqhbQ9LSK5Td/AnPgZ93daAM7sU9GGNKdznq0ThmFRL1PlvfpdEyzmNx+qS5MFUKNaLBw/hLtXPU8uRPzetJzUS7dD9gcPS7vLB0aItR8QHpEnaX07USEkgBaWyEaTZgqHuKv22+xXV7cWzAg3deGw4hjI/xYG9eg==",
-  "iv": "Elqn8F+sMTSzCWIq",
-  "ct": "LlFz5NTvNTRQJh0+G8VtxkLS/3Sn7eON6vfgEAxzYzXNWFRP9/0zPMF+GR9nHAvNY2E/1rJOQYwWwkDUuzFqkVJGAzj90jXZOUOJFLeQ93XQGJIlGfpyLxZDlVDPjTRq9zzMeFg1vrlXDgJhWQR5bA=="
+  "ek": "EEsVFyhxzBX1+/h28eJnhQScRI/922r4pZcr1k/4PckMS+YAi7BnzWOcy6ZJiPoHA7HaVB/EBJq0cZ8WhuCXcB3w9qfvfVXuFJjwC/MUzkbMrJaq/+eHvotJQOWaaPUIK/w933l4tu7RdjOEwtAiodrTrBoTToQn2o0StVyYH+6txt5cs7oxs/BZoM6MyKXZCjVQYsFP4vRjT2pBvW1Y354/j22/lQMilnhcmz80mLVTFUH9dS583wKi5B1JWRqMX5TzRESriO7DURVVZfrbO+0P0HvG2Dhew8o+OkcVtDYXrbMG+NQlKgQCZyXyYoym8S1b7kUaQI8LtWWsJ6PyNA==",
+  "iv": "AVNXlRfRRUGhbPTo",
+  "ct": "SCkXQuW6KRgOqfCDECvcij37YUthsowUip6zo3sLEorPcPV0CsxqtB780ZXpOAiETfUgUNgHBl4ptGnEREf9lLQRlOSHUH530pnT0sYNv4z2PyRcB4mwMHlYcdUoNIBoQyN9S8gQVbv0h/iuqRoOulZiGjgXxmKvFUdvElChFg99gdDzupusxc6lLiTJmPpayHETOqkR0tRmRMlQUjbeKmaCusHTjolCkhlNanU="
  }
 }
