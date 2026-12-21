@@ -8,12 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#e9f0f1;--panel:#fff;--line:#dfe6e6;--ink:#000;--dim:#577671;--dark:#232f2d;--green:#35534f;--teal:#4b766f;--free:#4b766f;--busy:#9a7309;--light:#f8f8f8}
+:root{color-scheme:light;--bg:#e9f0f1;--panel:#ffffff;--line:#dfe6e6;--ink:#000000;--dim:#5e847d;--dark:#263432;--green:#395d58;--teal:#50847c;--free:#50847c;--busy:#b18202;--light:#f8f8f8}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(14px,1.05vw,22px)/1.4 Roboto,system-ui,sans-serif;overflow:hidden}
 h2{font:700 1.2em/1.1 Comfortaa,sans-serif;margin:0 0 .5em;color:var(--green)}
-.top{display:flex;align-items:center;justify-content:space-between;background:var(--dark);color:#fff;padding:.6vw 2vw;border-radius:0 0 1.2vw 1.2vw;margin:0 1.2vw}
+.top{display:flex;align-items:center;justify-content:flex-start;background:var(--dark);color:#ffffff;padding:.6vw 2vw;border-radius:0 0 1.2vw 1.2vw;margin:0 1.2vw}
 .brand{font:700 1.7vw/1 Comfortaa,sans-serif;letter-spacing:-.02em}
 .top .sub{font:600 1.1vw Comfortaa,sans-serif;opacity:.8}
 #logo{display:flex;align-items:center;gap:1vw}
@@ -29,15 +29,15 @@ h2{font:700 1.2em/1.1 Comfortaa,sans-serif;margin:0 0 .5em;color:var(--green)}
 <body class="locked">
 <style>
 body.locked .wrap,body.locked .ticker,body.locked .top .sub{visibility:hidden}
-#lock{position:fixed;inset:0;display:none;place-items:center;background:var(--dark);color:#fff;z-index:10;padding:24px}
+#lock{position:fixed;inset:0;display:none;place-items:center;background:var(--dark);color:#ffffff;z-index:10;padding:24px}
 body.locked #lock{display:grid}
 #lock form{width:min(460px,100%);display:grid;gap:14px}
 #lock h1{font:700 clamp(24px,2.2vw,40px)/1.15 Comfortaa,sans-serif;margin:0}
 #lock p{margin:0;opacity:.8}
 #lock input[type=password]{font:16px Roboto;padding:14px 16px;border-radius:12px;border:0;width:100%}
 #lock label.chk{display:flex;gap:10px;align-items:center;opacity:.9}
-#lock button{font:700 16px Comfortaa,sans-serif;padding:14px 18px;border-radius:99px;border:0;background:var(--busy);color:#fff;cursor:pointer;min-height:44px}
-#lock button:focus-visible,#lock input:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}
+#lock button{font:700 16px Comfortaa,sans-serif;padding:14px 18px;border-radius:99px;border:0;background:var(--busy);color:#ffffff;cursor:pointer;min-height:44px}
+#lock button:focus-visible,#lock input:focus-visible{outline:3px solid #f2d282;outline-offset:2px}
 #lock textarea{width:100%;height:120px;font:12px/1.3 monospace;border-radius:12px;padding:10px}
 #lock .err{color:#ffb4a8;min-height:1.4em}
 #lock img{height:64px;width:auto;justify-self:start}
@@ -57,11 +57,11 @@ body.locked #lock{display:grid}
     <button type="button" id="copyBlob">Kopier</button>
   </div>
 </form></div>
-<header class="top"><div class="sub">Infoskjerm · St. Olavs gate</div><div class="brand" id="logo"><span>mpr gruppen<small>Regnskap · Revisjon · Rådgivning</small></span><img src="logo.png" alt="MPR Gruppen"></div></header>
+<header class="top"><div class="brand" id="logo"><span>mpr gruppen<small>Regnskap · Revisjon · Rådgivning</small></span><img src="logo.png" alt="MPR Gruppen"></div></header>
 <div class="wrap">
 
 <style>
-.hero{background:var(--green);color:#fff;border-radius:1.2vw;padding:.8vw 1.3vw;flex:none}
+.hero{background:var(--green);color:#ffffff;border-radius:1.2vw;padding:.8vw 1.3vw;flex:none}
 #clock{font:700 3.6vw/0.95 Comfortaa,sans-serif;font-variant-numeric:tabular-nums;margin:0;letter-spacing:-.03em}
 #date{font:600 1.15vw/1.2 Comfortaa,sans-serif;margin:.5vw 0 0}
 #week{opacity:.75;margin-top:.2vw;font-size:.9em}
@@ -88,9 +88,9 @@ body.locked #lock{display:grid}
 .room:last-of-type{border-bottom:0}
 .room .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:700 1.2vw/1.2 Comfortaa,sans-serif;color:var(--dark)}
 .room .until{color:var(--dim);grid-column:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.92em}
-.state{grid-row:1/3;grid-column:2;font:700 1.05vw/1 Comfortaa,sans-serif;padding:.55vw 1.1vw;border-radius:99px;color:#fff;background:#8a9a98;text-align:center;min-width:8vw}
+.state{grid-row:1/3;grid-column:2;font:700 1.05vw/1 Comfortaa,sans-serif;padding:.55vw 1.1vw;border-radius:99px;color:#ffffff;background:#99a8a6;text-align:center;min-width:8vw}
 .state.free{background:var(--free)}.state.busy{background:var(--busy)}
-.tl{grid-column:1/3;position:relative;height:.9vw;background:#cfe0dc;border-radius:99px;margin-top:.3vw;overflow:hidden}
+.tl{grid-column:1/3;position:relative;height:.9vw;background:#cee1dc;border-radius:99px;margin-top:.3vw;overflow:hidden}
 .tl i{position:absolute;top:0;bottom:0;background:var(--busy)}
 .tl .past{position:absolute;top:0;bottom:0;left:0;background:rgba(255,255,255,.55)}
 .tl .now{position:absolute;top:-2px;bottom:-2px;width:3px;background:var(--dark)}
@@ -121,7 +121,7 @@ body.locked #lock{display:grid}
 .n{padding:.6vw 0;font-size:.92em;border-bottom:1px solid var(--line)}
 .n:last-child{border-bottom:0}
 .n b{display:block;font:700 1.05vw/1.25 Comfortaa,sans-serif;color:var(--dark);margin-bottom:.3vw}
-.n span{color:#222}
+.n span{color:#252525}
 .n small{color:var(--dim);margin-left:.4em}
 </style>
 <section class="col">
@@ -137,7 +137,7 @@ body.locked #lock{display:grid}
 .f:last-child{border-bottom:0}
 .f .meta{display:flex;gap:.6vw;align-items:center;font-size:.8em;color:var(--dim);margin-bottom:.2vw}
 .f .src{background:var(--bg);color:var(--green);border-radius:99px;padding:.05em .7em;font-weight:500}
-.f .src.rn{background:#f3ead2;color:#7a5b07}
+.f .src.rn{background:#f5ebd0;color:#8d6701}
 .f p{margin:0;font-weight:500;color:var(--dark)}
 </style>
 <section class="col">
@@ -153,18 +153,18 @@ body.locked #lock{display:grid}
 .week{grid-column:1/3;grid-row:2;background:var(--panel);border-radius:1.2vw;padding:.55vw 1.1vw .65vw}
 .week .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:1vw;margin-bottom:.25vw}
 .week h2{margin:0;font-size:1em}
-.week .nextdl{color:var(--dim)}.week .nextdl b{color:#7a5b07}
+.week .nextdl{color:var(--dim)}.week .nextdl b{color:#8d6701}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.45vw}
 .day{background:var(--light);border-radius:.6vw;padding:.3vw .45vw;height:min(6.4vw,12vh);overflow:hidden}
-.day.today{outline:3px solid var(--green);background:#fff}
-.day.hol{background:#f6ecec}
+.day.today{outline:3px solid var(--green);background:#ffffff}
+.day.hol{background:#f7ebeb}
 .day.past{opacity:.5}
 .day .d{font:700 .72em Comfortaa,sans-serif;color:var(--dark);margin-bottom:.3vw;display:flex;justify-content:space-between}
 .day .d span{color:var(--dim);font-weight:600}
 .it2{font-size:.58em;line-height:1.15;overflow-wrap:anywhere;padding:.15vw 0 .15vw .6vw;border-left:3px solid var(--teal);margin-top:.25vw}
 .it2.frist{border-color:var(--busy);font-weight:600}
-.it2.hol{border-color:#b5473a;font-weight:600;color:#8a2f25}
-.it2.ev1{border-color:#c06c84;font-weight:600}
+.it2.hol{border-color:#c94c3e;font-weight:600;color:#9d2f23}
+.it2.ev1{border-color:#cd7d94;font-weight:600}
 .it2.info{border-color:#c9d3d2;color:var(--dim)}
 .it2 small{display:block;color:var(--dim);font-weight:400}
 </style>
@@ -176,12 +176,12 @@ body.locked #lock{display:grid}
 </div>
 
 <style>
-.ticker{position:fixed;left:0;right:0;bottom:0;height:3.2vw;background:var(--dark);color:#fff;display:flex;align-items:center;overflow:hidden}
+.ticker{position:fixed;left:0;right:0;bottom:0;height:3.2vw;background:var(--dark);color:#ffffff;display:flex;align-items:center;overflow:hidden}
 .ticker .lbl{flex:none;height:100%;display:flex;align-items:center;padding:0 1.4vw;background:var(--busy);font:700 1.1vw Comfortaa,sans-serif;z-index:1}
 .ticker .rail{flex:1;overflow:hidden;white-space:nowrap}
 .ticker .move{display:inline-block;white-space:nowrap;animation:tick var(--dur,90s) linear infinite;font-size:1.25vw}
 .ticker .it{margin-right:3vw}
-.ticker .it b{color:#e9c46a;margin-right:.6vw;font-variant-numeric:tabular-nums}
+.ticker .it b{color:#f2d282;margin-right:.6vw;font-variant-numeric:tabular-nums}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (max-width:900px){.ticker{position:static;height:auto;padding:.6em 0}}
 </style>
