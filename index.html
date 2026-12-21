@@ -379,6 +379,11 @@ function start(){
   load(); setInterval(load, 5 * 60 * 1000); setInterval(renderRooms, 30000);
 }
 tick(); setInterval(tick, 10000);
+// Hold skjermen våken så PC-en ikke går i hvilemodus mens siden er åpen
+let wl = null;
+async function keepAwake() { try { if ("wakeLock" in navigator && document.visibilityState === "visible" && !wl) { wl = await navigator.wakeLock.request("screen"); wl.addEventListener("release", () => { wl = null; }); } } catch(e) { wl = null; } }
+document.addEventListener("visibilitychange", keepAwake);
+keepAwake(); setInterval(keepAwake, 60000);
 
 (async () => {
   try { const r = await fetch("keys.json", { cache:"no-store" }); if (r.ok) KEYS = await r.json(); } catch(e) {}
