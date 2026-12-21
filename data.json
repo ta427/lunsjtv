@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "roomsUpdated": "15:51",
+  "roomsUpdated": "16:52",
   "newsUpdated": "08:45",
   "rooms": [
     {
@@ -49,8 +49,20 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "15:51",
+  "tickerUpdated": "16:52",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Senator Tuberville støttet Trumps veto i Senatet"
+    },
+    {
+      "time": "I dag",
+      "text": "Mehl åpner for å stille som Senterpartiets leder"
+    },
+    {
+      "time": "I dag",
+      "text": "Kjærestepar bruker feriene på maratonjakt"
+    },
     {
       "time": "I dag",
       "text": "Starship-oppskyting stanset av drivstofflekkasje og vær"
@@ -86,18 +98,6 @@
     {
       "time": "07:39",
       "text": "Senja vurderer å innføre turistskatt"
-    },
-    {
-      "time": "07:29",
-      "text": "Four Seasons-vokalisten Frankie Valli er død"
-    },
-    {
-      "time": "07:11",
-      "text": "Kongen kommenterer pågripelsen av Høiby"
-    },
-    {
-      "time": "I dag",
-      "text": "Frankrike tok EM-gull i kvinnehåndball – Norge ble nummer fire"
     }
   ],
   "fagUpdated": "21.12 kl. 13:20",
@@ -145,8 +145,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "uLbN+NFPHHewRSRJf7+TvQvl90n98hZvgEpVcKpHx0eF0XlcAF9RBskkIVIt8hsktHjg9fDMH3LT/HcQ9tV/a+421GW3Wgu6wLtE1xA1ShyafiGxSo6+TEiyXnc0US+jGTgFVbKZ0PH44AwvF3Ffbo3bRljdzLHGrKHpz4uYstogfcsJnPk27USRRolXpez8KRLFR4j1sg3xGyp2fBWfFFY6F/X07r1lesk2LLJxlDbI6E9ZEf32JzE6Dq8+asjR1k+moaTXDU1Pw1wAJJaJJKTFeB1rwGGcxkIimO8m32ZWGlJyveCJawKCuDxMqSaVgwziqZI4EdZYTFmdFnwp9A==",
-    "iv": "5zSL7MDlnprUjF9X",
-    "ct": "bQr5Zp+H503utJiQqX0LSSgsYTJkpXmCNTqqGjMD7ACFaQsL0aupr+5aRame5FxY+HlhiV2XY9RyTtb2GnsPL3zqx6gCiCFuAXRLwNiZlbXFbAALC9RoP0moiUC/9elQpIZzCcqVXym8SFJU3CELVgBgZyyEz5A9vknmNDNXW+P2IVNmB96Ud3bKxEvECVzeOWdu+GpzSjR++PUMuvyCv1bu3O5bLqpo8jBGLOY="
+    "ek": "bPqgH2FmrrYJu1qNsYrHFJaiwTeFRFMHBu4PR0yYFyaQLqrQ1njCaRFq0dNRDDFGODvSsXPQUYC0f0FfFXfevaOR8QJVzLlXScV1CpJdlp88es+HGNdt19C8Maga2BS7SvDUXJmCoDngS4SSwYaDEoSJ7+4B3LH9xLW0ZTgjckh/t/mftnkQeZJmfR4nHgXZ78OSoCGfJ05LcImuqfIhjkaLM6sYUjTFhWELcfgnG2Shl6D1FRwSoLbiEqjwHqG/nKRnhl5vdoweWsUgDwHGAh+48lE4ve3jMzk1Tj3zaBc9jiKdwXnkpQT9XbkKy4qlaCTCjHBggn8HoId4cQF9Gw==",
+    "iv": "0mCbmbvffAbHM+Us",
+    "ct": "p3Af3XmzZXBaI3UlS1K4anOd7W/Jq9bWd8HebuprmLPFRw48lBpamNkpaBSPtYNdcRwYLYuUMpyAGPNPX2GneRBcjmMK0jG9uqURmU8DVsqs87+Cx7YbHHblkiSSMRFjlRzLshnJNFM++dUeK3AUBY0aIQHKhUDsc6A4C1wx6wwIF8ABdM5u9VPa6Qyz8Pw3mn5yb6ZgNsYRocG2S4NDMLaD7OZ86DDYpJsHlFs="
   }
 }
