@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "roomsUpdated": "12:50",
+  "roomsUpdated": "13:56",
   "newsUpdated": "08:45",
   "rooms": [
     {
@@ -49,7 +49,7 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "11:03",
+  "tickerUpdated": "13:56",
   "ticker": [
     {
       "time": "09:02",
@@ -97,7 +97,7 @@
     },
     {
       "time": "I dag",
-      "text": "Nora Mørk tviler på å spille et nytt OL"
+      "text": "Tuberville stemte mot å overstyre Trumps veto"
     }
   ],
   "fagUpdated": "21.12 kl. 13:20",
@@ -145,8 +145,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "mFr3fa9WIhCbhju9egf1WJeib9proWMpUC39mq9cis+nvmReiVLII5acTDJQYpz5OVmIOrE6ZE20mJDUYBRFdbxdh4Yb/EYYAPvk4+wmqsFLeDMcJFYwJGc6lqcqnbiaFx/bu9A2VERO5I7Wrbpn7IJ956XYZgaTQKCdbqQykoZGqwvt8oKdryNVxp75QQN4B7p1zh4fUTwzJF+7GuIMYixss4Ckx+X/CEdqRSYPBX1p27rLgXOcGpXc08UDsOvIC8dHCNyN0mf2atscrivRf08R4LlB5RErAfJ3WhrAUlAkFFVUyKcK5qAnrzoh1XbdLtHIfuO6fKNY2T/BQtQRBg==",
-    "iv": "K7dQAbv1cfmVe7Gr",
-    "ct": "MIGiuhjdJSuE8acIVIb93EKgJDPjRDYnXjhC7npDgT8vJIzY8koAhb3Zku0UvH/bxVRy/uNaFT+QCHPi3U3OqaL2AFXAisZjgwYhGVXz3X3vc4fFdlhboApRJg0eqnjDfmN6kuqFe4T7IptTzj5yE5XZ1YWzjgXgIriwrgOrzghVLJWeihFapPr90iBnIz6CbYf4zVhVd0DhJDQE9uQ8wORgElG2nqL/IJ6mJns="
+    "ek": "hu9/90H3tOET4o4PTK2BYQdxoQtXG9hznCARY4ApcCpTTASABlZE+bqoZ0JrfTOLigjobZMXnJLSdrKANumQAQbGuaqkoeZe4x38oYB1H7Jj+UhgV2Nhy23pIITr26x66Gq8G8vER5ni79SFvZt6ETp0hp4XkovuaZTuzihU488iX0B7NYP7HwiAWFTv27EYS1UPYZ+dzAdnsOzAslqmscz5b+mJ0GQEaTISOkNvcvX4NdXs+pkqCbtPJYkwOZAMWSKPBJ59kr9BRz0x9IuqfvyVUbjjNyjKSUnGRaHF6cK2/oMwrekcV6g4YC3TkQZYW4+QF0R9dBtRms6S/H/Pqg==",
+    "iv": "uP/cS4zn5kuOY4m+",
+    "ct": "blXImu+M8b6dictqXxJtWJhH4Of+m+1wPMupy2/JJ2NlDlzqSAgEwwRXFwGswz5PBccBkgOpvtAWpm+7BvBE+zVzQQ6XdbvTR2EpdlHt9+hodjaZVJUG8X+oGTj5/ew6nOBdD/lzRmYl9IYvzw6u0L5dG9QbsIlTW8fg8WEE4L7TRduUDFJp2QLHTR9aScv4fu3B1pwajrluSE0MJHcGfbwFtvdxvE2TdwBxl50="
   }
 }
