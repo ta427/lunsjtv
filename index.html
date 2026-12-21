@@ -303,7 +303,7 @@ async function load(){
   renderDaily(); renderRooms();
 }
 /* ---------- Ukekalender ---------- */
-let RECUR = [];
+let RECUR = [], OVR = [];
 /* Faste aktiviteter og enkelthendelser hentes kryptert fra calendar.enc.json */
 let EVENTS = [], BDAYS = [];
 const ymd = d => localISO(d);
@@ -350,7 +350,7 @@ function renderWeek(){
     dls.filter(x => ymd(x.date) === key).forEach(x => items.push(`<div class="it2 frist">Frist: ${esc(x.text)}</div>`));
     BDAYS.filter(b => b.m === d.getMonth()+1 && b.d === d.getDate()).forEach(b => items.push(`<div class="it2 ev1">🎂 ${esc(b.name)} har bursdag</div>`));
     EVENTS.filter(e => e.date === key).forEach(e => items.push(`<div class="it2 ev1">${e.time ? esc(e.time)+" " : ""}${esc(e.text)}</div>`));
-    if (!hol) RECUR.filter(r => r.dow === d.getDay()).forEach(r => items.push(`<div class="it2">${r.time ? esc(r.time)+" " : ""}${esc(r.text)}${r.where ? `<small>${esc(r.where)}</small>` : ""}</div>`));
+    if (!hol) RECUR.filter(r => r.dow === d.getDay()).forEach(r => { const o = OVR.find(o => key >= o.from && key <= o.to && String(r.text).toLowerCase().includes(o.match)); const tm = o && o.time ? o.time : r.time; items.push(`<div class="it2${o ? " ev1" : ""}">${tm ? esc(tm)+" " : ""}${esc(r.text)}${r.where ? `<small>${esc(r.where)}</small>` : ""}</div>`); });
     const cls = ["day", key===ymd(t0)?"today":"", hol?"hol":"", d<t0?"past":""].join(" ");
     return `<div class="${cls}"><div class="d">${n} <span>${d.getDate()}.${d.getMonth()+1}.</span></div>${items.join("")}</div>`;
   }).join("");
@@ -369,7 +369,7 @@ async function loadCal(){
   } catch(e) {}
   try {
     const re = await fetch("events.enc.json", { cache:"no-store" });
-    if (re.ok && PRIV) { const c = await decryptRooms(await re.json()); EVENTS = EVENTS.concat(c.events || []); }
+    if (re.ok && PRIV) { const c = await decryptRooms(await re.json()); EVENTS = EVENTS.concat(c.events || []); OVR = c.overrides || []; }
   } catch(e) {}
   renderWeek();
 }
