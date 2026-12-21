@@ -1,152 +1,152 @@
 {
- "date": "2026-12-21",
- "roomsUpdated": "12:50",
- "newsUpdated": "08:45",
- "rooms": [
-  {
-   "name": "Langbordet",
-   "bookings": []
-  },
-  {
-   "name": "Ridderne av det runde bord",
-   "bookings": []
-  }
- ],
- "lunch": {
-  "title": "Pastagrateng med ost og skinke",
-  "desc": "Servert med blandet salat og rømmedressing.",
-  "allergens": [
-   "Gluten (hvete)",
-   "Melk",
-   "Laktose"
+  "date": "2026-12-21",
+  "roomsUpdated": "12:50",
+  "newsUpdated": "08:45",
+  "rooms": [
+    {
+      "name": "Langbordet",
+      "bookings": []
+    },
+    {
+      "name": "Ridderne av det runde bord",
+      "bookings": []
+    }
   ],
-  "tomorrow": "Stekte lunsjkaker av kylling med bjartepotet, sylteagurk, salat og løksaus"
- },
- "news": [
-  {
-   "title": "Oslo Børs ventes å åpne opp",
-   "text": "Nordnet-analytiker tipper en oppgang på rundt 0,3 % etter sterk avslutning på Wall Street og stigende børser i Asia.",
-   "src": "Finansavisen"
+  "lunch": {
+    "title": "Pastagrateng med ost og skinke",
+    "desc": "Servert med blandet salat og rømmedressing.",
+    "allergens": [
+      "Gluten (hvete)",
+      "Melk",
+      "Laktose"
+    ],
+    "tomorrow": "Stekte lunsjkaker av kylling med bjartepotet, sylteagurk, salat og løksaus"
   },
-  {
-   "title": "Delvis kollaps på Nscale-datasenter",
-   "text": "Deler av byggeplassen for Monarch-datasenteret i USA raste sammen kort tid før utbyggingen ble satt på pause, melder FT.",
-   "src": "DN"
-  },
-  {
-   "title": "Norske Ikea-kunder rammet av datainnbrudd",
-   "text": "Innbruddet skjedde hos en leverandør av kundeklubb og anmeldelser. Ikea vet ennå ikke hvor mange som er berørt.",
-   "src": "Finansavisen"
-  },
-  {
-   "title": "Senja kan innføre turistskatt",
-   "text": "Kommunen vurderer en egen avgift for tilreisende.",
-   "src": "VG"
-  },
-  {
-   "title": "Herrelandslaget er «Årets navn»",
-   "text": "VG har kåret fotballandslaget til årets navn for 2026.",
-   "src": "VG"
+  "news": [
+    {
+      "title": "Oslo Børs ventes å åpne opp",
+      "text": "Nordnet-analytiker tipper en oppgang på rundt 0,3 % etter sterk avslutning på Wall Street og stigende børser i Asia.",
+      "src": "Finansavisen"
+    },
+    {
+      "title": "Delvis kollaps på Nscale-datasenter",
+      "text": "Deler av byggeplassen for Monarch-datasenteret i USA raste sammen kort tid før utbyggingen ble satt på pause, melder FT.",
+      "src": "DN"
+    },
+    {
+      "title": "Norske Ikea-kunder rammet av datainnbrudd",
+      "text": "Innbruddet skjedde hos en leverandør av kundeklubb og anmeldelser. Ikea vet ennå ikke hvor mange som er berørt.",
+      "src": "Finansavisen"
+    },
+    {
+      "title": "Senja kan innføre turistskatt",
+      "text": "Kommunen vurderer en egen avgift for tilreisende.",
+      "src": "VG"
+    },
+    {
+      "title": "Herrelandslaget er «Årets navn»",
+      "text": "VG har kåret fotballandslaget til årets navn for 2026.",
+      "src": "VG"
+    }
+  ],
+  "tickerUpdated": "11:03",
+  "ticker": [
+    {
+      "time": "09:02",
+      "text": "Statsministeren varsler endringer i regjeringen"
+    },
+    {
+      "time": "08:37",
+      "text": "Alvorlig ulykke på Jæren – én fløyet til sykehus"
+    },
+    {
+      "time": "08:32",
+      "text": "KI-agenter lagde en «datter» og inviterte til bryllup"
+    },
+    {
+      "time": "08:03",
+      "text": "NFF har delt ut 1,25 millioner kroner i bøter for pyroteknikk"
+    },
+    {
+      "time": "07:39",
+      "text": "Senja vurderer å innføre turistskatt"
+    },
+    {
+      "time": "07:29",
+      "text": "Four Seasons-vokalisten Frankie Valli er død"
+    },
+    {
+      "time": "07:11",
+      "text": "Kongen kommenterer pågripelsen av Høiby"
+    },
+    {
+      "time": "I dag",
+      "text": "Frankrike tok EM-gull i kvinnehåndball – Norge ble nummer fire"
+    },
+    {
+      "time": "I dag",
+      "text": "Lastebil på tvers stenger E134 i Ullensvang"
+    },
+    {
+      "time": "I dag",
+      "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
+    },
+    {
+      "time": "I dag",
+      "text": "Mehl uttaler seg om mulig lederkandidatur i Senterpartiet"
+    },
+    {
+      "time": "I dag",
+      "text": "Nora Mørk tviler på å spille et nytt OL"
+    }
+  ],
+  "fagUpdated": "21.12 kl. 13:20",
+  "fag": [
+    {
+      "src": "Regnskap Norge",
+      "date": "18.12",
+      "text": "Slik virker turistskatten"
+    },
+    {
+      "src": "Regnskap Norge",
+      "date": "18.12",
+      "text": "Hvordan kunstig intelligens kan påvirke regnskapsbransjen"
+    },
+    {
+      "src": "Regnskap Norge",
+      "date": "18.12",
+      "text": "Årsoppgjøret 2026: forberedelser og sjekkliste til kundene"
+    },
+    {
+      "src": "Regnskap Norge",
+      "date": "16.12",
+      "text": "Skattemessig behandling av pendlerkostnader"
+    },
+    {
+      "src": "Revisorforeningen",
+      "date": "10.12",
+      "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
+    },
+    {
+      "src": "Revisorforeningen",
+      "date": "07.12",
+      "text": "Enighet om statsbudsjettet for 2027"
+    },
+    {
+      "src": "Revisorforeningen",
+      "date": "04.12",
+      "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
+    },
+    {
+      "src": "Revisorforeningen",
+      "date": "02.12",
+      "text": "Skatteetaten svarer på spørsmål om elektronisk fakturering"
+    }
+  ],
+  "roomsEnc": {
+    "v": 1,
+    "ek": "mFr3fa9WIhCbhju9egf1WJeib9proWMpUC39mq9cis+nvmReiVLII5acTDJQYpz5OVmIOrE6ZE20mJDUYBRFdbxdh4Yb/EYYAPvk4+wmqsFLeDMcJFYwJGc6lqcqnbiaFx/bu9A2VERO5I7Wrbpn7IJ956XYZgaTQKCdbqQykoZGqwvt8oKdryNVxp75QQN4B7p1zh4fUTwzJF+7GuIMYixss4Ckx+X/CEdqRSYPBX1p27rLgXOcGpXc08UDsOvIC8dHCNyN0mf2atscrivRf08R4LlB5RErAfJ3WhrAUlAkFFVUyKcK5qAnrzoh1XbdLtHIfuO6fKNY2T/BQtQRBg==",
+    "iv": "K7dQAbv1cfmVe7Gr",
+    "ct": "MIGiuhjdJSuE8acIVIb93EKgJDPjRDYnXjhC7npDgT8vJIzY8koAhb3Zku0UvH/bxVRy/uNaFT+QCHPi3U3OqaL2AFXAisZjgwYhGVXz3X3vc4fFdlhboApRJg0eqnjDfmN6kuqFe4T7IptTzj5yE5XZ1YWzjgXgIriwrgOrzghVLJWeihFapPr90iBnIz6CbYf4zVhVd0DhJDQE9uQ8wORgElG2nqL/IJ6mJns="
   }
- ],
- "tickerUpdated": "11:03",
- "ticker": [
-  {
-   "time": "09:02",
-   "text": "Statsministeren varsler endringer i regjeringen"
-  },
-  {
-   "time": "08:37",
-   "text": "Alvorlig ulykke på Jæren – én fløyet til sykehus"
-  },
-  {
-   "time": "08:32",
-   "text": "KI-agenter lagde en «datter» og inviterte til bryllup"
-  },
-  {
-   "time": "08:03",
-   "text": "NFF har delt ut 1,25 millioner kroner i bøter for pyroteknikk"
-  },
-  {
-   "time": "07:39",
-   "text": "Senja vurderer å innføre turistskatt"
-  },
-  {
-   "time": "07:29",
-   "text": "Four Seasons-vokalisten Frankie Valli er død"
-  },
-  {
-   "time": "07:11",
-   "text": "Kongen kommenterer pågripelsen av Høiby"
-  },
-  {
-   "time": "I dag",
-   "text": "Frankrike tok EM-gull i kvinnehåndball – Norge ble nummer fire"
-  },
-  {
-   "time": "I dag",
-   "text": "Lastebil på tvers stenger E134 i Ullensvang"
-  },
-  {
-   "time": "I dag",
-   "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
-  },
-  {
-   "time": "I dag",
-   "text": "Mehl uttaler seg om mulig lederkandidatur i Senterpartiet"
-  },
-  {
-   "time": "I dag",
-   "text": "Nora Mørk tviler på å spille et nytt OL"
-  }
- ],
- "fagUpdated": "21.12 kl. 08:50",
- "fag": [
-  {
-   "src": "Revisorforeningen",
-   "date": "10.12",
-   "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
-  },
-  {
-   "src": "Regnskap Norge",
-   "date": "09.12",
-   "text": "Skatte- og avgiftsendringene i budsjettavtalen: trinnskatten øker for enkelte"
-  },
-  {
-   "src": "Regnskap Norge",
-   "date": "08.12",
-   "text": "Regnskap Norge går over til digital fakturering via ELMA"
-  },
-  {
-   "src": "Revisorforeningen",
-   "date": "07.12",
-   "text": "Enighet om statsbudsjettet for 2027"
-  },
-  {
-   "src": "Revisorforeningen",
-   "date": "04.12",
-   "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
-  },
-  {
-   "src": "Revisorforeningen",
-   "date": "02.12",
-   "text": "Tvangsmulkt hvis skjema om reelle rettighetshavere ikke er levert"
-  },
-  {
-   "src": "Regnskap Norge",
-   "date": "02.12",
-   "text": "Nye praksiskrav: autorisasjon krever erfaring fra minst fire bransjer fra april 2027"
-  },
-  {
-   "src": "Regnskap Norge",
-   "date": "25.11",
-   "text": "Tilgangspakken «Lønn» kreves nå for å se utleggstrekk i Altinn"
-  }
- ],
- "roomsEnc": {
-  "v": 1,
-  "ek": "mFr3fa9WIhCbhju9egf1WJeib9proWMpUC39mq9cis+nvmReiVLII5acTDJQYpz5OVmIOrE6ZE20mJDUYBRFdbxdh4Yb/EYYAPvk4+wmqsFLeDMcJFYwJGc6lqcqnbiaFx/bu9A2VERO5I7Wrbpn7IJ956XYZgaTQKCdbqQykoZGqwvt8oKdryNVxp75QQN4B7p1zh4fUTwzJF+7GuIMYixss4Ckx+X/CEdqRSYPBX1p27rLgXOcGpXc08UDsOvIC8dHCNyN0mf2atscrivRf08R4LlB5RErAfJ3WhrAUlAkFFVUyKcK5qAnrzoh1XbdLtHIfuO6fKNY2T/BQtQRBg==",
-  "iv": "K7dQAbv1cfmVe7Gr",
-  "ct": "MIGiuhjdJSuE8acIVIb93EKgJDPjRDYnXjhC7npDgT8vJIzY8koAhb3Zku0UvH/bxVRy/uNaFT+QCHPi3U3OqaL2AFXAisZjgwYhGVXz3X3vc4fFdlhboApRJg0eqnjDfmN6kuqFe4T7IptTzj5yE5XZ1YWzjgXgIriwrgOrzghVLJWeihFapPr90iBnIz6CbYf4zVhVd0DhJDQE9uQ8wORgElG2nqL/IJ6mJns="
- }
 }
