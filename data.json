@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "roomsUpdated": "08:52",
+ "roomsUpdated": "10:22",
  "newsUpdated": "08:45",
  "rooms": [
   {
@@ -49,8 +49,24 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "08:52",
+ "tickerUpdated": "10:22",
  "ticker": [
+  {
+   "time": "09:02",
+   "text": "Statsministeren varsler endringer i regjeringen"
+  },
+  {
+   "time": "08:37",
+   "text": "Alvorlig ulykke på Jæren – én fløyet til sykehus"
+  },
+  {
+   "time": "08:32",
+   "text": "KI-agenter lagde en «datter» og inviterte til bryllup"
+  },
+  {
+   "time": "08:03",
+   "text": "NFF har delt ut 1,25 millioner kroner i bøter for pyroteknikk"
+  },
   {
    "time": "07:39",
    "text": "Senja vurderer å innføre turistskatt"
@@ -64,36 +80,16 @@
    "text": "Kongen kommenterer pågripelsen av Høiby"
   },
   {
-   "time": "06:48",
-   "text": "Løpeekspert tar et oppgjør med den populære 180-regelen"
-  },
-  {
-   "time": "06:17",
-   "text": "Barnehageansatt om pushvarsler for hvert bleieskift"
-  },
-  {
-   "time": "05:06",
-   "text": "To isbjørner skutt på Island"
-  },
-  {
-   "time": "01:30",
-   "text": "Starship-oppskytingen stanset av drivstofflekkasje og dårlig vær – nytt forsøk i dag"
+   "time": "I dag",
+   "text": "Frankrike tok EM-gull i kvinnehåndball – Norge ble nummer fire"
   },
   {
    "time": "I dag",
-   "text": "Bombegruppen rykket ut til mistenkelig gjenstand i Bergen-tunnel"
-  },
-  {
-   "time": "I dag",
-   "text": "Emilie Enger Mehl åpner for mulig kandidatur som Sp-leder"
+   "text": "Lastebil på tvers stenger E134 i Ullensvang"
   },
   {
    "time": "I dag",
    "text": "Fristen for Sp-fylkeslagenes innspill om ny partileder går ut"
-  },
-  {
-   "time": "I dag",
-   "text": "OpenAI: KI-agenter planla bryllup og lagde kunst"
   }
  ],
  "fagUpdated": "21.12 kl. 08:50",
@@ -141,8 +137,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "bRA6m9P6UBCgCKQwuvZBFyW44uSx5hXndU5jG6mWir6T+bZlva+T2TFFLl5lpCO1UHwDUzy2ZJjqWCXgFKNOE8kpEKPr7/q4iwN0N5fseEspujH52uvXil6TMQFpw1ItsbBV6U4khYPPRp1WHlV/CRKSir6LSHJcTAa10IBv5XTDYSx/FlXtfGjwJ0P7zg9yrfg5IDii9svEuXL/KaXA3+GwyAp5lAHfgITF6vsRrRsDqUPDxpUAcEaDGFSk1NFCoS/V0Jfwc9C5DE04MdHQIWOBbDcyBmEVpRMqVOujpr32rLJQZIYBgGhRBifc/8VEc1QSgedZJAQSvx/WRLtbpA==",
-  "iv": "PheJzuE/LT41NZta",
-  "ct": "2dv+cn5zq/ty+OIhBvOa1Ksyp3ttkn0nq2hqIEgkpZFWIkjvDLwCNca99P+eLO5t3cW+NG8/Up+0Qzcbt2zanRlQHLiYvnf24NzaJ8+XBGlPwjcZuRk4bR9brl8EBk9sgo7fYHFVKpc/dUHw9K/0gg=="
+  "ek": "MHJfetOuONx3mrfq7YMlCr0RXTQPSaEXXajZdXtW8Z42feChvgHt6Rf35IIacxTdXdO0rst8Jan+1MotnKXjMSwfjiB9dXIYUcJMn7paLBnvdB4rl8LcGSBd8s2POK4sFgq3G9cXhPudJ2VLfaS6v/KTbi66KCD6mfokp1QujKHhsqm2rGKoEeqhbQ9LSK5Td/AnPgZ93daAM7sU9GGNKdznq0ThmFRL1PlvfpdEyzmNx+qS5MFUKNaLBw/hLtXPU8uRPzetJzUS7dD9gcPS7vLB0aItR8QHpEnaX07USEkgBaWyEaTZgqHuKv22+xXV7cWzAg3deGw4hjI/xYG9eg==",
+  "iv": "Elqn8F+sMTSzCWIq",
+  "ct": "LlFz5NTvNTRQJh0+G8VtxkLS/3Sn7eON6vfgEAxzYzXNWFRP9/0zPMF+GR9nHAvNY2E/1rJOQYwWwkDUuzFqkVJGAzj90jXZOUOJFLeQ93XQGJIlGfpyLxZDlVDPjTRq9zzMeFg1vrlXDgJhWQR5bA=="
  }
 }
