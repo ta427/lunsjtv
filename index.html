@@ -306,7 +306,7 @@ async function load(){
 /* ---------- Ukekalender ---------- */
 let RECUR = [];
 /* Faste aktiviteter og enkelthendelser hentes kryptert fra calendar.enc.json */
-let EVENTS = [];
+let EVENTS = [], BDAYS = [];
 const ymd = d => localISO(d);
 const mk = (y,m,d) => new Date(y, m-1, d);
 const addD = (d,n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x; };
@@ -349,6 +349,7 @@ function renderWeek(){
     const items = [];
     if (hol) items.push(`<div class="it2 hol">${esc(hol)}</div>`);
     dls.filter(x => ymd(x.date) === key).forEach(x => items.push(`<div class="it2 frist">Frist: ${esc(x.text)}</div>`));
+    BDAYS.filter(b => b.m === d.getMonth()+1 && b.d === d.getDate()).forEach(b => items.push(`<div class="it2 ev1">🎂 ${esc(b.name)} har bursdag</div>`));
     EVENTS.filter(e => e.date === key).forEach(e => items.push(`<div class="it2 ev1">${e.time ? esc(e.time)+" " : ""}${esc(e.text)}</div>`));
     if (!hol) RECUR.filter(r => r.dow === d.getDay()).forEach(r => items.push(`<div class="it2">${r.time ? esc(r.time)+" " : ""}${esc(r.text)}${r.where ? `<small>${esc(r.where)}</small>` : ""}</div>`));
     const cls = ["day", key===ymd(t0)?"today":"", hol?"hol":"", d<t0?"past":""].join(" ");
@@ -362,6 +363,10 @@ async function loadCal(){
   try {
     const r = await fetch("calendar.enc.json", { cache:"no-store" });
     if (r.ok && PRIV) { const c = await decryptRooms(await r.json()); RECUR = c.recur || []; EVENTS = c.events || []; }
+  } catch(e) {}
+  try {
+    const rb = await fetch("birthdays.enc.json", { cache:"no-store" });
+    if (rb.ok && PRIV) { const c = await decryptRooms(await rb.json()); BDAYS = c.birthdays || []; }
   } catch(e) {}
   renderWeek();
 }
