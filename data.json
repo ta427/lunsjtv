@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "roomsUpdated": "16:52",
+  "roomsUpdated": "06:55",
   "newsUpdated": "08:45",
   "rooms": [
     {
@@ -13,14 +13,10 @@
     }
   ],
   "lunch": {
-    "title": "Pastagrateng med ost og skinke",
-    "desc": "Servert med blandet salat og rømmedressing.",
-    "allergens": [
-      "Gluten (hvete)",
-      "Melk",
-      "Laktose"
-    ],
-    "tomorrow": "Stekte lunsjkaker av kylling med bjartepotet, sylteagurk, salat og løksaus"
+    "title": "Blir en overraskelse :)",
+    "desc": "",
+    "allergens": [],
+    "tomorrow": "Blir en overraskelse :)"
   },
   "news": [
     {
@@ -145,8 +141,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "bPqgH2FmrrYJu1qNsYrHFJaiwTeFRFMHBu4PR0yYFyaQLqrQ1njCaRFq0dNRDDFGODvSsXPQUYC0f0FfFXfevaOR8QJVzLlXScV1CpJdlp88es+HGNdt19C8Maga2BS7SvDUXJmCoDngS4SSwYaDEoSJ7+4B3LH9xLW0ZTgjckh/t/mftnkQeZJmfR4nHgXZ78OSoCGfJ05LcImuqfIhjkaLM6sYUjTFhWELcfgnG2Shl6D1FRwSoLbiEqjwHqG/nKRnhl5vdoweWsUgDwHGAh+48lE4ve3jMzk1Tj3zaBc9jiKdwXnkpQT9XbkKy4qlaCTCjHBggn8HoId4cQF9Gw==",
-    "iv": "0mCbmbvffAbHM+Us",
-    "ct": "p3Af3XmzZXBaI3UlS1K4anOd7W/Jq9bWd8HebuprmLPFRw48lBpamNkpaBSPtYNdcRwYLYuUMpyAGPNPX2GneRBcjmMK0jG9uqURmU8DVsqs87+Cx7YbHHblkiSSMRFjlRzLshnJNFM++dUeK3AUBY0aIQHKhUDsc6A4C1wx6wwIF8ABdM5u9VPa6Qyz8Pw3mn5yb6ZgNsYRocG2S4NDMLaD7OZ86DDYpJsHlFs="
+    "ek": "uvpxhaciWrCtIQTsLCUxXyKe9ZHG0TaWbPqDGyn8jf+nBWamCA88y5Q5jRSnB3nAvwMdTuYTZbrsKcfk06hqJoY0TGtVnQOT5qYuou5m534nn9SOjJI061FP3mcKbl/+kRkYuGmHu88e6W6u0eBfo9hHPjYUQ33Vy6GfTHxI6nsI3v4vse1LWqL6Kdz4HQSBGSz5e/+irdxYw6sfSjIDa0W+gQSWtNh1+PlAfu5qtVBfz5dEmJOSdK80JJjnnww2zN1LbYsr78rr5nV5GsNIAFTleHL0Ybwr765Gx+hJEL0M2Q72Jzi1zYC2TzEUR1/2prjwkbcXYwKZJN2hnPDYMg==",
+    "iv": "pGJWaT21VfzyFLYY",
+    "ct": "32Gy6InSKka6vDv4VpmE27hJ+WKOHV7fEkcp7ooomHSP5+sQjxVX9WZDSAzYFQcr2Y3O7qxidvc4ZVe+kbNZjIpmSsCY7oGN+hnhflRgOrNEL4UlLAaH15edwmOFHhYi/qDWeqdYW+TtSAihW98IpA=="
   }
 }
