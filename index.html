@@ -117,9 +117,9 @@ body.locked #lock{display:grid}
 
 <style>
 .news{flex:1;overflow:hidden}
-.n{padding:.6vw 0;font-size:.92em;border-bottom:1px solid var(--line)}
+.n{padding:.4vw 0;font-size:.8em;border-bottom:1px solid var(--line)}
 .n:last-child{border-bottom:0}
-.n b{display:block;font:700 1.05vw/1.25 Comfortaa,sans-serif;color:var(--dark);margin-bottom:.3vw}
+.n b{display:block;font:700 .95vw/1.25 Comfortaa,sans-serif;color:var(--dark);margin-bottom:.2vw}
 .n span{color:#252525}
 .n small{color:var(--dim);margin-left:.4em}
 </style>
@@ -132,7 +132,7 @@ body.locked #lock{display:grid}
 </section>
 
 <style>
-.f{padding:.55vw 0;font-size:.92em;border-bottom:1px solid var(--line)}
+.f{padding:.4vw 0;font-size:.84em;border-bottom:1px solid var(--line)}
 .f:last-child{border-bottom:0}
 .f .meta{display:flex;gap:.6vw;align-items:center;font-size:.8em;color:var(--dim);margin-bottom:.2vw}
 .f .src{background:var(--bg);color:var(--green);border-radius:99px;padding:.05em .7em;font-weight:500}
@@ -148,7 +148,12 @@ body.locked #lock{display:grid}
 </section>
 
 <style>
-.wrap>section:nth-of-type(3),.wrap>section:nth-of-type(4){grid-row:1/3}
+.wrap>section:nth-of-type(1){grid-column:1;grid-row:1}.wrap>section:nth-of-type(2){grid-column:2;grid-row:1}.wrap>section:nth-of-type(3){grid-column:3;grid-row:1}.wrap>section:nth-of-type(4){grid-column:4;grid-row:1}
+.wx{grid-column:3/5;grid-row:2;background:var(--panel);border-radius:1.2vw;padding:.6vw 1.1vw .5vw;display:flex;flex-direction:column;gap:.3vw;min-height:0}
+.wx h2{margin:0;font-size:1.15vw}
+.wx img{display:block;width:100%;height:auto;max-height:13.5vw;object-fit:contain}
+.wx small{color:var(--dim);font-size:.72vw}
+@media (max-width:900px){.wx{grid-column:auto;grid-row:auto}}
 .week{grid-column:1/3;grid-row:2;background:var(--panel);border-radius:1.2vw;padding:.55vw 1.1vw .65vw}
 .week .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:1vw;margin-bottom:.25vw}
 .week h2{margin:0;font-size:1em}
@@ -167,6 +172,7 @@ body.locked #lock{display:grid}
 .it2.info{border-color:#c9d3d2;color:var(--dim)}
 .it2 small{display:block;color:var(--dim);font-weight:400}
 </style>
+<div class="wx" id="wx"><h2>Været i Oslo</h2><img id="wxImg" alt="Værvarsel for Oslo" src="https://www.yr.no/nb/innhold/1-72837/meteogram.svg"><small>Værvarsel fra Yr, levert av Meteorologisk institutt og NRK</small></div>
 <div class="week">
   <div class="hd"><h2 id="weekTitle">Denne uken</h2><div class="nextdl" id="nextDl"></div></div>
   <div class="days" id="days"></div>
@@ -384,6 +390,8 @@ let wl = null;
 async function keepAwake() { try { if ("wakeLock" in navigator && document.visibilityState === "visible" && !wl) { wl = await navigator.wakeLock.request("screen"); wl.addEventListener("release", () => { wl = null; }); } } catch(e) { wl = null; } }
 document.addEventListener("visibilitychange", keepAwake);
 keepAwake(); setInterval(keepAwake, 60000);
+// Oppdater meteogrammet hvert 30. minutt
+setInterval(() => { const i = document.getElementById("wxImg"); if (i) i.src = "https://www.yr.no/nb/innhold/1-72837/meteogram.svg?t=" + Date.now(); }, 1800000);
 
 (async () => {
   try { const r = await fetch("keys.json", { cache:"no-store" }); if (r.ok) KEYS = await r.json(); } catch(e) {}
