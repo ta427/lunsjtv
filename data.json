@@ -13,9 +13,12 @@
     }
   ],
   "lunch": {
-    "title": "Blir en overraskelse :)",
-    "desc": "",
-    "allergens": [],
+    "title": "Stekte lunsjkaker av kyllingkjøtt",
+    "desc": "Serveres med bakt potet, syltet agurk, frisk salat og løksaus.",
+    "allergens": [
+      "Melk",
+      "Laktose"
+    ],
     "tomorrow": "Blir en overraskelse :)"
   },
   "news": [
