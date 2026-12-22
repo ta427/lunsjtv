@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "roomsUpdated": "07:56",
-  "newsUpdated": "08:45",
+  "newsUpdated": "09:30",
   "rooms": [
     {
       "name": "Langbordet",
@@ -20,103 +20,87 @@
   },
   "news": [
     {
-      "title": "Oslo Børs ventes å åpne opp",
-      "text": "Nordnet-analytiker tipper en oppgang på rundt 0,3 % etter sterk avslutning på Wall Street og stigende børser i Asia.",
+      "title": "Finanskalenderen i dag",
+      "text": "Tirsdagens kalender har bedriftstillit i Danmark, forbruk og detaljhandel i Sverige og BNP-tall fra Storbritannia.",
       "src": "Finansavisen"
     },
     {
-      "title": "Delvis kollaps på Nscale-datasenter",
-      "text": "Deler av byggeplassen for Monarch-datasenteret i USA raste sammen kort tid før utbyggingen ble satt på pause, melder FT.",
-      "src": "DN"
-    },
-    {
-      "title": "Norske Ikea-kunder rammet av datainnbrudd",
-      "text": "Innbruddet skjedde hos en leverandør av kundeklubb og anmeldelser. Ikea vet ennå ikke hvor mange som er berørt.",
-      "src": "Finansavisen"
-    },
-    {
-      "title": "Senja kan innføre turistskatt",
-      "text": "Kommunen vurderer en egen avgift for tilreisende.",
+      "title": "Zaluzjnyj slutter som ambassadør",
+      "text": "Ukrainas tidligere forsvarssjef forlater ambassadørposten i Storbritannia, noe som gir spekulasjoner om en mulig kandidatur mot Zelenskyj.",
       "src": "VG"
     },
     {
-      "title": "Herrelandslaget er «Årets navn»",
-      "text": "VG har kåret fotballandslaget til årets navn for 2026.",
+      "title": "Forbud mot forhold i Senatet",
+      "text": "USAs senatorer får ikke lenger ha seksuelle forhold med ansatte etter en enstemmig regelendring.",
+      "src": "VG"
+    },
+    {
+      "title": "Annerledes jul for kongefamilien",
+      "text": "VG skriver om at julefeiringen blir en annen enn vanlig for kongefamilien i år.",
+      "src": "VG"
+    },
+    {
+      "title": "Neymar blir i Santos",
+      "text": "Brasilianeren fortsetter i Santos, og VG omtaler avgjørelsen som magi på banen.",
       "src": "VG"
     }
   ],
-  "tickerUpdated": "16:52",
+  "tickerUpdated": "09:30",
   "ticker": [
     {
-      "time": "I dag",
-      "text": "Senator Tuberville støttet Trumps veto i Senatet"
+      "time": "07:13",
+      "text": "Kongefamilien feirer en annerledes jul i år"
     },
     {
-      "time": "I dag",
-      "text": "Mehl åpner for å stille som Senterpartiets leder"
+      "time": "06:27",
+      "text": "Zaluzjnyj slutter som ambassadør i Storbritannia"
     },
     {
-      "time": "I dag",
-      "text": "Kjærestepar bruker feriene på maratonjakt"
+      "time": "05:54",
+      "text": "Aktør innrømmer ulovlig bruk av KI på pasienter"
     },
     {
-      "time": "I dag",
-      "text": "Starship-oppskyting stanset av drivstofflekkasje og vær"
+      "time": "05:39",
+      "text": "Manchester United leter etter nye redningsmenn"
     },
     {
-      "time": "I dag",
-      "text": "Bombegruppe rykket ut til tunnel i Bergen"
+      "time": "05:13",
+      "text": "Neymar blir i Santos"
     },
     {
-      "time": "I dag",
-      "text": "Rederiene betalte én milliard mer enn vedtatt"
+      "time": "03:25",
+      "text": "Kjendispastor innrømmer utroskap"
     },
     {
-      "time": "I dag",
-      "text": "Støre om Norges nye rolle: «Tar våre egne valg»"
+      "time": "02:48",
+      "text": "Politiet i Oslo stoppet beruset løkringjakt på Grünerløkka"
     },
     {
-      "time": "I dag",
-      "text": "Nora Mørk tviler på nytt OL etter EM"
-    },
-    {
-      "time": "09:02",
-      "text": "Statsministeren varsler endringer i regjeringen"
-    },
-    {
-      "time": "08:32",
-      "text": "KI-agenter lagde en «datter» og inviterte til bryllup"
-    },
-    {
-      "time": "08:03",
-      "text": "NFF har delt ut 1,25 millioner kroner i bøter for pyroteknikk"
-    },
-    {
-      "time": "07:39",
-      "text": "Senja vurderer å innføre turistskatt"
+      "time": "01:58",
+      "text": "Amerikanske senatorer får forbud mot forhold til ansatte"
     }
   ],
-  "fagUpdated": "21.12 kl. 13:20",
+  "fagUpdated": "22.12 kl. 09:30",
   "fag": [
+    {
+      "src": "Regnskap Norge",
+      "date": "21.12",
+      "text": "Regelverksendringer fra 1. januar 2027 fra Finansdepartementet"
+    },
+    {
+      "src": "Regnskap Norge",
+      "date": "21.12",
+      "text": "Er regnskapsbransjen forberedt på kvantetrusselen?"
+    },
+    {
+      "src": "Regnskap Norge",
+      "date": "21.12",
+      "text": "Aksjonærregisteroppgaven 2026: brevmal og sjekkliste"
+    },
     {
       "src": "Regnskap Norge",
       "date": "18.12",
       "text": "Slik virker turistskatten"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "18.12",
-      "text": "Hvordan kunstig intelligens kan påvirke regnskapsbransjen"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "18.12",
-      "text": "Årsoppgjøret 2026: forberedelser og sjekkliste til kundene"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "16.12",
-      "text": "Skattemessig behandling av pendlerkostnader"
     },
     {
       "src": "Revisorforeningen",
