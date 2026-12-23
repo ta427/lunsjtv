@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "roomsUpdated": "12:51",
+  "roomsUpdated": "13:52",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,7 +45,7 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "12:51",
+  "tickerUpdated": "13:52",
   "ticker": [
     {
       "time": "I dag",
@@ -66,6 +66,10 @@
     {
       "time": "I dag",
       "text": "Sverige flytter politifolk til Irak"
+    },
+    {
+      "time": "I dag",
+      "text": "Politiets bil brukt i Netflix-promo mot egne retningslinjer"
     },
     {
       "time": "07:13",
@@ -90,14 +94,6 @@
     {
       "time": "03:25",
       "text": "Kjendispastor innrømmer utroskap"
-    },
-    {
-      "time": "02:48",
-      "text": "Politiet i Oslo stoppet beruset løkringjakt på Grünerløkka"
-    },
-    {
-      "time": "01:58",
-      "text": "Amerikanske senatorer får forbud mot forhold til ansatte"
     }
   ],
   "fagUpdated": "22.12 kl. 09:30",
@@ -145,8 +141,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "e/IMX4CDQ/T+9kzd9d5yTNTw+aLYeRvKpysC6/OvM2t8/nvvclzkHAvDHwpXUJTMtPtN751X8GW7GuWRdRJB/vMHMXUKEn6ZT5uk+D1V4F0t8RNwNkogMA0YDqHXq+7YkdEcrKtSToY+6U0PgIDV+sTWK062JB1LJPt9egZKQ5i/KG8j7W+x1inPMjMexoe01nlIrk8wpWpwPl1vhsPbR2JKRfzxx6dzefQ69mPRHJsdZDOQgG0Zwm75rbTM7Swiz8YwaCweQ90oKpldwNRGGaW+P1G1L5BRMmhjjQ5pKbWoHtR/O3GP780B/ClxvOuOLMpq19g0hpjJ/GCdz0eNFQ==",
-    "iv": "DLySN4p7ykYi2MnG",
-    "ct": "uWSv01qlGXjgkEE4VBCCnXtlMrcYqXR4woBTs74gC47bbPrMHtpIkIQVSZRdve1AXkxJUPp59C4zoQQQsO0shSrfcQlSPnNM+9ZUgvNzfA+hlpJuRVLtWH0mf0ORB3ghSyrAfps/0exGdqJSGeEKog=="
+    "ek": "nlNj4vc2g/M3KqbZX3p2gBy06qVDhBWHA3Cp07Y/lNBJfy4UpIJdW6v4zTF5cA2V3vlXToxG/zZJJkktBB1Ag19ryvSzAiw+W04I8IqdtVrFXL6+9lkkWllY40YMVWml4QSxSADGzaFnXv/xQ2hiL6KZWuiSCI0D8EBesRQS2WqfZA9j/ID2vo0+e5F2lsAvKdYNfmfpk2I6wSV+JdS+O4VEcZTdmhJJzb5TSq1fZ76mapU+FRpakZ/QFsB/GaiqAbUGxMYgq6SDgq7lMgr9B0kKXo0HckpppIwMHn25h3Zzyj6P7RQZHlS+ghEcL9AIG3RDLz6I/atBAfZl6IuvLQ==",
+    "iv": "wRFs+vt7s37kxI7U",
+    "ct": "kQ8wLtR3A5X5/po/CgDDDzS/10gTAW/XVhMrqvG34jOcazLtpx4ufHSHSUzZAX5lxnAa+Jb+OwCgbARmlUHAEskS6IDedLw/1i8NpUk+0+/sBOcErsiUASybp/sVzSNvv21S4j2Lsd2uobjeaJ3+HQ=="
   }
 }
