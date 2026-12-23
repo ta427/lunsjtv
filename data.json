@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "roomsUpdated": "16:52",
+  "date": "2026-12-23",
+  "roomsUpdated": "06:55",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -13,12 +13,9 @@
     }
   ],
   "lunch": {
-    "title": "Stekte lunsjkaker av kyllingkjøtt",
-    "desc": "Serveres med bakt potet, syltet agurk, frisk salat og løksaus.",
-    "allergens": [
-      "Melk",
-      "Laktose"
-    ],
+    "title": "Kantinen er stengt",
+    "desc": "",
+    "allergens": [],
     "tomorrow": "Kantinen er stengt"
   },
   "news": [
@@ -128,8 +125,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "ScmAyO8wp1uKT8hZ3rDdvenQVsOrEp6FMsDKsIT1A2+IADstNSCD9BeJ8YHsCVySjlSiOiegFLg5+fVHA86/FrF0GTFgNQ9jaxmcfFJ/6Gr7YYNvX3SbscHgrgdeDWYqWdrcInytY/8S2MBzk2SZCe8aChTRbuYznQr45yCq1qfBVoCjh7BO1FWcqF2LCyE5tgR/RCga0wjCyk7ckqTOixRvwIYiXicgRdup/HP/bzc8QDmPfY87ZSDtMPvt9n5JQO9EV91XtwB9J9oviEmPErdR2ZXnWTtRBekaqxJrUIjLqVNyAz7vfNUEKIYUJZetnEGAdWAbgnG+mmi69Vj/pA==",
-    "iv": "a6kcHzZ2PAE26LbX",
-    "ct": "AhLe3CXrJIPZnkbvaCWci6txJrgTVNo20K9VuZayV54BENsaSA8knzO5SEeAu1qbPUs/2aLoejVrA2FQF+9zM+TdhqhoYjJO1WdKXGXYz3xPbT3/QKw5vUusvFliqM9+8ZKbB4yql8ImfGKtlZv6Udu+8iR72d4lIXFYCnHkFzakH+AF63MJMLgRRVBafGPYfqbz4iqq44WFYp8p4g=="
+    "ek": "O5mK5x25N9fJMSfUKSpB1hpaJmTJKsLLOn6WaWe0do9/lKFhfEWYG+O/vlYZoqsNhEQuioJa8hEnUp7wK3wohw3GjrWZ4sohcVoRBhu7fxRGUPXLIQ3OAXCgs38LP8R67NTMEwJXQgGOBmfnmBgtz6VDWwyvohzv5fVpybaZuuuIenxonpJltG2xQ0lXMa8TCw1OLVXcYiAxEwru5ydd/LiGRZJSXKsQPJIpFNZNf6+6wQN2UIGrzcDQZudwQQl7xBa9yc2zA0MlbbeiqH7Go4aSXT1VZSRfY5lqT3+c2RddiBocnQ3fI/a4Durz4fmfxaHXvmX+GmRsKq3S+L8i9Q==",
+    "iv": "aJ7hWoAFr+xJLQOa",
+    "ct": "stm1Qr3cmEMwXj5KiUgB/7F+K+iyxa39i9UoxF78WffC9imcT/pJ1LuspwY0G0lOBl1TR5+CycUp+BLY1PRoNcBjVMD8YqOD94H/mkd460DyUHA+GtR1a8QwBn3elq2BhfntvsCS+i27QFYLR7t/wg=="
   }
 }
