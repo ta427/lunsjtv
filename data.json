@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "roomsUpdated": "13:52",
+  "roomsUpdated": "14:55",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,8 +45,16 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "13:52",
+  "tickerUpdated": "14:55",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Filmlegenden Clint Eastwood er død, 96 år gammel"
+    },
+    {
+      "time": "I dag",
+      "text": "Over 135 kommuner fikk anonyme krav om vannverk"
+    },
     {
       "time": "I dag",
       "text": "Støre gir stort juleintervju til VG"
@@ -86,14 +94,6 @@
     {
       "time": "05:39",
       "text": "Manchester United leter etter nye redningsmenn"
-    },
-    {
-      "time": "05:13",
-      "text": "Neymar blir i Santos"
-    },
-    {
-      "time": "03:25",
-      "text": "Kjendispastor innrømmer utroskap"
     }
   ],
   "fagUpdated": "22.12 kl. 09:30",
@@ -141,8 +141,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "nlNj4vc2g/M3KqbZX3p2gBy06qVDhBWHA3Cp07Y/lNBJfy4UpIJdW6v4zTF5cA2V3vlXToxG/zZJJkktBB1Ag19ryvSzAiw+W04I8IqdtVrFXL6+9lkkWllY40YMVWml4QSxSADGzaFnXv/xQ2hiL6KZWuiSCI0D8EBesRQS2WqfZA9j/ID2vo0+e5F2lsAvKdYNfmfpk2I6wSV+JdS+O4VEcZTdmhJJzb5TSq1fZ76mapU+FRpakZ/QFsB/GaiqAbUGxMYgq6SDgq7lMgr9B0kKXo0HckpppIwMHn25h3Zzyj6P7RQZHlS+ghEcL9AIG3RDLz6I/atBAfZl6IuvLQ==",
-    "iv": "wRFs+vt7s37kxI7U",
-    "ct": "kQ8wLtR3A5X5/po/CgDDDzS/10gTAW/XVhMrqvG34jOcazLtpx4ufHSHSUzZAX5lxnAa+Jb+OwCgbARmlUHAEskS6IDedLw/1i8NpUk+0+/sBOcErsiUASybp/sVzSNvv21S4j2Lsd2uobjeaJ3+HQ=="
+    "ek": "sZ4yhctPhY4svkHJ9c8NLny/eZG8uFokBOF4LZOAhoqudvXVVX6T4kmcwrIZWsiWjzSc1J6S70ClRv3778DQV2JAb0nA+N5KHfFE5jQo15hT259+MOTAqk7h8yaon+OhPiXR6/UrV08TtNPxTTUi1h5/dS5DljlznOfSfv2nOKHbVMJ+uHGcJnpaiw00pBqZpJre+Jj5wgYTz5xAAht4PtApdbUTdJY8hEIZuREcSTfP1fPTmh66lp2PchV4g17Il9H0K6brglENSyoAa/Bz8Xm/lEGJdkH2CZ9IHloNejDZ046t8HdGodiIp9OSnTlcWYNClnQ/T9hxXCpuEHUk6Q==",
+    "iv": "fTEs968VmCxHpjYH",
+    "ct": "dpmwvPb9tHTn0yGJaYmwv2gWlzBKbt5PsDgxj8GSKuj4vwaXrCTP4/YtP3icHa+3PjX7C+zA+HhDRwSz9ZGhT4228eypHEzsE04KMT311WeWHSxNQRQpOyVS5wr1r8bhyQZhZR2FT7N4OgsTTUiAVQ=="
   }
 }
