@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "roomsUpdated": "11:52",
+  "roomsUpdated": "12:51",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,8 +45,28 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "09:30",
+  "tickerUpdated": "12:51",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Støre gir stort juleintervju til VG"
+    },
+    {
+      "time": "I dag",
+      "text": "Danmarks største dagligvarekonsern rammet av hackerangrep"
+    },
+    {
+      "time": "I dag",
+      "text": "Test: KI-vakter slapp simulerte angrep gjennom"
+    },
+    {
+      "time": "I dag",
+      "text": "Las Vegas får eget NBA-lag"
+    },
+    {
+      "time": "I dag",
+      "text": "Sverige flytter politifolk til Irak"
+    },
     {
       "time": "07:13",
       "text": "Kongefamilien feirer en annerledes jul i år"
@@ -125,8 +145,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "EgwF4XYiMJPxh6Q0F8ZvhNBuqW1wk9ZgzPDqebcy0aDylCrseqKeadx4tDzm+c/B0PvIi4fMTBikQMYZn2wZzUoyOMEy95jSbRkCpl1JeyLzn+T4PMzKMwWx9n13uYFfdg5vJ1yyZBXqZQbCLxWnwksKDDwR9bw7wXE4DQsEY1jSghX30a/rt5lzGMWnbiz50AZUiB5lDzvyffEuEds5EbarVqzI6WI6GON4iYJKobH5OvZBxRNuAEWQcUUVcGb8YM2b7bsJQLEAwpkcnIF+NMSVsG71HrX6JbcPeWFbNUAGwHuNIHzv1f1wC7TcoCz9HTf3ezcKeH6WYotYxdJqaQ==",
-    "iv": "bojs/sBy3yMDE7bc",
-    "ct": "/GT3HEqUMOq4QFzZZr/ff2OSOFziYSCD5NL3iH1+/anRTjdC/XOqHFEQ5klLs7XDG2KnyBA7rbZg/EcKUSZP5vsCzMGHzPW/Zp3ayxlGq2Uja1G/0w8wOhENMUllA0Q9CfUlGB3shU01sKqM0DT2Lg=="
+    "ek": "e/IMX4CDQ/T+9kzd9d5yTNTw+aLYeRvKpysC6/OvM2t8/nvvclzkHAvDHwpXUJTMtPtN751X8GW7GuWRdRJB/vMHMXUKEn6ZT5uk+D1V4F0t8RNwNkogMA0YDqHXq+7YkdEcrKtSToY+6U0PgIDV+sTWK062JB1LJPt9egZKQ5i/KG8j7W+x1inPMjMexoe01nlIrk8wpWpwPl1vhsPbR2JKRfzxx6dzefQ69mPRHJsdZDOQgG0Zwm75rbTM7Swiz8YwaCweQ90oKpldwNRGGaW+P1G1L5BRMmhjjQ5pKbWoHtR/O3GP780B/ClxvOuOLMpq19g0hpjJ/GCdz0eNFQ==",
+    "iv": "DLySN4p7ykYi2MnG",
+    "ct": "uWSv01qlGXjgkEE4VBCCnXtlMrcYqXR4woBTs74gC47bbPrMHtpIkIQVSZRdve1AXkxJUPp59C4zoQQQsO0shSrfcQlSPnNM+9ZUgvNzfA+hlpJuRVLtWH0mf0ORB3ghSyrAfps/0exGdqJSGeEKog=="
   }
 }
