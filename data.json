@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "roomsUpdated": "07:50",
+  "roomsUpdated": "08:50",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -125,8 +125,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "K9a5f8wSOvTajNGgnws84Als4qlMk8K/i2uTYka6bSKcbxdgFsvJgHhPBphk0loCEslwczdFZfCUoa5WfQJgte0PTNmWbtlu/x/5NGXh2BXdNih2MriXF5eRAeuAjioe4TpYMKd/SiBU4NtgGjAZuozAFvi7L3lAsnVRhCv+kENCSVCssnYhQXogrCZt+poxdYD5XUc6ZJshwKjEgwPI3lqUZcuSvKTe1+8OyHmADo4JgsyQzBGLXENU6oAzbG2hOdTDJxaN0oopLQQi+XHIyYskIoJvUVizvRJLmYJIgbxv4jTTz/1sppuFnh+4Eokn5//nyENqOLCn/eFRTIC7Aw==",
-    "iv": "MRGlDEcMmkcpCIKZ",
-    "ct": "Pl5v28g+MWB7cXh6K+oIy8mdSh3Shc3cn4HoZUqW2YV4KCDjczFDpiPPfTy00wpwRFo03mnEKpgcA+3DX6asUy1zm5eTXSH4KuNv3NobaB27o76eoPmkkyH5PhTQ9ukw4XF45Zt0WPOK7ynYyIXuww=="
+    "ek": "X6Ifdt4/yxRBcsKWgmJIp/fGksOHdWBS7z2Zdq3jt3o2r58I/8bZ13DOHi4vRhUXhPbDbfch89V6qPo0WalQdkdSFjlCZLLKn40sA28j2PnKqbIld2dBhbsPAaychqq1P6g3fyJXX3h7svV0O5pUmwWqIr6BffRB8NjNITaG0kjqB0yx27GHwN0Ec8/dgYEG2AoAHYjBKWL5esLvGpiDTI5+iBiUeToq5YIkp8zQl5UpP/wmRzu1Ll/U8dhUE5Wr1iY9Ss2liR03K4FnwAP92o7Bhvg7Zf9aZSUCaueavSvaQlutTbIdDco7RZLnkxc4HlpcJEz1WCyMhbacd//wHQ==",
+    "iv": "cPOOkYvQMW5gB7ts",
+    "ct": "tk6kBwviFY3ap4/FoH981N1fHgoeNrnofOjb38PlCawZx7B5iqksNBx5Xu1JZXQ+6E80Nqj9d6hkjadKWsuCcHdKr1K5UzWd8vSI0PSg/ymxDlI6PYHALMs48X3uMJwgy7hrWnB4NMl0F+etIe8HlQ=="
   }
 }
