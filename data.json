@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "roomsUpdated": "08:50",
+  "roomsUpdated": "09:50",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,39 +45,43 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "07:57",
+  "tickerUpdated": "09:50",
   "ticker": [
     {
       "time": "I dag",
-      "text": "Høiby får unntak fra varetekt for å feire jul hjemme"
+      "text": "Støre i juleintervju: Norge kan klare mye sammen"
     },
     {
       "time": "I dag",
-      "text": "300 evakuert fra kirke på julaften"
+      "text": "Trump venter at våpenhvilen mellom Ukraina og Russland holder"
     },
     {
       "time": "I dag",
-      "text": "Fly avbrøt avgang på Gardermoen, nødetater rykket ut"
+      "text": "Hvit jul ser ut til å bli forbeholdt nord og fjellet"
     },
     {
       "time": "I dag",
-      "text": "Barnehagestreiken trappes opp på nyåret"
+      "text": "Glatt juleutfart ventes flere steder i landet"
     },
     {
       "time": "I dag",
-      "text": "Kronprinsfamilien i tradisjonell julegudstjeneste i Uvdal"
+      "text": "Julemarked i Tromsø møter kritikk for kiloprisen"
     },
     {
       "time": "I dag",
-      "text": "Eksperter om mistanke om russiske droner: høyt spill"
+      "text": "Bruno er grisen som slipper julemiddagen"
     },
     {
       "time": "I dag",
-      "text": "Én million Coop-kunder rammet av dataangrep"
+      "text": "Gwen Stefani anklages for å ha kopiert The Waitresses"
     },
     {
       "time": "I dag",
-      "text": "Alternativ julefeiring i Oslo med god stemning"
+      "text": "Julaften kan være ekstra tung for dem som er alene"
+    },
+    {
+      "time": "I dag",
+      "text": "Slik feires julaften rundt om i verden"
     }
   ],
   "fagUpdated": "22.12 kl. 09:30",
@@ -125,8 +129,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "n3cI8OOBZ7YcXUQFFhTBF7eJFtuxXca2MBsCMLE5uAnz1lbyhFxmy42aq4iI8v4ryqfQ6gU1rdduu4x79m9S3ut0tAttGj2eoVqXWP2TJT4JmcJQ5my0bCLluxmbkPGCOA94+OcRB6124BVOh1NpffQPtkVSdXHxBz2geV9TSMLPOwocROuccVJLcJYMjYF1PVeH5iyLwqR2prheiOzmahlMK8dxSDPIdY5KRnJhgDo9fay03oTjCUOtI+M1FtgizL3CS6w5BqRh5uAYsNj65u9zhCXsSHlM2HFWznWM13f7Ri/Cy4orghwOGQxDu+Fn0lPRAiz8eq6N5k1xZ84SlA==",
-    "iv": "glKa5qXmGniXkjoj",
-    "ct": "CdWBEfPwxZn0OCf25SKePkfy/08Aef+zn3b6ruoUKplkOf2N7nEKVUV+o3LggzaMVQjKXSeQ5wytrAhMpLDA/TfnlDWj81t+z+ppAuZuBDHgvE6gbyR/JpAHsNq0DKqncMdOk7zsRjT6vfzr61ow4A=="
+    "ek": "G3YuAutpL8EZAJ8yUDEeEAxemnhTaY9Yb9T31WOIcoT06bZCx6jjMLtfWAc7nOae6cGgZiUZWGON17h0lmE9yb5QO+gdwu0g1erKGND++NfkbSXhR2BjuGaZGimTuKUMhZWneGVa8bJvc2Y0Xctv6nIte8JBcm4S97wPm4FTb9H8RX4OU7VmEsnX1vv1ACyB5CJT0eDUFTzwhny3Qv2adOd5wEXaOR7ADSl+YBozZ9KwwS10CEX8HXLfji0VbWYKbqZgVs0aqvpkddvgSUsab2+v+M6sBgS1Sw0cQ9LFa9ubhagFRh0W/etBnxbEe643uJBP/YFjzKGFaWV3rQQGVw==",
+    "iv": "cQTNH4pjUcZ5CbRx",
+    "ct": "4YdokyyC34Kt251+66eNr/NgVJZHg8K4b1SyFHrLegZDFzibCgxtNfCkfafBrSw9lP66DY8ErTNpsbIJ2hQqc3Gxrxu9399ax7CFJ3Y+cdg9eqX+eVsMwO0ModRprgPqAGknOIIC6H3lYQYfiqXbxA=="
   }
 }
