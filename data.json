@@ -1,148 +1,136 @@
 {
-  "date": "2026-12-24",
-  "roomsUpdated": "12:50",
-  "newsUpdated": "09:30",
-  "rooms": [
-    {
-      "name": "Langbordet",
-      "bookings": []
-    },
-    {
-      "name": "Ridderne av det runde bord",
-      "bookings": []
-    }
-  ],
-  "lunch": {
-    "title": "Kantinen er stengt",
-    "desc": "",
-    "allergens": [],
-    "tomorrow": "Kantinen er stengt"
+ "date": "2026-12-24",
+ "roomsUpdated": "13:50",
+ "newsUpdated": "09:30",
+ "rooms": [
+  {
+   "name": "Langbordet",
+   "bookings": []
   },
-  "news": [
-    {
-      "title": "Finanskalenderen i dag",
-      "text": "Tirsdagens kalender har bedriftstillit i Danmark, forbruk og detaljhandel i Sverige og BNP-tall fra Storbritannia.",
-      "src": "Finansavisen"
-    },
-    {
-      "title": "Zaluzjnyj slutter som ambassadør",
-      "text": "Ukrainas tidligere forsvarssjef forlater ambassadørposten i Storbritannia, noe som gir spekulasjoner om en mulig kandidatur mot Zelenskyj.",
-      "src": "VG"
-    },
-    {
-      "title": "Forbud mot forhold i Senatet",
-      "text": "USAs senatorer får ikke lenger ha seksuelle forhold med ansatte etter en enstemmig regelendring.",
-      "src": "VG"
-    },
-    {
-      "title": "Annerledes jul for kongefamilien",
-      "text": "VG skriver om at julefeiringen blir en annen enn vanlig for kongefamilien i år.",
-      "src": "VG"
-    },
-    {
-      "title": "Neymar blir i Santos",
-      "text": "Brasilianeren fortsetter i Santos, og VG omtaler avgjørelsen som magi på banen.",
-      "src": "VG"
-    }
-  ],
-  "tickerUpdated": "12:50",
-  "ticker": [
-    {
-      "time": "I dag",
-      "text": "Slovenia dropper Eurovision Song Contest 2027"
-    },
-    {
-      "time": "I dag",
-      "text": "Tiger Woods sikrer seg fortsatt tilgang til PGA-touren"
-    },
-    {
-      "time": "I dag",
-      "text": "Hva våpenhvilene i Ukraina faktisk betyr"
-    },
-    {
-      "time": "I dag",
-      "text": "Støre i juleintervju: Norge kan klare mye sammen"
-    },
-    {
-      "time": "I dag",
-      "text": "Trump venter at våpenhvilen mellom Ukraina og Russland holder"
-    },
-    {
-      "time": "I dag",
-      "text": "Hvit jul ser ut til å bli forbeholdt nord og fjellet"
-    },
-    {
-      "time": "I dag",
-      "text": "Glatt juleutfart ventes flere steder i landet"
-    },
-    {
-      "time": "I dag",
-      "text": "Julemarked i Tromsø møter kritikk for kiloprisen"
-    },
-    {
-      "time": "I dag",
-      "text": "Bruno er grisen som slipper julemiddagen"
-    },
-    {
-      "time": "I dag",
-      "text": "Gwen Stefani anklages for å ha kopiert The Waitresses"
-    },
-    {
-      "time": "I dag",
-      "text": "Julaften kan være ekstra tung for dem som er alene"
-    },
-    {
-      "time": "I dag",
-      "text": "Slik feires julaften rundt om i verden"
-    }
-  ],
-  "fagUpdated": "22.12 kl. 09:30",
-  "fag": [
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Regelverksendringer fra 1. januar 2027 fra Finansdepartementet"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Er regnskapsbransjen forberedt på kvantetrusselen?"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Aksjonærregisteroppgaven 2026: brevmal og sjekkliste"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "18.12",
-      "text": "Slik virker turistskatten"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "10.12",
-      "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "07.12",
-      "text": "Enighet om statsbudsjettet for 2027"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "04.12",
-      "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "02.12",
-      "text": "Skatteetaten svarer på spørsmål om elektronisk fakturering"
-    }
-  ],
-  "roomsEnc": {
-    "v": 1,
-    "ek": "aCJ4T2/9FnofJL/Jw4ZZYKPKAfzIZwRd8l79KjnMAE6fZM1NarPZP4HhiXagWLyBPlktGsm8u8o2ORgVlUR0C6KcBg+E9HkIjrFHD4oY+K7UtDHxjFmHAyLz6/G0De1IMf3mTySY6zm8Z/6JGDrdR26QWZ4cQmFTx95xeKZWigxovupC+oqHsu+awDb6z9JUS2jQwTbOG0+VFIObNZsXzimvOdfkEPVca3uPkHpWo3zKVnWHK/PYxGwdnKZSke97cF1JsitClV6byFLs62z1AnGpQ5mQjtQ7ph4IdVwXPVtItRMYRgEo6VC49GZcANiFlKrhe2SLL7tJS7fEVe4ddw==",
-    "iv": "5Ms6809VkkoyUNEg",
-    "ct": "XcXSZnCaHpKaw3FCZzRgK/NqbTCPunTni+r0KjP8v63ZUZIloATjkEp8VkO/yvGh9X+pbgoTxT86/xCQnSksD9c7SiKcIWct1Lvym8dNpwKrHUmMlne/YVwHIxCK2/Dd8oll2StIBOCO93wnf1ZRew=="
+  {
+   "name": "Ridderne av det runde bord",
+   "bookings": []
   }
+ ],
+ "lunch": {
+  "title": "Kantinen er stengt",
+  "desc": "",
+  "allergens": [],
+  "tomorrow": "Kantinen er stengt"
+ },
+ "news": [
+  {
+   "title": "Finanskalenderen i dag",
+   "text": "Tirsdagens kalender har bedriftstillit i Danmark, forbruk og detaljhandel i Sverige og BNP-tall fra Storbritannia.",
+   "src": "Finansavisen"
+  },
+  {
+   "title": "Zaluzjnyj slutter som ambassadør",
+   "text": "Ukrainas tidligere forsvarssjef forlater ambassadørposten i Storbritannia, noe som gir spekulasjoner om en mulig kandidatur mot Zelenskyj.",
+   "src": "VG"
+  },
+  {
+   "title": "Forbud mot forhold i Senatet",
+   "text": "USAs senatorer får ikke lenger ha seksuelle forhold med ansatte etter en enstemmig regelendring.",
+   "src": "VG"
+  },
+  {
+   "title": "Annerledes jul for kongefamilien",
+   "text": "VG skriver om at julefeiringen blir en annen enn vanlig for kongefamilien i år.",
+   "src": "VG"
+  },
+  {
+   "title": "Neymar blir i Santos",
+   "text": "Brasilianeren fortsetter i Santos, og VG omtaler avgjørelsen som magi på banen.",
+   "src": "VG"
+  }
+ ],
+ "tickerUpdated": "13:50",
+ "ticker": [
+  {
+   "time": "I dag",
+   "text": "Tottenham-spiller i strid med ledelsen, solgt til Tyrkia"
+  },
+  {
+   "time": "I dag",
+   "text": "Meta må stanse salg av smartbriller i Nederland"
+  },
+  {
+   "time": "I dag",
+   "text": "Spotify-brukere melder om driftsproblemer"
+  },
+  {
+   "time": "I dag",
+   "text": "Tiger Woods utløste klausul om fortsatt PGA-tilgang"
+  },
+  {
+   "time": "I dag",
+   "text": "Gwen Stefani anklages for å ha kopiert The Waitresses"
+  },
+  {
+   "time": "I dag",
+   "text": "Slovenia dropper Eurovision Song Contest 2027"
+  },
+  {
+   "time": "I dag",
+   "text": "Tog sporet av i Tokyo"
+  },
+  {
+   "time": "I dag",
+   "text": "Slaktegrisen Bruno skal ikke spises til jul"
+  },
+  {
+   "time": "I dag",
+   "text": "Politiet oppdaterer om damplekkasje i Oslo"
+  }
+ ],
+ "fagUpdated": "22.12 kl. 09:30",
+ "fag": [
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Regelverksendringer fra 1. januar 2027 fra Finansdepartementet"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Er regnskapsbransjen forberedt på kvantetrusselen?"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Aksjonærregisteroppgaven 2026: brevmal og sjekkliste"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "18.12",
+   "text": "Slik virker turistskatten"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "10.12",
+   "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "07.12",
+   "text": "Enighet om statsbudsjettet for 2027"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "04.12",
+   "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "02.12",
+   "text": "Skatteetaten svarer på spørsmål om elektronisk fakturering"
+  }
+ ],
+ "roomsEnc": {
+  "v": 1,
+  "ek": "K0aHiVb2QTxqo2phuaz7t3ZrLE/6h8JhfvSoLD4/AGv5p3F9R6kkSqZ63YBjxy8B5G4gCLZ6U/aTm1+CsDDRl8Gz/N1mP8ezqKAjgE/n9jdzGlc41LEuIP8hQ/udeZI1H4J8awmvZsnTeHKevMITPcB19DQHm+2AqfnQB69+jNIyqmNQ+Xjeep1mk+U4CzSTh4gwKgqIvijs/AzxgSpVyuosMP9rX3kYE06WVkbybHzXPQdcs+ZyEkhwkpJ6FGwv5KGnpARqTKtJzBy8MM3wwr160FpdtQKzBx0WDm5qIZeEZWxD6adOhNNObYUv4D7R2otXSLW2hDF78U3B/RlCvQ==",
+  "iv": "lMX84s886r71TgyD",
+  "ct": "2ii1wV68k57DZFaECqaqBqE5U/lSLjJmkb8aVSDpwM0tDrrpQMg2fRHkTmhdmhVGjs2jUgB7pi8nVXyz7GE5Tc9l403ZBJJEe6jxiaRLpQ+dVsDQxK8ZRymdexOS+oUJgl7Y+kdd0QE5qd3JUaGKGQ=="
+ }
 }
