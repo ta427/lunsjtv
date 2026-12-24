@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "roomsUpdated": "13:50",
+ "roomsUpdated": "14:50",
  "newsUpdated": "09:30",
  "rooms": [
   {
@@ -45,19 +45,31 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "13:50",
+ "tickerUpdated": "14:50",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Tottenham-spiller i strid med ledelsen, solgt til Tyrkia"
+   "text": "Politiet gir ny oppdatering om damplekkasjen i Oslo"
   },
   {
    "time": "I dag",
-   "text": "Meta må stanse salg av smartbriller i Nederland"
+   "text": "Vannlekkasje i Oslo: politiet med siste nytt"
   },
   {
    "time": "I dag",
-   "text": "Spotify-brukere melder om driftsproblemer"
+   "text": "Nissen fløy over byen på julaften"
+  },
+  {
+   "time": "I dag",
+   "text": "Melania går viralt etter opptreden"
+  },
+  {
+   "time": "I dag",
+   "text": "Skimmer-flørten engasjerer to 18-åringer"
+  },
+  {
+   "time": "I dag",
+   "text": "Slaktegrisen Bruno skal ikke spises til jul"
   },
   {
    "time": "I dag",
@@ -69,19 +81,11 @@
   },
   {
    "time": "I dag",
-   "text": "Slovenia dropper Eurovision Song Contest 2027"
+   "text": "Kommentar: Haalands VG-100-plassering vekker oppsikt"
   },
   {
    "time": "I dag",
-   "text": "Tog sporet av i Tokyo"
-  },
-  {
-   "time": "I dag",
-   "text": "Slaktegrisen Bruno skal ikke spises til jul"
-  },
-  {
-   "time": "I dag",
-   "text": "Politiet oppdaterer om damplekkasje i Oslo"
+   "text": "Tottenham-spiller solgt til Tyrkia etter strid med ledelsen"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -129,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "K0aHiVb2QTxqo2phuaz7t3ZrLE/6h8JhfvSoLD4/AGv5p3F9R6kkSqZ63YBjxy8B5G4gCLZ6U/aTm1+CsDDRl8Gz/N1mP8ezqKAjgE/n9jdzGlc41LEuIP8hQ/udeZI1H4J8awmvZsnTeHKevMITPcB19DQHm+2AqfnQB69+jNIyqmNQ+Xjeep1mk+U4CzSTh4gwKgqIvijs/AzxgSpVyuosMP9rX3kYE06WVkbybHzXPQdcs+ZyEkhwkpJ6FGwv5KGnpARqTKtJzBy8MM3wwr160FpdtQKzBx0WDm5qIZeEZWxD6adOhNNObYUv4D7R2otXSLW2hDF78U3B/RlCvQ==",
-  "iv": "lMX84s886r71TgyD",
-  "ct": "2ii1wV68k57DZFaECqaqBqE5U/lSLjJmkb8aVSDpwM0tDrrpQMg2fRHkTmhdmhVGjs2jUgB7pi8nVXyz7GE5Tc9l403ZBJJEe6jxiaRLpQ+dVsDQxK8ZRymdexOS+oUJgl7Y+kdd0QE5qd3JUaGKGQ=="
+  "ek": "cELixuTneGoeJP5KQ+7y8Nb/sqc9E32EEWlm01aQ2nFILN5vsUSRwXyO8llU91DzWQgoYUirvL26lANGwmIkUdS9YOJse8fj8R4taiPWiO8O3CJ2TQ1Sfrgfd0dwZTTlUET0LRI8+e5sjZhBLx8UTOExtaXJBFAxtfOSRJNhS1vnfm0/Yum1c0GyDLuSHdBCqiXO+LwdpGqUb9gfwhIZt8NNBZAsWxTwI1gp7IsMw3sraPtuWUn1BwOF6NC2CSzHFigctshKAc2ZXr9jiV8pLSdgOTLF/ltk27T9Xsk2cYtput9j/RFSxFhgaG3jIfHqsms2GN/FncidSlrUoPPMyw==",
+  "iv": "cTqIauYl1F06xNaR",
+  "ct": "x9WXxo1Vw0ibSoHb/3ENMjB7Z50CTC2V3i6N6tcS5T1wlAyRk75/tJvdBGm+BrQSammVqvsbR/wtF1Ae6/X6GJogbB+UQlcZ05jsZScpNIEeXLZitXi/KvoBL5JrN9qzXoqrfqWh9bMy7Uk8JFqLUA=="
  }
 }
