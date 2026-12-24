@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "roomsUpdated": "15:50",
+ "roomsUpdated": "16:50",
  "newsUpdated": "09:30",
  "rooms": [
   {
@@ -45,23 +45,23 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "15:50",
+ "tickerUpdated": "16:50",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Politiet gir ny oppdatering om damplekkasjen i Oslo"
+   "text": "Flygende objekt skutt ned etter å ha kommet inn i finsk luftrom"
   },
   {
    "time": "I dag",
-   "text": "Vannlekkasje i Oslo: politiet med siste nytt"
+   "text": "Salsa Tequila-artisten har blitt pappa"
+  },
+  {
+   "time": "I dag",
+   "text": "Politiet gir oppdatering om vannlekkasjen i Oslo"
   },
   {
    "time": "I dag",
    "text": "Nissen fløy over byen på julaften"
-  },
-  {
-   "time": "I dag",
-   "text": "Melania går viralt etter opptreden"
   },
   {
    "time": "I dag",
@@ -81,11 +81,11 @@
   },
   {
    "time": "I dag",
-   "text": "Kommentar: Haalands VG-100-plassering vekker oppsikt"
+   "text": "Mange ønsker seg trygg is til jul"
   },
   {
    "time": "I dag",
-   "text": "Tottenham-spiller solgt til Tyrkia etter strid med ledelsen"
+   "text": "Julen hos Strömstads «Elvis», som er halvt norsk"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "Z6V185hYWNYulN/KO65SlB4LSuglpkgG4FDmDXu7LnuUo7fp6iRbxKBrIskfP3L3fC2wVO/plD7xlADFDS7fCaULTY1rNLev+h3GTT9embrHWNS7LYst8ygqY/gJ0EQyTtUvvNX3Llk5fj3zdAy2Y6R7+DpcGApxcYyPl9CGY31/hWdLk0xIljWJhmgTRJ175TRfC8+aGSw+Chs4c/gd76m48v5qBBBuZrTKV1yxJxVKHwthRhm64cfqIYpv3vnlLegAC8pKwTFdmcHSPk+sB3c5CUciYtoa1zEo2RXhb0YMZIiwNGTbIEyQ82jWy9X3Iq21eOhZ3lFqhP8KY5nZ2w==",
-  "iv": "/73aQ4t2yMasx6J8",
-  "ct": "QbT3vLkNufhr6MxDIOEpwAfEJBnM435y/owbiX/DkZOLFUeDLP2kTPDp+KBWR3rOZ4yy2O0H7Daa+vGP4cxz+NWVcRTn11bWGh+9WVQDj+PciOlGPJC/7N8soR5CTVyWzlpTfynCcmjcKVZ5G7DgiA=="
+  "ek": "TGVy0bHEwu/fmc9WI/fjPdHuGdfxaSnZ9OGZ27QHecphUGe0suA0o9JM/BKWG9uJJw6gtAYocvXfANxCheaWbe3i3ixKsKBeomY7UKRMR9GQP3FTszAuYlV7nPR2EqWbwVPJ4C+xZUCtD1/TVt/PtNLXdyeHyjsuISJBSg5yd35t00QaLwoHUYOxS9717gmuacWMPVRppZmPH7M5awWyOSn5xMGtcpJ2ZmTW8EWucpY0rh6AuStDotTucfp9vOqR4OWGsdMgt50isYSjXfuJn8yAXWKm3KF2DFaxiKd/NNninvNAGaX/dR/dsQKz9ctcJDVmoP97zgPn7u+hFlrE0Q==",
+  "iv": "OuS/+OeqF4NJyeiK",
+  "ct": "3d0B6zIYoL1ExS5fjAB42urFIbrzFMBrrCu1Zirw7KEwC21CfKLW6DWMzloPfd1IeMnmaV2um3s8zmHLQDdphVwBnzghpvuk8pEOz52Xljj4qil+OhDN9tc+F/Z8izSXntphYLFVihgo6ZNBCnbEYQ=="
  }
 }
