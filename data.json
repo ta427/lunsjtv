@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "roomsUpdated": "11:50",
+  "roomsUpdated": "12:50",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,8 +45,20 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "09:50",
+  "tickerUpdated": "12:50",
   "ticker": [
+    {
+      "time": "I dag",
+      "text": "Slovenia dropper Eurovision Song Contest 2027"
+    },
+    {
+      "time": "I dag",
+      "text": "Tiger Woods sikrer seg fortsatt tilgang til PGA-touren"
+    },
+    {
+      "time": "I dag",
+      "text": "Hva våpenhvilene i Ukraina faktisk betyr"
+    },
     {
       "time": "I dag",
       "text": "Støre i juleintervju: Norge kan klare mye sammen"
@@ -129,8 +141,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "KoTyBk6DxmXBfwEpUaF2+SJbw6wGrPkEGSiqEjDWSyDkjPk5F2Tf8p4ugHHFOjDE+VKgHnaURpa3kuf/ngYRoNzOZ+cFyg4B4gY3h4T+GdsldwcGwQF+v/XMZWjdh51wTXCnIEZfnDLv2luiS40kRqtDAyv0fasBhewXwQv+TfgdNiXnyikHvo8sqsXZZ+JzXy6nt+tdaEpNj2AZxoEOGhFLBw3DeMA8BzHha+r8hAsDCOolhSUZJO7fQq5iic8u69z7EJP0papNardn+qfyFU/r7eXV9g1Jo+ZrbXsgmdb0guuhTFSGyJbSTCNnOwiSwCsddmjKp+VMpu9V0Nm4fQ==",
-    "iv": "f9/SYaa6L9Lc5BxM",
-    "ct": "S/SWHxrAI+aMHyAKsEov1ALdeMck737cEt0wZOdYyVjrB1hlXmrjQ1uAJVvF1BorZwlirQutsjLlCFy9GXSlm1YBsB9uyi2IEL1SAXrDrcWhp0lZK3eRu4P4DAl3hA7gXjDBZir6Vqw3g/2XdJ1KRg=="
+    "ek": "aCJ4T2/9FnofJL/Jw4ZZYKPKAfzIZwRd8l79KjnMAE6fZM1NarPZP4HhiXagWLyBPlktGsm8u8o2ORgVlUR0C6KcBg+E9HkIjrFHD4oY+K7UtDHxjFmHAyLz6/G0De1IMf3mTySY6zm8Z/6JGDrdR26QWZ4cQmFTx95xeKZWigxovupC+oqHsu+awDb6z9JUS2jQwTbOG0+VFIObNZsXzimvOdfkEPVca3uPkHpWo3zKVnWHK/PYxGwdnKZSke97cF1JsitClV6byFLs62z1AnGpQ5mQjtQ7ph4IdVwXPVtItRMYRgEo6VC49GZcANiFlKrhe2SLL7tJS7fEVe4ddw==",
+    "iv": "5Ms6809VkkoyUNEg",
+    "ct": "XcXSZnCaHpKaw3FCZzRgK/NqbTCPunTni+r0KjP8v63ZUZIloATjkEp8VkO/yvGh9X+pbgoTxT86/xCQnSksD9c7SiKcIWct1Lvym8dNpwKrHUmMlne/YVwHIxCK2/Dd8oll2StIBOCO93wnf1ZRew=="
   }
 }
