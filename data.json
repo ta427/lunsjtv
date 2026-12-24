@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "roomsUpdated": "06:56",
+  "date": "2026-12-24",
+  "roomsUpdated": "07:57",
   "newsUpdated": "09:30",
   "rooms": [
     {
@@ -45,55 +45,39 @@
       "src": "VG"
     }
   ],
-  "tickerUpdated": "14:55",
+  "tickerUpdated": "07:57",
   "ticker": [
     {
       "time": "I dag",
-      "text": "Filmlegenden Clint Eastwood er død, 96 år gammel"
+      "text": "Høiby får unntak fra varetekt for å feire jul hjemme"
     },
     {
       "time": "I dag",
-      "text": "Over 135 kommuner fikk anonyme krav om vannverk"
+      "text": "300 evakuert fra kirke på julaften"
     },
     {
       "time": "I dag",
-      "text": "Støre gir stort juleintervju til VG"
+      "text": "Fly avbrøt avgang på Gardermoen, nødetater rykket ut"
     },
     {
       "time": "I dag",
-      "text": "Danmarks største dagligvarekonsern rammet av hackerangrep"
+      "text": "Barnehagestreiken trappes opp på nyåret"
     },
     {
       "time": "I dag",
-      "text": "Test: KI-vakter slapp simulerte angrep gjennom"
+      "text": "Kronprinsfamilien i tradisjonell julegudstjeneste i Uvdal"
     },
     {
       "time": "I dag",
-      "text": "Las Vegas får eget NBA-lag"
+      "text": "Eksperter om mistanke om russiske droner: høyt spill"
     },
     {
       "time": "I dag",
-      "text": "Sverige flytter politifolk til Irak"
+      "text": "Én million Coop-kunder rammet av dataangrep"
     },
     {
       "time": "I dag",
-      "text": "Politiets bil brukt i Netflix-promo mot egne retningslinjer"
-    },
-    {
-      "time": "07:13",
-      "text": "Kongefamilien feirer en annerledes jul i år"
-    },
-    {
-      "time": "06:27",
-      "text": "Zaluzjnyj slutter som ambassadør i Storbritannia"
-    },
-    {
-      "time": "05:54",
-      "text": "Aktør innrømmer ulovlig bruk av KI på pasienter"
-    },
-    {
-      "time": "05:39",
-      "text": "Manchester United leter etter nye redningsmenn"
+      "text": "Alternativ julefeiring i Oslo med god stemning"
     }
   ],
   "fagUpdated": "22.12 kl. 09:30",
@@ -141,8 +125,8 @@
   ],
   "roomsEnc": {
     "v": 1,
-    "ek": "YeIaY0fARGx/avng0JSYBzv4aV2bq+CIbtwrOxjEtjdgShsA1fGeN3FoT/xO4WA4GPh/NQ++JEM4cPHycPIZFiWSderbSf2KjJCOEf0mG0Xf8vbw600NPABCkiVBqy0t9hgchOYRWqa+jWlYZZbHMWT686sC9cEfmPEppfXjSbTVP7d4HFe2uQfi3i+pXRq7CiS9/nPEKUJdL+7XA8u6BhSjEIptbrjzdBzkBtzKTXmLKXvcMyCpBbZJxBlFj1hP4015R8fqySd86jn5mVNyYioJc2dk+clpqpBqjwq+UL988bJ9nqELSd8dg8FYGLVeNbVWPALKr5LKV94Kdulqvw==",
-    "iv": "mMSePRyKWftj7xuP",
-    "ct": "jj/Tr6H7ry+kIHp4xQpX5+H5g5jK+JiQlzebeQxYv5zTF5pGBzeGcCC9kjiL9GyRF0YJ0U+0qYiZbAmb7bCYWz1rqAWIBcjBDtsfuvmjKsxOmVXj1Gsq/6VXHBjf+dutYKrrFoiLu63GkIncRhIs4A=="
+    "ek": "Uq9wv3saV/VIawMpG2x0kOFB1BuQcQcTi1WsS6D7c1B93ya/xaaULXbRGRDyCooHkaV52xQRk3BUuSw8jzo2fIhpXmPIwULTMmbI8EJhXzSxMXQXkSPACwvY28TbqsWWmunKQBN4G59HbqPd5qHoHZ3vXaSZi84F0mEB/VkkogMxfcCj/w4+8Af1UIqfTzaWcDQ+NghkpBDeFJEoPxfbwROKS7eCBmJl6puIOv4RYxsfS8HWpPU6Sux249Z5NW4Uw1QfTBaFFW6WF2PJ9Frd1r+RSHkMblT/lYvCfirrhh4iswEVW7lFzs2/gxZAzZAHGf0iBnqNFtel9gPZLIAncA==",
+    "iv": "RS3T3MiTHXFiR0DI",
+    "ct": "+CVLxJuFdMlDiveoZ5qcx+SM2l90KYC2bU9Lv8Q9zPZ7FQLr4V+yDvaZzhXrq/lO5q6joDpWB/bb2w9DhXp9t921NdIl9vNO6i5mE2A/CoqZB+fmrIl99siZbWSp5mAvF/AH4aVOWCqdfUOUA/oF2g=="
   }
 }
