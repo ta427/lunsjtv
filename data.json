@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "10:01",
+ "roomsUpdated": "10:50",
  "newsUpdated": "10:01",
  "rooms": [
   {
@@ -35,8 +35,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:01",
+ "tickerUpdated": "10:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Julemarkedet i Tromsø møter kritikk"
+  },
+  {
+   "time": "I dag",
+   "text": "Anmeldelse av filmen «Wicker» er ute"
+  },
   {
    "time": "I dag",
    "text": "Frykter kvante-hacking og ber myndighetene gripe inn"
@@ -119,8 +127,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "DSzoVKEkwRPwvs+Z7BcLbScRMlaUrh3kMXo/luzKJDw6YznWxJns3DFNr13G3WIgVfbgG2FLKVxp+g8wMpiDT1O4xyqXAUCyTWxdRPBuskh3GvjjMJU2IH0COliTdyyKHMdSBSR0usf6FOoZt2rKOvI7wGxJp5PGsmIF2yKSKUklNxyWHT3EFtqkmDp/Y1HTeUWsTuMAW4PqbY0wPTEEnyey1vwBs3mPkvTIZcFdZRcYxlAEjQ1pjE3gZDsI4uhCmni1G/m4DYnM0ZT9CKmfyjsyzDFpHY6IYabOOuGp1eZDSWbv2VhUsZdKol7IWfUGORi/sSyGmxaLQZJ08YbhdA==",
-  "iv": "gY1x0oapUS5v7MP9",
-  "ct": "lFqyUNIdXJ2EfUVgmKavvslSprAjGYqZjwkXuAurru6XQy4sLPPMDguOVGtZ6meBuQvUbPIYSqkph5sJyfCdscTYbwsrHONwM1GRWyCCAGsDfB4H00JBM5tvq6FUcEkxX8uxTNl9rEaAqJJa9x1Q0g=="
+  "ek": "BL6udY9FTitcsjNCL0yL1IQHs1X0vuzOI+pcMHdMjB2ZAx2bY+UW+BEvIGOtgONsqHjhG9LnA5zSWEb7qHX5ZEFCwAj6D/Iab/2tBIqp02l+ouF0nXlUHu8DiR0CR1Xr2GWZsYBO2El1SwU4CA+F8BU/bNUD6NtQSxd4hKr3n89ObVIv5OyeYwestlknCTtmk8xUCf3wwX2XDh2wXakfuAhAJJu2A5SEifGi+52+2LKWXwx4Pl/ndkLoPCqKAXJRbkoTkWsd7h7em7MngVVjGHmXORccUvO8yhWoXXc7asemcsmqynGVVx0/3vfd5CExktJ4Vk1J5ofPu7oYMrK4Aw==",
+  "iv": "MdvCY7FYo4OBp4ud",
+  "ct": "4G/nDBsTB+25zWhUA9HJRzwgOekif772ScsQ9sezGZTOhDJaST9DUF6/SizsdAEfqd6h7u1P1QI7i6jQ6E8lYULmQWA3IqkEtK3kxBYZ4YPjnmTUnwmA9i1FrmuV2NNIOd1GoMw4BubOZOL6nbV3QQ=="
  }
 }
