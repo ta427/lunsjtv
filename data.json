@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "11:50",
+ "roomsUpdated": "12:50",
  "newsUpdated": "10:01",
  "rooms": [
   {
@@ -35,8 +35,12 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "11:50",
+ "tickerUpdated": "12:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Busskur knust av ukjent person i Stavanger"
+  },
   {
    "time": "I dag",
    "text": "Silje Opseth og Mathias Harstad åpner opp om graviditet"
@@ -80,10 +84,6 @@
   {
    "time": "I dag",
    "text": "Tiger Woods utløste klausul for PGA-tilgang"
-  },
-  {
-   "time": "I dag",
-   "text": "Kjendisenes julebilder for 2026 er ute"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -131,8 +131,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "VsprYHiqspVJmGrKK8RI215LB5rJZbxQY4oaZod6OMELmBJxJGfUgqg0N9uZ9zs0Kh0q/8nugsG9rj4m+clqY0XTD2yemy53/UJ3oLmFWpgVSr5i75y3YA2Bg60wkx2GxX9HKSH5YajNmFpiGAjUMhYmD0vKOrpyRTAIH9DwGuQKAIcn7b121eR6uYpnUOjhZHdN2R1KuAgyghU6g/MeXky0bgxQYv2O9rXgk6D2ANBdiEISMYTriUXg626SZxI1lP3h008/QfuoiLc1Qkzezvh347mBr00EKfgXi0/XLEh1laK7okMEWp0L+2ymPChlCv0FDkg469H1TWw5ndxBDw==",
-  "iv": "xEiBcIhlC3/2PBeR",
-  "ct": "6GPjVQZCkgb8BsWftzdZBtC4lgQ6HgeYdZULM8RHYKu2FRbvTS5ooNWXOQhZtyaOseDgapcVWDJ7LlcEuvZoUKqRykqY1y2o5cMq6zHGhFoUQHb2c36bR0DPh3Ww1iK6wYa+waVcqQS1y0XvEb7+OQ=="
+  "ek": "o0v8wqSIMvwaILp4TxtDMslPHQkRC82FMmKHcCJFKfHP85EdDGN0lSqS7OhaD/dZV5XWIeIl8rBn/taNRHzRiCl4eTU0GggGyXdD4jr9/bqGLg3LFZURaD9Iue1vxNvzYnxPkXnAecxQYjo10fetTznDiqmU/da/oJhKWsZSFPGqn7q7E/YkxY1oqkVvXOyVN/3Lt7vxXMld28Ybq9zmqEri0kVGiihJycAlWl+/rWnElY3QI22sWC/TDJKdwYQmugNYM8T1kpbv1ig5K4gXCM5fIhZcrXu3uJvQ9fNnnheymDPexO3ZwXXsE6MfL21GdmoMfRm41B552F5vik8ISQ==",
+  "iv": "YXE1Zo+vzGpeEFL3",
+  "ct": "DY48FiKiRaT0wuPUUrzxz5c46oxD+YEJp9jGokuOzfBZICUbxxJWPbE3Tr28TCtUOjjCOwtZqTlh/TGhPmYDyyYmI4RZYActRH6MqZszKMcB3E9+TSiXw8A0IQPAdw9U/IAwiC6l2glxUBdymzbK8g=="
  }
 }
