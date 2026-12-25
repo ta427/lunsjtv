@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "07:56",
+ "roomsUpdated": "08:57",
  "newsUpdated": "09:30",
  "rooms": [
   {
@@ -19,8 +19,37 @@
   "tomorrow": ""
  },
  "news": [],
- "tickerUpdated": "16:50",
- "ticker": [],
+ "tickerUpdated": "08:57",
+ "ticker": [
+  {
+   "time": "I dag",
+   "text": "Putin sier våpenhvilen i Ukraina holder"
+  },
+  {
+   "time": "I dag",
+   "text": "Trump venter at begge parter overholder våpenhvilen"
+  },
+  {
+   "time": "I dag",
+   "text": "Listhaug forklarer hvorfor Frp er størst på måling"
+  },
+  {
+   "time": "I dag",
+   "text": "Slik ser værutsiktene ut for juleværet"
+  },
+  {
+   "time": "I dag",
+   "text": "Warholm dropper innendørssesongen for å prioritere hardere"
+  },
+  {
+   "time": "I dag",
+   "text": "Tiger Woods utløste klausul for PGA-tilgang"
+  },
+  {
+   "time": "I dag",
+   "text": "Kjendisenes julebilder for 2026 er ute"
+  }
+ ],
  "fagUpdated": "22.12 kl. 09:30",
  "fag": [
   {
@@ -66,8 +95,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "rakeDiI6Al8zMVxGWmYgcFJfjKocYHwVOT8e95Vj1N33GcHNErTo7USUVV6YnHOtcP0a/Z3aEVCZMKmzkb6WmsBsQu6bdH1mt64kxfrtnzPQM15+pQVI3W+D9TC0UGnW6uCKRav6bOEZSpDIilDuLBTEt8eXXbEGIp1QG2sE9w9dSUTf4SAYIHZ6i2kPJG8TF0HILyi3zT2K0VkSP6oKuhJFLyHW+b18q0mEp8bTBLu3IQMi6hSWeOrZe+xa8s/pXtqTzQH8RiZCPvSVtxz0Peaa9MKR4i2zoVZINqJPIXJAvscBGSsfXQTS/5aeAWZvoeAT4etmnFdGJRnvb9ehfQ==",
-  "iv": "YP1pdjoWhkpr0Zfq",
-  "ct": "RnlcbCpaLxN3kMRZr0bLaA52ZQXxugTLI68fSuBs1N1kla2h+ABVtkauO+F4HkRzmZFr6MIi/cDarzKFCdEH42UgZ3/fPIHFMLiL32FOhXDJZVO/CLQ9kwSuLBJ0RlptUw/5+p5+qRLKKrEcFU715A=="
+  "ek": "D4MSYKAAg1l0/1lGsstVbq6YWKdTA1nR2t2oOtBvwfiE52WvHzzThjdJtYcAc5eqyRyyfRXzw//ZIA+BGQZ6qXRa3jrbr1YCTZhgkdvV0aZ3FTWaslOcXvkjiI4n0EDLLXO+3XgczzX7LizikkT3ha34ly8NvM36NtGRWuTucgShs828gGDXnDmDGbZw0OpkIJR80LqwT9xHGfIvJJM3Mp1oRTYnBhnO14lbU5htiAq6Aw3zoiQSLoYGz0YpJOY9lGmVDa6QsARHMFey0Z5wVZdsBYvAdj/AAbAkOwXhRcYAkdw7HA9KJtXFpsXt9hrwGkLnn/CUrdoGpC9x5ytNZw==",
+  "iv": "b/uLrloT09+RRAkm",
+  "ct": "p/5Ryc/YLnNDc1ZRuzDzURAkyNb5xs3wyAGI9Th+Fq0Sb45xVADM5HeD6/63/IXNQAU/MpbS3gj5eiCBcCWXn8bIsxP7RR2MoSqf4Q/T9i8tM9y88XJAc+Cmnrpou7wtLqTcP7sTLPLK7yuaAiHE8A=="
  }
 }
