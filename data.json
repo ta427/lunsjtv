@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "10:50",
+ "roomsUpdated": "11:50",
  "newsUpdated": "10:01",
  "rooms": [
   {
@@ -35,8 +35,12 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:50",
+ "tickerUpdated": "11:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Silje Opseth og Mathias Harstad åpner opp om graviditet"
+  },
   {
    "time": "I dag",
    "text": "Julemarkedet i Tromsø møter kritikk"
@@ -127,8 +131,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "BL6udY9FTitcsjNCL0yL1IQHs1X0vuzOI+pcMHdMjB2ZAx2bY+UW+BEvIGOtgONsqHjhG9LnA5zSWEb7qHX5ZEFCwAj6D/Iab/2tBIqp02l+ouF0nXlUHu8DiR0CR1Xr2GWZsYBO2El1SwU4CA+F8BU/bNUD6NtQSxd4hKr3n89ObVIv5OyeYwestlknCTtmk8xUCf3wwX2XDh2wXakfuAhAJJu2A5SEifGi+52+2LKWXwx4Pl/ndkLoPCqKAXJRbkoTkWsd7h7em7MngVVjGHmXORccUvO8yhWoXXc7asemcsmqynGVVx0/3vfd5CExktJ4Vk1J5ofPu7oYMrK4Aw==",
-  "iv": "MdvCY7FYo4OBp4ud",
-  "ct": "4G/nDBsTB+25zWhUA9HJRzwgOekif772ScsQ9sezGZTOhDJaST9DUF6/SizsdAEfqd6h7u1P1QI7i6jQ6E8lYULmQWA3IqkEtK3kxBYZ4YPjnmTUnwmA9i1FrmuV2NNIOd1GoMw4BubOZOL6nbV3QQ=="
+  "ek": "VsprYHiqspVJmGrKK8RI215LB5rJZbxQY4oaZod6OMELmBJxJGfUgqg0N9uZ9zs0Kh0q/8nugsG9rj4m+clqY0XTD2yemy53/UJ3oLmFWpgVSr5i75y3YA2Bg60wkx2GxX9HKSH5YajNmFpiGAjUMhYmD0vKOrpyRTAIH9DwGuQKAIcn7b121eR6uYpnUOjhZHdN2R1KuAgyghU6g/MeXky0bgxQYv2O9rXgk6D2ANBdiEISMYTriUXg626SZxI1lP3h008/QfuoiLc1Qkzezvh347mBr00EKfgXi0/XLEh1laK7okMEWp0L+2ymPChlCv0FDkg469H1TWw5ndxBDw==",
+  "iv": "xEiBcIhlC3/2PBeR",
+  "ct": "6GPjVQZCkgb8BsWftzdZBtC4lgQ6HgeYdZULM8RHYKu2FRbvTS5ooNWXOQhZtyaOseDgapcVWDJ7LlcEuvZoUKqRykqY1y2o5cMq6zHGhFoUQHb2c36bR0DPh3Ww1iK6wYa+waVcqQS1y0XvEb7+OQ=="
  }
 }
