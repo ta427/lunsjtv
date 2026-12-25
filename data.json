@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "roomsUpdated": "16:50",
+ "date": "2026-12-25",
+ "roomsUpdated": "06:56",
  "newsUpdated": "09:30",
  "rooms": [
   {
@@ -16,78 +16,11 @@
   "title": "Kantinen er stengt",
   "desc": "",
   "allergens": [],
-  "tomorrow": "Kantinen er stengt"
+  "tomorrow": ""
  },
- "news": [
-  {
-   "title": "Finanskalenderen i dag",
-   "text": "Tirsdagens kalender har bedriftstillit i Danmark, forbruk og detaljhandel i Sverige og BNP-tall fra Storbritannia.",
-   "src": "Finansavisen"
-  },
-  {
-   "title": "Zaluzjnyj slutter som ambassadør",
-   "text": "Ukrainas tidligere forsvarssjef forlater ambassadørposten i Storbritannia, noe som gir spekulasjoner om en mulig kandidatur mot Zelenskyj.",
-   "src": "VG"
-  },
-  {
-   "title": "Forbud mot forhold i Senatet",
-   "text": "USAs senatorer får ikke lenger ha seksuelle forhold med ansatte etter en enstemmig regelendring.",
-   "src": "VG"
-  },
-  {
-   "title": "Annerledes jul for kongefamilien",
-   "text": "VG skriver om at julefeiringen blir en annen enn vanlig for kongefamilien i år.",
-   "src": "VG"
-  },
-  {
-   "title": "Neymar blir i Santos",
-   "text": "Brasilianeren fortsetter i Santos, og VG omtaler avgjørelsen som magi på banen.",
-   "src": "VG"
-  }
- ],
+ "news": [],
  "tickerUpdated": "16:50",
- "ticker": [
-  {
-   "time": "I dag",
-   "text": "Flygende objekt skutt ned etter å ha kommet inn i finsk luftrom"
-  },
-  {
-   "time": "I dag",
-   "text": "Salsa Tequila-artisten har blitt pappa"
-  },
-  {
-   "time": "I dag",
-   "text": "Politiet gir oppdatering om vannlekkasjen i Oslo"
-  },
-  {
-   "time": "I dag",
-   "text": "Nissen fløy over byen på julaften"
-  },
-  {
-   "time": "I dag",
-   "text": "Skimmer-flørten engasjerer to 18-åringer"
-  },
-  {
-   "time": "I dag",
-   "text": "Slaktegrisen Bruno skal ikke spises til jul"
-  },
-  {
-   "time": "I dag",
-   "text": "Tiger Woods utløste klausul om fortsatt PGA-tilgang"
-  },
-  {
-   "time": "I dag",
-   "text": "Gwen Stefani anklages for å ha kopiert The Waitresses"
-  },
-  {
-   "time": "I dag",
-   "text": "Mange ønsker seg trygg is til jul"
-  },
-  {
-   "time": "I dag",
-   "text": "Julen hos Strömstads «Elvis», som er halvt norsk"
-  }
- ],
+ "ticker": [],
  "fagUpdated": "22.12 kl. 09:30",
  "fag": [
   {
@@ -133,8 +66,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "TGVy0bHEwu/fmc9WI/fjPdHuGdfxaSnZ9OGZ27QHecphUGe0suA0o9JM/BKWG9uJJw6gtAYocvXfANxCheaWbe3i3ixKsKBeomY7UKRMR9GQP3FTszAuYlV7nPR2EqWbwVPJ4C+xZUCtD1/TVt/PtNLXdyeHyjsuISJBSg5yd35t00QaLwoHUYOxS9717gmuacWMPVRppZmPH7M5awWyOSn5xMGtcpJ2ZmTW8EWucpY0rh6AuStDotTucfp9vOqR4OWGsdMgt50isYSjXfuJn8yAXWKm3KF2DFaxiKd/NNninvNAGaX/dR/dsQKz9ctcJDVmoP97zgPn7u+hFlrE0Q==",
-  "iv": "OuS/+OeqF4NJyeiK",
-  "ct": "3d0B6zIYoL1ExS5fjAB42urFIbrzFMBrrCu1Zirw7KEwC21CfKLW6DWMzloPfd1IeMnmaV2um3s8zmHLQDdphVwBnzghpvuk8pEOz52Xljj4qil+OhDN9tc+F/Z8izSXntphYLFVihgo6ZNBCnbEYQ=="
+  "ek": "BcLoDiRQy5iMk77PBEC/s1jbjpKo+5eb6YYY/H2Pf7YZkIST+MNsTHwZmtreQ3IIp0fjZnzc+1zT1dIgi4zxAkLnKWIQ2JBAQ13R2oguuqnYgFziSvCkH5hh/qUsB7RAn78PWakGwiVLoywOKxpEffR6sFFCekjLBoZvzH80YgwDbIJ7YOmIJkhQfLvXscPQRzM3QsbCZIOzTZZKETjF9+axfq9mabf21giwNs1IKBtYj1L74MS3JCW0NxCr5gI/fUsLfnB7dpzOg2fNER8ox9BFLlUAOUbVedv8aozJ4QheUe1USnp5MVVCpFMNxxaHG0h78BY2lDNVPniru6JHDA==",
+  "iv": "ieLRa4A+qWrmVluz",
+  "ct": "ZRqLQ47v1/4fIiPl/WzLgm09dWs2X1Bwmj7cPCV1uw6MQI2ppp/XHIDuxUrDLYxSEgU8E9djFSMxFZ56x+j5yLteAzaOH51XeRh/YNU3NCcuIl/kSRvSVAzxvlwBaN4gQOAdRZUCQrU6SQM9SIAolw=="
  }
 }
