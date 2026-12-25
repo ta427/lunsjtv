@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "15:51",
+ "roomsUpdated": "16:51",
  "newsUpdated": "10:01",
  "rooms": [
   {
@@ -35,7 +35,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "15:51",
+ "tickerUpdated": "16:51",
  "ticker": [
   {
    "time": "I dag",
@@ -43,19 +43,7 @@
   },
   {
    "time": "I dag",
-   "text": "Kong Haakon ser tilbake på året som snudde livet hans"
-  },
-  {
-   "time": "I dag",
-   "text": "Warholm dropper innendørssesongen for å prioritere hardere"
-  },
-  {
-   "time": "I dag",
-   "text": "Stubb: Objektet over Finland var trolig et russisk missil"
-  },
-  {
-   "time": "I dag",
-   "text": "Busskur knust av ukjent person i Stavanger"
+   "text": "Flygende objekt skutt ned over Finland"
   },
   {
    "time": "I dag",
@@ -63,11 +51,7 @@
   },
   {
    "time": "I dag",
-   "text": "Julemarkedet i Tromsø møter kritikk"
-  },
-  {
-   "time": "I dag",
-   "text": "Anmeldelse av filmen «Wicker» er ute"
+   "text": "Busskur knust av ukjent person i Stavanger"
   },
   {
    "time": "I dag",
@@ -79,11 +63,19 @@
   },
   {
    "time": "I dag",
-   "text": "Putin sier våpenhvilen i Ukraina holder"
+   "text": "Anmeldelse av filmen «Wicker» er ute"
   },
   {
    "time": "I dag",
-   "text": "Trump venter at begge parter overholder våpenhvilen"
+   "text": "Kong Haakon ser tilbake på året som snudde livet hans"
+  },
+  {
+   "time": "I dag",
+   "text": "Warholm dropper innendørssesongen for å prioritere hardere"
+  },
+  {
+   "time": "I dag",
+   "text": "Julemarkedet i Tromsø møter kritikk"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -131,8 +123,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "cJyCIdxrNAOJH6I7l51YDNtyVZNlPbIp4SQ6f64ZBEiHGf3+uv38ftDkzVy+Fg1NMP1LOCBiYGQ0xhM9Ot/5TaBvvM7Qeu6GWv+q+6+b+n7vToWtVe6/QTKyELbFVWroogLmYpAxoqhiecrKN2Ku3bU9dVaNek15eAL+Q3187h7ZDRRiWNA4ngL63la4yjZLR9VN/22hqZOAgyRcw+78TLS9pFvCQG8DW8j3veuLnE70IOVj7bViQ1Kz3In/z9h24hroucyLoWPLT5+P70aCSwJOAV0PQUDCxT9YzCQGHWZW8jo2Sty8n26hme1ATriMWsdztArciqP2Hs7e/k3pcA==",
-  "iv": "c+bfAHXrjuvwCr1k",
-  "ct": "Nqjd6V9pmVurk9PcaiYzqBEiwOWi+ez/Gf9+mhpn0NeyyX+rDQFi5/R9stOQjV5xYExgKY1s2KrPbdURuhtY9d+zcg/61iu0SJdSm1gDA/pQZJLkbM9aNGdQggdjWkOX9Da5mztCmrWTJ3NY5jSpOQ=="
+  "ek": "jMgxY31PZJPn91aSutYjiLKWEywXhRyXPTb3fx+XpK8JSIxULfkQnayzr6tiQW4muOeJma94Y8SR8BNPj+RDPJRuwnV6f/2417qVnTK/fWzEnjjtxnmTPbvgbOhH7ZlGolcdaivMB7ewHmflKYAnrf+t0NZBFHYbRVLzZS7F9HKYsWeMsmTF3eJ7ZbSLZ8nau2P3zGKC73rtimb0I1HeS7IWlyl7x3O5dDQM3IvFbIZFvEmfa3uy7rqAZrSzQCwWNGG/mJ07ki77M3ItMHBJL3hlJUGjNRPSNu99ExhPxcwiCeD4lvTRt5oG6nXfm5FsHH1MLlkqzKv6qw9RnTFbUw==",
+  "iv": "ukQoG+o/1ve5QRf7",
+  "ct": "kWdGp0kPWGyE1pC8H+l2D3jewuOwus479FD+BoN0Cy4Etad2x3iXvo8BXISBAd0Av4o84mWaMxIXmdw4SBpS9MSiDga+XSxHDn9jHRwW65fl5+8LJWiZJ31yILBGPlJ7oKMiWwZffP7D42phCs59cg=="
  }
 }
