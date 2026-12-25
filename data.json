@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "14:50",
+ "roomsUpdated": "15:51",
  "newsUpdated": "10:01",
  "rooms": [
   {
@@ -35,8 +35,24 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "14:50",
+ "tickerUpdated": "15:51",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Strømbrudd i Trysil gir 1. juledag uten strøm"
+  },
+  {
+   "time": "I dag",
+   "text": "Kong Haakon ser tilbake på året som snudde livet hans"
+  },
+  {
+   "time": "I dag",
+   "text": "Warholm dropper innendørssesongen for å prioritere hardere"
+  },
+  {
+   "time": "I dag",
+   "text": "Stubb: Objektet over Finland var trolig et russisk missil"
+  },
   {
    "time": "I dag",
    "text": "Busskur knust av ukjent person i Stavanger"
@@ -68,22 +84,6 @@
   {
    "time": "I dag",
    "text": "Trump venter at begge parter overholder våpenhvilen"
-  },
-  {
-   "time": "I dag",
-   "text": "Listhaug forklarer hvorfor Frp er størst på måling"
-  },
-  {
-   "time": "I dag",
-   "text": "Slik ser værutsiktene ut for juleværet"
-  },
-  {
-   "time": "I dag",
-   "text": "Warholm dropper innendørssesongen for å prioritere hardere"
-  },
-  {
-   "time": "I dag",
-   "text": "Tiger Woods utløste klausul for PGA-tilgang"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -131,8 +131,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "D98+Knm8RVSJ+P+0Em4ZFm/d2tMqtAkB4j33WjKg0+vblQIfdMRO53HXm+kR47QTYtC8dW8AVqgH4ASgsRePtfhpOSI8p/dGH/sGlaCtSJf1DwszTv0cdKUfTl9VyZ1iDdkTaD8DYsYuRh87ydPHLPG38CkoPhd7Pe0sGjRtM1nf3RJwmoIQ2iKS8AhOykzpZogFfd89zg+xfwXk9Rc2v4TgD5wZpBKJpB+Z+8413ScKQkk5AnBD9NTMBc3DS5KKI4fYy6ix0yaGeN8HirgpMwfQFZPtlpXWaAwGP0OeRew4A8VLlHuzmRkli6NSalbt75LCwXCSpNFDHKJi+DaXLQ==",
-  "iv": "NB4rNivB2LHbqNC6",
-  "ct": "Pe+6PAH6jF8UW9zOb1DvVPfzvj98hZF/QzEbyp6BUA/DAqPXteKGsEwBOq2ZQnIw8WfbRq+rh6aRoR1SAyhMtuyl9b6ua/aGA+hi1oquGMAs4RiXDAjUe/6uPLY5GefRkIiafPmVXkg82IafAyft3A=="
+  "ek": "cJyCIdxrNAOJH6I7l51YDNtyVZNlPbIp4SQ6f64ZBEiHGf3+uv38ftDkzVy+Fg1NMP1LOCBiYGQ0xhM9Ot/5TaBvvM7Qeu6GWv+q+6+b+n7vToWtVe6/QTKyELbFVWroogLmYpAxoqhiecrKN2Ku3bU9dVaNek15eAL+Q3187h7ZDRRiWNA4ngL63la4yjZLR9VN/22hqZOAgyRcw+78TLS9pFvCQG8DW8j3veuLnE70IOVj7bViQ1Kz3In/z9h24hroucyLoWPLT5+P70aCSwJOAV0PQUDCxT9YzCQGHWZW8jo2Sty8n26hme1ATriMWsdztArciqP2Hs7e/k3pcA==",
+  "iv": "c+bfAHXrjuvwCr1k",
+  "ct": "Nqjd6V9pmVurk9PcaiYzqBEiwOWi+ez/Gf9+mhpn0NeyyX+rDQFi5/R9stOQjV5xYExgKY1s2KrPbdURuhtY9d+zcg/61iu0SJdSm1gDA/pQZJLkbM9aNGdQggdjWkOX9Da5mztCmrWTJ3NY5jSpOQ=="
  }
 }
