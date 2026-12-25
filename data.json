@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
- "roomsUpdated": "08:57",
- "newsUpdated": "09:30",
+ "roomsUpdated": "10:01",
+ "newsUpdated": "10:01",
  "rooms": [
   {
    "name": "Langbordet",
@@ -18,9 +18,33 @@
   "allergens": [],
   "tomorrow": ""
  },
- "news": [],
- "tickerUpdated": "08:57",
+ "news": [
+  {
+   "title": "Våpenhvile i Ukraina",
+   "text": "Putin hevder at våpenhvilen holder, mens Ukraina melder om flere brudd på avtalen.",
+   "src": "VG"
+  },
+  {
+   "title": "Frykt for kvante-hacking",
+   "text": "Det oppfordres til at myndighetene tar grep mot trusselen fra kvanteteknologi mot digital sikkerhet.",
+   "src": "VG"
+  },
+  {
+   "title": "Sykler for å besøke eldre",
+   "text": "83 år gamle Tor Bjørvik sykler to mil hver tirsdag for å besøke eldre.",
+   "src": "VG"
+  }
+ ],
+ "tickerUpdated": "10:01",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Frykter kvante-hacking og ber myndighetene gripe inn"
+  },
+  {
+   "time": "I dag",
+   "text": "83-åring sykler to mil for å besøke eldre"
+  },
   {
    "time": "I dag",
    "text": "Putin sier våpenhvilen i Ukraina holder"
@@ -95,8 +119,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "D4MSYKAAg1l0/1lGsstVbq6YWKdTA1nR2t2oOtBvwfiE52WvHzzThjdJtYcAc5eqyRyyfRXzw//ZIA+BGQZ6qXRa3jrbr1YCTZhgkdvV0aZ3FTWaslOcXvkjiI4n0EDLLXO+3XgczzX7LizikkT3ha34ly8NvM36NtGRWuTucgShs828gGDXnDmDGbZw0OpkIJR80LqwT9xHGfIvJJM3Mp1oRTYnBhnO14lbU5htiAq6Aw3zoiQSLoYGz0YpJOY9lGmVDa6QsARHMFey0Z5wVZdsBYvAdj/AAbAkOwXhRcYAkdw7HA9KJtXFpsXt9hrwGkLnn/CUrdoGpC9x5ytNZw==",
-  "iv": "b/uLrloT09+RRAkm",
-  "ct": "p/5Ryc/YLnNDc1ZRuzDzURAkyNb5xs3wyAGI9Th+Fq0Sb45xVADM5HeD6/63/IXNQAU/MpbS3gj5eiCBcCWXn8bIsxP7RR2MoSqf4Q/T9i8tM9y88XJAc+Cmnrpou7wtLqTcP7sTLPLK7yuaAiHE8A=="
+  "ek": "DSzoVKEkwRPwvs+Z7BcLbScRMlaUrh3kMXo/luzKJDw6YznWxJns3DFNr13G3WIgVfbgG2FLKVxp+g8wMpiDT1O4xyqXAUCyTWxdRPBuskh3GvjjMJU2IH0COliTdyyKHMdSBSR0usf6FOoZt2rKOvI7wGxJp5PGsmIF2yKSKUklNxyWHT3EFtqkmDp/Y1HTeUWsTuMAW4PqbY0wPTEEnyey1vwBs3mPkvTIZcFdZRcYxlAEjQ1pjE3gZDsI4uhCmni1G/m4DYnM0ZT9CKmfyjsyzDFpHY6IYabOOuGp1eZDSWbv2VhUsZdKol7IWfUGORi/sSyGmxaLQZJ08YbhdA==",
+  "iv": "gY1x0oapUS5v7MP9",
+  "ct": "lFqyUNIdXJ2EfUVgmKavvslSprAjGYqZjwkXuAurru6XQy4sLPPMDguOVGtZ6meBuQvUbPIYSqkph5sJyfCdscTYbwsrHONwM1GRWyCCAGsDfB4H00JBM5tvq6FUcEkxX8uxTNl9rEaAqJJa9x1Q0g=="
  }
 }
