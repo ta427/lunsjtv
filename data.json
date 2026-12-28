@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "roomsUpdated": "10:55",
+ "roomsUpdated": "11:52",
  "newsUpdated": "07:56",
  "rooms": [
   {
@@ -25,19 +25,27 @@
    "src": "Finansavisen"
   }
  ],
- "tickerUpdated": "10:55",
+ "tickerUpdated": "11:52",
  "ticker": [
   {
    "time": "I dag",
-   "text": "DNB bekrefter datainnbrudd og tar saken alvorlig"
+   "text": "Kraftig uvær kan gi kolonnekjøring i Sør-Norge"
   },
   {
    "time": "I dag",
-   "text": "Norsk kreftforskning kan endre behandling av føflekkreft"
+   "text": "Norsk-cubaner kommenterer USA-aksjonen mot hjemlandet"
+  },
+  {
+   "time": "I dag",
+   "text": "Mina Fürst Holtmann kjørte bra i første omgang i Gosau"
   },
   {
    "time": "I dag",
    "text": "Cor Dekker videre til åttedelsfinalen i dart-VM"
+  },
+  {
+   "time": "I dag",
+   "text": "Norsk kreftforskning kan endre behandling av føflekkreft"
   },
   {
    "time": "I dag",
@@ -53,15 +61,11 @@
   },
   {
    "time": "I dag",
+   "text": "DNB bekrefter datainnbrudd og tar saken alvorlig"
+  },
+  {
+   "time": "I dag",
    "text": "Arsenal vil ha flere VAR-kameraer i Premier League"
-  },
-  {
-   "time": "I dag",
-   "text": "Siri Lehland ser tilbake på en skrekkfilm"
-  },
-  {
-   "time": "I dag",
-   "text": "Frykter hundedrama i Downing Street"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -109,8 +113,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "je3sqapTlcB+zcOD2NLykjy2D5LXnDlKXiGSy0Fx2s7EaKrZAcxvDzthZzNvulGrLqDqF+TGAYmYm70uarOWjGjmAi0Kv69XP2z0lC0EExWiIN3MefTSqT4DxU6JXFZgSory2NGs4PX3v29zBrOQYas22BvP/DOGCYgHmbhQUBQs/wjftj3X1FYbQ9k9NUNB5hcq/oi2MIRInBSXu7fApUiIHPJcQiuPrkv9820yG8cMBZy9zVqqWYILKQAs0BBvHlkUDxL9YYMOtjGIGDK/VZDfCUyg4J19ng0cXfDVpHF12sO1T29wwdoqQ+8fNGq2+27NPQgOI1KPCX4Zs+fHqg==",
-  "iv": "lPZ9N/Y5Uddw+Ho2",
-  "ct": "oLZ0QB739WfBxxDqdlAkeT1V4t2hKR+AZKM9gIshcnKJWsgXYtdeC6w6LaFbs3pUm7O5/+RlKDNRU/mL0rTfbgpeAuJaLdFfAAF4Iy+KMYLU/gBld+cM3q6w4rugAf7jgvDpo+vWeAlf7IXtjOsiZQ=="
+  "ek": "tCitfUt4/xUN80H8z5IbsNQa/YD6xe7Mbz25HbeezByWBijo9eEtNiFX+OIFQB+Nc85YPo7SZsDekcCHfGPUUx342mYv/AqO6gwuxzKCHldmydkSC6FyPlgfiatN2L7cYIx9QImsCFAwOOqGozdj4u871jfmqjD/Ek0pzR7xxlPbEzTeno3hLSA1Rr6SO5Q77/vmnxLwG4RGNh98tvAzcuy2FweJu+TX7JqjNDya3LLhshCVn/Pi/iWQ/2MnaF04KKUdl1/fpGLTtYuxvx9bOsy85tIm8lGY58cGNWDpm3RrfgVFUD9DM5kLrPGgXWcl/u0U4Fkl36XjIwt1+We2/Q==",
+  "iv": "QJvzidcFFhVAMdzM",
+  "ct": "CRlSEBI5CXrV0WotwBVaWYJSNQwBlDx69DKNNvyi7LPSiDGuF17kEl2diK3M5VqXwqVlOn5JZRxBjk5qhekEcOj1gXJVG1qUwT8JboBKOf+Ibn81D145HwYrohGCMt0P+VMjZ57ZfT/3mqouHdd23g=="
  }
 }
