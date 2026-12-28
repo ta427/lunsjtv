@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "roomsUpdated": "11:52",
+ "roomsUpdated": "12:52",
  "newsUpdated": "07:56",
  "rooms": [
   {
@@ -25,11 +25,11 @@
    "src": "Finansavisen"
   }
  ],
- "tickerUpdated": "11:52",
+ "tickerUpdated": "12:52",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Kraftig uvær kan gi kolonnekjøring i Sør-Norge"
+   "text": "Dette vet vi om USAs aksjon mot Cuba"
   },
   {
    "time": "I dag",
@@ -37,7 +37,7 @@
   },
   {
    "time": "I dag",
-   "text": "Mina Fürst Holtmann kjørte bra i første omgang i Gosau"
+   "text": "Kraftig uvær kan gi kolonnekjøring i Sør-Norge"
   },
   {
    "time": "I dag",
@@ -61,7 +61,7 @@
   },
   {
    "time": "I dag",
-   "text": "DNB bekrefter datainnbrudd og tar saken alvorlig"
+   "text": "Mina Fürst Holtmann kjørte bra i første omgang i Gosau"
   },
   {
    "time": "I dag",
@@ -113,8 +113,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "tCitfUt4/xUN80H8z5IbsNQa/YD6xe7Mbz25HbeezByWBijo9eEtNiFX+OIFQB+Nc85YPo7SZsDekcCHfGPUUx342mYv/AqO6gwuxzKCHldmydkSC6FyPlgfiatN2L7cYIx9QImsCFAwOOqGozdj4u871jfmqjD/Ek0pzR7xxlPbEzTeno3hLSA1Rr6SO5Q77/vmnxLwG4RGNh98tvAzcuy2FweJu+TX7JqjNDya3LLhshCVn/Pi/iWQ/2MnaF04KKUdl1/fpGLTtYuxvx9bOsy85tIm8lGY58cGNWDpm3RrfgVFUD9DM5kLrPGgXWcl/u0U4Fkl36XjIwt1+We2/Q==",
-  "iv": "QJvzidcFFhVAMdzM",
-  "ct": "CRlSEBI5CXrV0WotwBVaWYJSNQwBlDx69DKNNvyi7LPSiDGuF17kEl2diK3M5VqXwqVlOn5JZRxBjk5qhekEcOj1gXJVG1qUwT8JboBKOf+Ibn81D145HwYrohGCMt0P+VMjZ57ZfT/3mqouHdd23g=="
+  "ek": "FooPj+0H6vm4X0FITQd3I7safxVDOEV81VMz/v8SmC8WacEVJ/2Q2W9W+b+ECoUdphZNTP1QPO15y8b0DWQWd+HMyHFDhrpbkB5GUl7k3UVBoxJ5JcEOiXYanDeAlUHngOlCqQYJcqY8z+8ipKoYDXZaktInufmO4gvtTd9icgKAvRNuTUXGyei8BBWWlXk4K40l7JZwNCjTPEx3vMnlSkEhYn5+je5P7uGYePYnssNziXoZCSt1nHjr7jFgxok7yj5T9Zjku7erTB0hV1YceoenW5Yb+puKb7UJdM0+/CpAnyWLIzMhhb0QJJCt7qHt3QchmNQuqRE3ToZuvVB+Qw==",
+  "iv": "cg8QJcdy7l95z4Ox",
+  "ct": "585ObI134OyFy4T61D/I3SPVrfBvPanSnoLETZixv+iOJfMWUXIQJnJRpruto365XB96uuhxdI9wf33bzXago3Ys+1op1TjHJMhlfkZVWjxT5jjv2eekPQ/1lNK6m8stEwLSvyeuJRLo50DHUGwFAA=="
  }
 }
