@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "roomsUpdated": "14:50",
+ "roomsUpdated": "15:50",
  "newsUpdated": "07:56",
  "rooms": [
   {
@@ -25,8 +25,16 @@
    "src": "Finansavisen"
   }
  ],
- "tickerUpdated": "14:50",
+ "tickerUpdated": "15:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Hundebekymring i Downing Street"
+  },
+  {
+   "time": "I dag",
+   "text": "Kvinner oppdaget skjulte sporere etter byturer"
+  },
   {
    "time": "I dag",
    "text": "Carlsen mistet overtaket i hurtigsjakk-VM"
@@ -113,8 +121,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "iBKFbA4diEoDScQj2W5fKFPniG8VfCxcl6bvlTxyAY94X/s9nfJGxXnQHhhYq8n46mb5wVOo9VYfS1KhH1jF6Vtv4/Wz3jw6TLEOmdz4jZsynZdXUkvsQV5wUijCmeTX4d1e71YncwcmZfx4lc5gmacIJVAeVfnQVnXUJwiw3zQGlZs9qUYgBqpJyitpKTgeQlUZZ91DMdaVNs+qfLZzesVjgUDXsmE2YhYpxmD58vfxcS3VI9cZ7ORcUyvJ3Khlqqm+RxiiWYvRoaZXIjNZhW/J053041IUUM5OOurhqrxd04gjrKrnnP3ymM1MOJ0DGtuxs6rLv2cfwoCyBqhbRg==",
-  "iv": "HlnAABhpeB1dXbiS",
-  "ct": "0Xq/FM4Q5GrTeI6+YhVJ+dJaHYLye2lTAMT7za6M+i4QsMUjCSGQ9R2TJK69Ahgb1z55BbXY6mooAgutbQf/C37/3wx7Cxa9pW3gGXrRhcU5w/zXrwddM/bHazmVpc4DpEcXlNBvFZb8vcm0wG0MJA=="
+  "ek": "N2cwM2cEf733XrNRQnl6pBibEZDouEcTkjhJiQMyhz7VO6A1BvK6S+UtBN5yOkJuL5dI3exiR9TOdMQaVd/iJQbpqvoYLR1/21U7wLqSznlV2HTbdxsQM3yaScGNacbvCpeMAlmxKmp8SmIqagQva47rZnWAFzLWfLJJ7JJQh31ty1+ECYh3l28QJxPaHLqu5TwoLQhYO31Nh4ntjuBhIG/yvl/MkUqIrl+rNxVRW8QpDqVBKzdunMx24/vitJGhaDY4/uujWGPZrpnp+2BKiyPJS1fB/BIyQm7hAzuNV4xQHOAxhaCScTunUZnmL3KTpwmKQk5KGjqpauaKluCgHg==",
+  "iv": "m63VukWLcvU1Y7lW",
+  "ct": "H/25PgzjN+/IfLs1W1I877uVEGB3ojzBuXEccuN7cwmfRBbP8Knun1+M19BDprNlCnssJyeCFVa7x+xhdyVo/B5MoT+J5sWr/Y0954DBQzMyvtC7S/1PwCndmTZ3tZ1RtGx4brMSYHBIMgtYlzipzQ=="
  }
 }
