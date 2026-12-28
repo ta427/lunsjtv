@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "roomsUpdated": "12:52",
+ "roomsUpdated": "13:50",
  "newsUpdated": "07:56",
  "rooms": [
   {
@@ -25,8 +25,12 @@
    "src": "Finansavisen"
   }
  ],
- "tickerUpdated": "12:52",
+ "tickerUpdated": "13:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Carlsen mistet overtaket i hurtigsjakk-VM"
+  },
   {
    "time": "I dag",
    "text": "Dette vet vi om USAs aksjon mot Cuba"
@@ -58,10 +62,6 @@
   {
    "time": "I dag",
    "text": "Camilla Herrem ser tilbake på håndballeventyret"
-  },
-  {
-   "time": "I dag",
-   "text": "Mina Fürst Holtmann kjørte bra i første omgang i Gosau"
   },
   {
    "time": "I dag",
@@ -113,8 +113,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "FooPj+0H6vm4X0FITQd3I7safxVDOEV81VMz/v8SmC8WacEVJ/2Q2W9W+b+ECoUdphZNTP1QPO15y8b0DWQWd+HMyHFDhrpbkB5GUl7k3UVBoxJ5JcEOiXYanDeAlUHngOlCqQYJcqY8z+8ipKoYDXZaktInufmO4gvtTd9icgKAvRNuTUXGyei8BBWWlXk4K40l7JZwNCjTPEx3vMnlSkEhYn5+je5P7uGYePYnssNziXoZCSt1nHjr7jFgxok7yj5T9Zjku7erTB0hV1YceoenW5Yb+puKb7UJdM0+/CpAnyWLIzMhhb0QJJCt7qHt3QchmNQuqRE3ToZuvVB+Qw==",
-  "iv": "cg8QJcdy7l95z4Ox",
-  "ct": "585ObI134OyFy4T61D/I3SPVrfBvPanSnoLETZixv+iOJfMWUXIQJnJRpruto365XB96uuhxdI9wf33bzXago3Ys+1op1TjHJMhlfkZVWjxT5jjv2eekPQ/1lNK6m8stEwLSvyeuJRLo50DHUGwFAA=="
+  "ek": "ZYxzjHpjOOXB1dRxvezk8GCNRtPYKtAGbb0FfbEcM5CdCT+2+WUd9VVgzZjdEHSewq8MSd6q/XUSGS++gAqFI1too1fGAs4jE79/S16JgPh0EmVeTxoUf0opZ9XS6NYf0yAun89hqElFAfSn/v8Gi/uB6dvCpthzwbh7jeorQl/mD1IGATsEEdXZTiDHnMKaR+MqGyqPqX+ejI679qzGOjOOwXqI7WtHhdVDWuWljuZs+EW1YCutfWFNQ/4LoJckhu8LDgOE+/P4i+CjbSLJ0y+aMqdVJTzGUJ94PKAy0/6RMIftxh/sFkITKFFLceikJKSxSOdoF/L+Ys4F79e+cw==",
+  "iv": "OJus6PyIRzJBSiJ0",
+  "ct": "KaWpJfYUX3o8PxvAqcFDjJmAFGAzThJMOlK+Gf4zBLcFwN9lyaRR9IRhibz58FMV4JUj1p1EbY0pJ79xZeuWq/cjHm5AefWdEWyvhWG/V5F1XodtVc5nGfY5VD6TPeOAo1XihPQ8xrYlg479cG+pFg=="
  }
 }
