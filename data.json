@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "roomsUpdated": "15:50",
+ "roomsUpdated": "16:51",
  "newsUpdated": "07:56",
  "rooms": [
   {
@@ -25,19 +25,11 @@
    "src": "Finansavisen"
   }
  ],
- "tickerUpdated": "15:50",
+ "tickerUpdated": "16:51",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Hundebekymring i Downing Street"
-  },
-  {
-   "time": "I dag",
-   "text": "Kvinner oppdaget skjulte sporere etter byturer"
-  },
-  {
-   "time": "I dag",
-   "text": "Carlsen mistet overtaket i hurtigsjakk-VM"
+   "text": "Putin forklarer nedskutt missil i Finland med teknisk feil"
   },
   {
    "time": "I dag",
@@ -50,6 +42,10 @@
   {
    "time": "I dag",
    "text": "Kraftig uvær kan gi kolonnekjøring i Sør-Norge"
+  },
+  {
+   "time": "I dag",
+   "text": "Carlsen mistet overtaket i hurtigsjakk-VM"
   },
   {
    "time": "I dag",
@@ -74,6 +70,10 @@
   {
    "time": "I dag",
    "text": "Arsenal vil ha flere VAR-kameraer i Premier League"
+  },
+  {
+   "time": "I dag",
+   "text": "Kvinner oppdaget skjulte sporere etter byturer"
   }
  ],
  "fagUpdated": "22.12 kl. 09:30",
@@ -121,8 +121,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "N2cwM2cEf733XrNRQnl6pBibEZDouEcTkjhJiQMyhz7VO6A1BvK6S+UtBN5yOkJuL5dI3exiR9TOdMQaVd/iJQbpqvoYLR1/21U7wLqSznlV2HTbdxsQM3yaScGNacbvCpeMAlmxKmp8SmIqagQva47rZnWAFzLWfLJJ7JJQh31ty1+ECYh3l28QJxPaHLqu5TwoLQhYO31Nh4ntjuBhIG/yvl/MkUqIrl+rNxVRW8QpDqVBKzdunMx24/vitJGhaDY4/uujWGPZrpnp+2BKiyPJS1fB/BIyQm7hAzuNV4xQHOAxhaCScTunUZnmL3KTpwmKQk5KGjqpauaKluCgHg==",
-  "iv": "m63VukWLcvU1Y7lW",
-  "ct": "H/25PgzjN+/IfLs1W1I877uVEGB3ojzBuXEccuN7cwmfRBbP8Knun1+M19BDprNlCnssJyeCFVa7x+xhdyVo/B5MoT+J5sWr/Y0954DBQzMyvtC7S/1PwCndmTZ3tZ1RtGx4brMSYHBIMgtYlzipzQ=="
+  "ek": "aDiWyzAcBB8yQI9fxpR6apdsoxasGC5z+BYLZbYlm9yGanyA6dnAsG/jsGpOQdnllLpJsMbipIkLpF7WqJP6TD0OYT4SN6flCTnQQGj2PSJyAuq1eSxRFzZ864NzEuXyNY90GT5LmWioeBdcDHVYvmGuNOtz0veE/glzUtQG8zxUnL7nV+mYKGeoTzpRJ8sy1QIp9ogxOeyDNY91T00KqORlMfFp2rPK+8dYvjCoQZj9wKozTJa6xpm28r73l4Y6iXUELjtE6oGks6/E3Nn91nckN+Y5Zg0iyLDnfuZIbztuUWub+N7mCToJM9dYjR9AF/5coTxJ9sqsfTnQRAp4Iw==",
+  "iv": "4TSeA6JSc4kxyVLk",
+  "ct": "JNyabf+u8hUPcshWXkCqTPGmQJrV/pnrQFMYQ2p2uLFGZlz9+8QxpswRVV6qgNVZd9ZU3Pyme57shmBMM63CR5h67mw3zpwAkljctS0rQfjH2Fvbi+7jAForXMr83nvgWSv14zSbG4uMspuK/HmqaA=="
  }
 }
