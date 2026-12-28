@@ -1,7 +1,7 @@
 {
- "date": "2026-12-25",
- "roomsUpdated": "06:56",
- "newsUpdated": "10:01",
+ "date": "2026-12-28",
+ "roomsUpdated": "07:56",
+ "newsUpdated": "07:56",
  "rooms": [
   {
    "name": "Langbordet",
@@ -20,19 +20,9 @@
  },
  "news": [
   {
-   "title": "Våpenhvile i Ukraina",
-   "text": "Putin hevder at våpenhvilen holder, mens Ukraina melder om flere brudd på avtalen.",
-   "src": "VG"
-  },
-  {
-   "title": "Frykt for kvante-hacking",
-   "text": "Det oppfordres til at myndighetene tar grep mot trusselen fra kvanteteknologi mot digital sikkerhet.",
-   "src": "VG"
-  },
-  {
-   "title": "Sykler for å besøke eldre",
-   "text": "83 år gamle Tor Bjørvik sykler to mil hver tirsdag for å besøke eldre.",
-   "src": "VG"
+   "title": "Russiske fly i norsk luftrom",
+   "text": "To russiske fly har krenket norsk luftrom i løpet av året, melder Finansavisen.",
+   "src": "Finansavisen"
   }
  ],
  "tickerUpdated": "16:51",
@@ -123,8 +113,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "chefl4WA2pBpOrcXoVbrYZB1X7XCE39j5mIKyAhxXGABWAzg9GVWu8vV8iNipkTLpK2jNAACJ5lU2muxH33N2V7M6H97NFp2Tbot2uwffNHmn9UuPFRiRnbDBHvdHPunRNdLyod4e7jcA2pZ6XrSRXo1IQYWQMA38Rq3qTWEVnaZG0CUVnSbZz4txI9uJMk2SciKFgzH5PDNFsDkcVj6a4t3dIy51V01Hsr0qmfDUYpQSgbDQXQhgF/Ha328DwPSWC3wE8cBnHDWDunckBEZNVnXHnBtFJs1XLw1pBiGDOu1Ha+yxyqgu6vFHu7U4TOqaEz4PLEuf16HSWnDspoTQw==",
-  "iv": "VhrapmLFCDvPV2u6",
-  "ct": "olu4vYnPTde1j7q4hkC2a35kAhkkzBjMuNZgdqSJWZ2SiPv1mTtvFGLMHXLW+Vj6KzbMuuoDbUbU4ECLGkqZt7q4gtTqbL6pljSWvQtv4i7xnYroFHoxX2gfhwuDg6/JsXDxySH1N9IZucuLoJ9aGw=="
+  "ek": "hIn3zk3h5nheen0hspgdaKvJKqCJ6sM5VGYYZSH87CaeD8v+nww79TphrVsE599Olq3v8Q0ZGjfrr3S+yK55WChPGgNY6kgsKd7ZfTqp8Iins9Trppt5PEYhdxzRKKYQVy/RiJNathzsd7ONZ1w4qGnTpmAqbGkThYtcHMgN8spBjtUgNTa226juCRjV1lSaoVyVWlQxCww7GGMYGnTIGkcQF4piYRR/jhO1ApI7sbrmPjrFn+F06a29eb27UJI0Xcjel22b7UQC0EjoXRK0d2iFSeob4pU+aGNrOvjCgQmytkrLjIi83K1YiyXr+2oKFzYuBNn6K7RZ6HVLJR62IA==",
+  "iv": "7cXkYe/uj4xoKvKS",
+  "ct": "ITHSZFHwC5pOMmpePA2jPWC+Ga0RoDFDqrSPhEA/eTLKh3CDGcR+N/BEmGq/Jt/vqPkkPIVOGYPzOgV1TJ5ArnR/4+iPsBdjy/oFgU5Z/2cmc63yW8Et8zkov6f7u+tIEblVkLI/w126R166JjBM6w=="
  }
 }
