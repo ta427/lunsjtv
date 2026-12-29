@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "15:50",
+ "roomsUpdated": "16:50",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "14:50",
+ "tickerUpdated": "16:50",
  "ticker": [
   {
    "time": "07:14",
@@ -65,6 +65,22 @@
   },
   {
    "time": "I dag",
+   "text": "Mann fant spermhval i båthavnen"
+  },
+  {
+   "time": "I dag",
+   "text": "Rosépepper tilbakekalles fra Carl Heftye"
+  },
+  {
+   "time": "I dag",
+   "text": "Kamma-profil forlater klubben"
+  },
+  {
+   "time": "I dag",
+   "text": "EU vil forby trange bokser for purker"
+  },
+  {
+   "time": "I dag",
    "text": "Eksilcubanere hyller Trump etter USAs angrep"
   },
   {
@@ -78,22 +94,6 @@
   {
    "time": "I dag",
    "text": "Utenriksministeren: Cuba-angrepet er ikke i tråd med folkeretten"
-  },
-  {
-   "time": "I dag",
-   "text": "Ny norsk behandling gjør pasient kreftfri"
-  },
-  {
-   "time": "I dag",
-   "text": "Henrik Ibsen vant kong Haralds pokal"
-  },
-  {
-   "time": "I dag",
-   "text": "Ti savnet etter at bygning kollapset i Leverkusen"
-  },
-  {
-   "time": "I dag",
-   "text": "Syv par forteller om kjærligheten i krigens Ukraina"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "qlDno/Qs/ljxHrg6QdGIh+1TW0EeEkwmm4vEpXuWw+dZM7jeztY2l57fvBpyCQNhzsoVbTBxEHQ0w9hzHLwH0/ttbmO4owN22eTldxZuNbDrzD71hKBax2yAIo6aiv/rdl5S5C64wA9VOc6LuV+3WZjF/BiWNFHLoupm8QINFIZAc0fcUg4+VaSJ3Nsc401Z9C8baXUmjgkd4fZsgBA4gXQTNuRdM8H8I4JR96seDkrPlzYESndbN6OpD8jTICHoCz6QO0RsZ14qDBfdokGbVXXDxa7yzCW8IaSuuQR6f5NaTie4zJKOtvuR1+IdW8g4eMlSNvLw7v2gJzkXT7pSqA==",
-  "iv": "JZID4ZMMCJCxNxjH",
-  "ct": "vnR4B6miVtEmmWmNjS8OkggIsiATAWu1ap8wZDawE8ppU0LWU8PClIjF8VbpyZ4yRTtBxwkaNErlIVYj81/dtHWeDfrKILEAUbwh44qKHcj0yRm5Ly1Hh42YKqyNK1UAizZxm9J1RDs+xZHlz1Y5gQ=="
+  "ek": "iAmZ7Ze+hZTdhrTDxwLsODMNBWfhGH3F8DLDmbPuEQvZBmNpvekcdlcSypdMSWE8RD2R5x1meQ9x0g1ZJFmVn9DedmEsS61D7lGGp+KZHrhqBsOSTKDppCjJpqw7DJ7a0c8uohupxb4y2u1E6qbOd72E22fbWQZHxOL2T7KQwFzW7DAzxm/DBc7/xYgirFlwGLeo0Uz21nqJdLoScokvgOGS2gIy38CE4AXIHAFAnA8fRcdytS1vFvjBB3IzBv7L02WK83YCs87AU85uBD6xPsQRQeWG6rvgw7IU91aBRmxZdveoWG38mX4NZyv9NS2HgAgcJYrbVEvVAslnqWgEsQ==",
+  "iv": "4y3D6ZZpHuNmmCY0",
+  "ct": "A21uz0+C57O+4sOx/AfJPDuWIMtT7ijUpEeDUd5HbxHvNe0ydqgJkuQwUtIHwimKp3QkuudrOTYEeeOE37pzcxkrTQqykVey/cWB3dSd9a1GGk4HdFf4VmTsWjf1RkgC9I/6UZfji7oxNb3mxM0uyA=="
  }
 }
