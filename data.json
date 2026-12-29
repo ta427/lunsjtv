@@ -1,132 +1,132 @@
 {
-  "date": "2026-12-29",
-  "roomsUpdated": "07:58",
-  "newsUpdated": "08:50",
-  "rooms": [
-    {
-      "name": "Langbordet",
-      "bookings": []
-    },
-    {
-      "name": "Ridderne av det runde bord",
-      "bookings": []
-    }
-  ],
-  "lunch": {
-    "title": "Kantinen er stengt",
-    "desc": "",
-    "allergens": [],
-    "tomorrow": "Kantinen er stengt"
+ "date": "2026-12-29",
+ "roomsUpdated": "07:58",
+ "newsUpdated": "08:50",
+ "rooms": [
+  {
+   "name": "Langbordet",
+   "bookings": []
   },
-  "news": [
-    {
-      "title": "Oslo Børs holder seg på topp",
-      "text": "Hovedindeksen står rundt 2.164 og er opp 0,42 prosent etter ny rekordnotering mandag.",
-      "src": "Finansavisen"
-    },
-    {
-      "title": "Brikkeaksjer løfter Asia",
-      "text": "Asiatiske børser stiger på brikkeaksjer, selv om det kommer nye eksportrestriksjoner.",
-      "src": "DN"
-    },
-    {
-      "title": "Kina fordømmer USAs Cuba-angrep",
-      "text": "Kina kritiserer det amerikanske angrepet, mens Cubas president sier landet er klart til å svare.",
-      "src": "VG"
-    },
-    {
-      "title": "Jake Paul tviler etter tap",
-      "text": "Bokseren lurer på om han kan fortsette etter å ha blitt slått ut av Cedric Doumbe i Dubai på julaften.",
-      "src": "VG"
-    },
-    {
-      "title": "Emma Watson har tatt mastergrad",
-      "text": "Skuespilleren har fullført en mastergrad i kreativ skriving ved University of Oxford.",
-      "src": "VG"
-    }
-  ],
-  "tickerUpdated": "08:50",
-  "ticker": [
-    {
-      "time": "07:14",
-      "text": "Jake Paul vurderer fremtiden etter boksetap"
-    },
-    {
-      "time": "05:43",
-      "text": "Cuba varsler svar etter USAs angrep"
-    },
-    {
-      "time": "04:13",
-      "text": "Kina fordømmer USAs angrep på Cuba"
-    },
-    {
-      "time": "03:22",
-      "text": "Emma Watson har tatt mastergrad ved Oxford"
-    },
-    {
-      "time": "I dag",
-      "text": "Uvær i Sør-Norge kan gi kolonnekjøring"
-    },
-    {
-      "time": "I dag",
-      "text": "Utenriksministeren: Cuba-angrepet er ikke i tråd med folkeretten"
-    },
-    {
-      "time": "I dag",
-      "text": "Ny norsk behandling gjør pasient kreftfri"
-    },
-    {
-      "time": "I dag",
-      "text": "Henrik Ibsen vant kong Haralds pokal"
-    }
-  ],
-  "fagUpdated": "22.12 kl. 09:30",
-  "fag": [
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Regelverksendringer fra 1. januar 2027 fra Finansdepartementet"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Er regnskapsbransjen forberedt på kvantetrusselen?"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "21.12",
-      "text": "Aksjonærregisteroppgaven 2026: brevmal og sjekkliste"
-    },
-    {
-      "src": "Regnskap Norge",
-      "date": "18.12",
-      "text": "Slik virker turistskatten"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "10.12",
-      "text": "Oppdaterte tabeller over skatte- og avgiftssatser for 2027"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "07.12",
-      "text": "Enighet om statsbudsjettet for 2027"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "04.12",
-      "text": "Forslag om endringer i NRS 5 om spesifikasjon av særlige poster"
-    },
-    {
-      "src": "Revisorforeningen",
-      "date": "02.12",
-      "text": "Skatteetaten svarer på spørsmål om elektronisk fakturering"
-    }
-  ],
-  "roomsEnc": {
-    "v": 1,
-    "ek": "QWu/UrjVgxWRTuI9uqvT5RHA9QItPxKGUIcGXw13rVkoj88xN5hdzyxbjwPSfzFNeLB+uIvAjP1RvhdKks11kMVxbo+gqoe7DP6L/5XuK1AndZgnOymDET1WYBGx+80RrqMrtr1w4CjFJGq4eV6zJrso26/axCWMExJzTPHCNpoUOAQxPUopquhWQR3HFW7HSL6Ay7ktCoThMif5AgEtKQaZzkBuN8unFz5UZEE+mciI/3fjDg9rztuRNGN1+oz4/ByYlAsMvxsdSZf6tHhem6/i1NZmtGj68aaqYQBZhSM42s1YjP2Ug/pa1h35+JaZYLF8DE/elaA+kPV0VuQ+YQ==",
-    "iv": "WEX1sHFus9aSFqOF",
-    "ct": "1A0eL4+aXdum/vqzmrRSM0T0DDUJZFFyuCH0uT79a223gjnaQ5WvZlKXCCYmHch/oOXlFDGgxrTqAGndO8NDxl5QhvG9dpZ+br0gPvVK2bWpnVY1GXch/NCiqx2f6dl68lovL/5rTX03P9cwkbAlvg=="
+  {
+   "name": "Ridderne av det runde bord",
+   "bookings": []
   }
+ ],
+ "lunch": {
+  "title": "Kantinen er stengt",
+  "desc": "",
+  "allergens": [],
+  "tomorrow": "Kantinen er stengt"
+ },
+ "news": [
+  {
+   "title": "Oslo Børs holder seg på topp",
+   "text": "Hovedindeksen står rundt 2.164 og er opp 0,42 prosent etter ny rekordnotering mandag.",
+   "src": "Finansavisen"
+  },
+  {
+   "title": "Brikkeaksjer løfter Asia",
+   "text": "Asiatiske børser stiger på brikkeaksjer, selv om det kommer nye eksportrestriksjoner.",
+   "src": "DN"
+  },
+  {
+   "title": "Kina fordømmer USAs Cuba-angrep",
+   "text": "Kina kritiserer det amerikanske angrepet, mens Cubas president sier landet er klart til å svare.",
+   "src": "VG"
+  },
+  {
+   "title": "Jake Paul tviler etter tap",
+   "text": "Bokseren lurer på om han kan fortsette etter å ha blitt slått ut av Cedric Doumbe i Dubai på julaften.",
+   "src": "VG"
+  },
+  {
+   "title": "Emma Watson har tatt mastergrad",
+   "text": "Skuespilleren har fullført en mastergrad i kreativ skriving ved University of Oxford.",
+   "src": "VG"
+  }
+ ],
+ "tickerUpdated": "08:50",
+ "ticker": [
+  {
+   "time": "07:14",
+   "text": "Jake Paul vurderer fremtiden etter boksetap"
+  },
+  {
+   "time": "05:43",
+   "text": "Cuba varsler svar etter USAs angrep"
+  },
+  {
+   "time": "04:13",
+   "text": "Kina fordømmer USAs angrep på Cuba"
+  },
+  {
+   "time": "03:22",
+   "text": "Emma Watson har tatt mastergrad ved Oxford"
+  },
+  {
+   "time": "I dag",
+   "text": "Uvær i Sør-Norge kan gi kolonnekjøring"
+  },
+  {
+   "time": "I dag",
+   "text": "Utenriksministeren: Cuba-angrepet er ikke i tråd med folkeretten"
+  },
+  {
+   "time": "I dag",
+   "text": "Ny norsk behandling gjør pasient kreftfri"
+  },
+  {
+   "time": "I dag",
+   "text": "Henrik Ibsen vant kong Haralds pokal"
+  }
+ ],
+ "fagUpdated": "29.12 kl. 08:12",
+ "fag": [
+  {
+   "src": "Regnskap Norge",
+   "date": "22.12",
+   "text": "Når systemleverandøren blir hacket: dette må regnskapsfører gjøre"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Regelverksendringer fra 1. januar 2027 fra Finansdepartementet"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Er regnskapsbransjen forberedt på kvantetrusselen?"
+  },
+  {
+   "src": "Regnskap Norge",
+   "date": "21.12",
+   "text": "Aksjonærregisteroppgaven 2026: brevmal og sjekkliste"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "28.12",
+   "text": "Tvangsmulkt hvis skjema over reelle rettighetshavere ikke er levert"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "22.12",
+   "text": "Forlikskostnader var fradragsberettigede for hotellkonsernet"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "18.12",
+   "text": "Forenklinger i regnskapsloven: ikrafttredelse 1.1.2027 og overgangsregler for 2026"
+  },
+  {
+   "src": "Revisorforeningen",
+   "date": "18.12",
+   "text": "Endringer i lover og regler fra 1. januar 2027 fra Finansdepartementet"
+  }
+ ],
+ "roomsEnc": {
+  "v": 1,
+  "ek": "QWu/UrjVgxWRTuI9uqvT5RHA9QItPxKGUIcGXw13rVkoj88xN5hdzyxbjwPSfzFNeLB+uIvAjP1RvhdKks11kMVxbo+gqoe7DP6L/5XuK1AndZgnOymDET1WYBGx+80RrqMrtr1w4CjFJGq4eV6zJrso26/axCWMExJzTPHCNpoUOAQxPUopquhWQR3HFW7HSL6Ay7ktCoThMif5AgEtKQaZzkBuN8unFz5UZEE+mciI/3fjDg9rztuRNGN1+oz4/ByYlAsMvxsdSZf6tHhem6/i1NZmtGj68aaqYQBZhSM42s1YjP2Ug/pa1h35+JaZYLF8DE/elaA+kPV0VuQ+YQ==",
+  "iv": "WEX1sHFus9aSFqOF",
+  "ct": "1A0eL4+aXdum/vqzmrRSM0T0DDUJZFFyuCH0uT79a223gjnaQ5WvZlKXCCYmHch/oOXlFDGgxrTqAGndO8NDxl5QhvG9dpZ+br0gPvVK2bWpnVY1GXch/NCiqx2f6dl68lovL/5rTX03P9cwkbAlvg=="
+ }
 }
