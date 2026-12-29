@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "12:50",
+ "roomsUpdated": "13:50",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "12:50",
+ "tickerUpdated": "13:50",
  "ticker": [
   {
    "time": "07:14",
@@ -66,6 +66,10 @@
   {
    "time": "I dag",
    "text": "Eksilcubanere hyller Trump etter USAs angrep"
+  },
+  {
+   "time": "I dag",
+   "text": "Barnehagestreiken fortsetter inn i det nye året"
   },
   {
    "time": "I dag",
@@ -137,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "HVjYh44ANn011ipHYdYVteAI/S88s8Yi832o7zthCFqageiSn9Isb/hocld77N1SBBjc/QMXOiFgmFX1QA525MFdvqVY40b4q3L4WP8vdS+2PhgtlrwOhXrBiCkBghf5nhL0e9v676AOswgZeHUW5s2Kp/vw1vh8b++xL9ivus8L0QKtG3VmuGke6iVq7M6M0YDB8WtlnnYxcHax/B7CQUT6cao5Jnl2VCuodhH90dhh6AOrpL+cnNEy+fAHxUYM4cThROPLgBw9qijnRYlp0PXYa4K/N8cRznswz/WVlCnfM9rauC9Svq2HgVRJJrL66TruCLkWSOgk0tpx15XKbQ==",
-  "iv": "rN0qPWX7mFPHLid5",
-  "ct": "TZYwMDo/XyZxRLYPRhsUM+Kkecc7HR9Oa0gRgVE4ojwHLNaLFoAVd1O9cTLamWP6TtJDYKwNyMev+i+HUupUZ4s9EHE41LpVyXp3vR/Tpc94ARO235sY4owD44RmK8PmPTlsbARCrlDoPNqC7fjmaQ=="
+  "ek": "O08R2zhcAvJh+BNzFEWUmln+Psa60hOXpu2oxeuKHOk9q1cC2q6v/YGkXrl6ePp48yUzUpdkGq+X2zwqDRCTFrvzpvRCopRan+Gy6M0FW3aZLZDO0f5JyXzhE5SxlhsQwaYTOnWNjqNFiMMuDplCB/EE8E7ZzbKnQ73U/m7rS2GdDgc09IGON9Z7t7zVuqdvj3FKI+ssWYTmIWFMeTi8/ay2148jqjvMjH0cy57oY5x+koG0vcym1DbTQh36mER0zteMOK/DTzVI4T9T4tvWusbCIEGO5ELLGAVNYqtISFtM3ETZ3CEH9tmLHDM5DMN9fq+JWg2shKTv71nMHYjfvg==",
+  "iv": "/C5jMj1kaM+r9jLN",
+  "ct": "23RR4ibv9RLzrSru+3iYsuQrrWVEAqyznss4Di7Jm69fZWtj/0E0W4EkrqJGKqg9q1ZXGiWMD8OTEMvRvu+ZyR/a5F1zRCgEsqGKqXC2+1uTW6IGDu+skRDkVRpXCLta8Fx4jF+z0e2zokwealHS/g=="
  }
 }
