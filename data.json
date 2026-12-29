@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "07:58",
+ "roomsUpdated": "08:50",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -78,6 +78,14 @@
   {
    "time": "I dag",
    "text": "Henrik Ibsen vant kong Haralds pokal"
+  },
+  {
+   "time": "I dag",
+   "text": "Ti savnet etter at bygning kollapset i Leverkusen"
+  },
+  {
+   "time": "I dag",
+   "text": "Syv par forteller om kjærligheten i krigens Ukraina"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -125,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "QWu/UrjVgxWRTuI9uqvT5RHA9QItPxKGUIcGXw13rVkoj88xN5hdzyxbjwPSfzFNeLB+uIvAjP1RvhdKks11kMVxbo+gqoe7DP6L/5XuK1AndZgnOymDET1WYBGx+80RrqMrtr1w4CjFJGq4eV6zJrso26/axCWMExJzTPHCNpoUOAQxPUopquhWQR3HFW7HSL6Ay7ktCoThMif5AgEtKQaZzkBuN8unFz5UZEE+mciI/3fjDg9rztuRNGN1+oz4/ByYlAsMvxsdSZf6tHhem6/i1NZmtGj68aaqYQBZhSM42s1YjP2Ug/pa1h35+JaZYLF8DE/elaA+kPV0VuQ+YQ==",
-  "iv": "WEX1sHFus9aSFqOF",
-  "ct": "1A0eL4+aXdum/vqzmrRSM0T0DDUJZFFyuCH0uT79a223gjnaQ5WvZlKXCCYmHch/oOXlFDGgxrTqAGndO8NDxl5QhvG9dpZ+br0gPvVK2bWpnVY1GXch/NCiqx2f6dl68lovL/5rTX03P9cwkbAlvg=="
+  "ek": "I+xCCY30O/7xIlU2X3whcQKP1sRPnKJndCpDyR00PoAFw8/C0ewHnHRQwwpAS1bCLOcpIujuOKjuzfntBX+YWtNZ7tGYRrmvuIo0l9aOhnyaSL7AZvGCGRD+NsBlqAoUNJG3p6osSEGnkaX182s2H/OjBHh96aaiZGTWYU7LxBF9vGixreiT/SpoEAhOBlstxv4qC2QAxRE48m3DqB0l8kwEhkerfyB9GcBNMpsxD83TYEWvuZVThkcU/vT8OjgGCZ72yo8hSG+2T6X7FKL0SQY81gYHixVMVmXaRi8i2ZMVc/GBBZ/PpYmP+WY5sOXRQnDuNr+F5H++XkFZP3xAgQ==",
+  "iv": "ZLgmro3G8uecnpTd",
+  "ct": "daWfq96QMecDxf0xwMEHYIOREAyGIJRbNFK4MPLYiNsn4ixt6PSqZBOMP3CegIyR6gP/436L7/olqPtOyUeV+Heq+uI1FGKcidQzZzvP4TF0jZbtF7rEeF9HYwIUbFo8Gy2ZaJiEPFZ6mZGsuTfwjg=="
  }
 }
