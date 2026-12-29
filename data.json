@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "09:50",
+ "roomsUpdated": "11:50",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "08:50",
+ "tickerUpdated": "11:50",
  "ticker": [
   {
    "time": "07:14",
@@ -62,6 +62,10 @@
   {
    "time": "03:22",
    "text": "Emma Watson har tatt mastergrad ved Oxford"
+  },
+  {
+   "time": "I dag",
+   "text": "Eksilcubanere hyller Trump etter USAs angrep"
   },
   {
    "time": "I dag",
@@ -133,8 +137,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "kTmumVftntuFWubfiMOC7JXPIxrXUruNHytBk5stHxwXnz+uRLkCIhSCQQkrO2UnjSmK0Xb+0+RFfPHdzBSN9My2o14GhY2rSTxxJxSzPADMkCo5qRFBEd6Pm1Kx8v0zcSnrui8ChzqEwHD8POSuWX/aQbTUono/qOmMysAjXr7cKSt7WNUUysGBO7BAPPE0zlHJu6vjSlaHFWqlU20L17/ueyOKbzDLN7aAN9HDLiIpD93ACZwWIHg8yytIVHvS3Nag0w+XI4gljSCL3qCapzcVh8YyOiy76zCpcZOFfxL3hsPjpBQTlsVroOiWRSUbX7XEyTreuYG+RWekHzxnZQ==",
-  "iv": "liFDcBd8IwiqtgMV",
-  "ct": "4MGaDz35T49Fnn3kqRALkIQxcLimC0ssx2yAlSvu9/QaGDQIIPm57IsCgwtN8UHuyCL0Em+IIkmet67qAk92pMpbV/bgobB4uiwNrU65MLDjh6V50+M6bNAJOMz7iGqIeRC687EKLtiamjjzBMeZtQ=="
+  "ek": "PwgNLbGEZ7SyNM+sK4WdaAOy8ap6W4TvIKcUv+u5FPJwSFc5oS9H5+A5zX/TO82/Og248JAikvGp9mtZ2Ng+mnKVIJd8d8MSoTKr65qyJA0y7I0Flpk73kAMckikl1f1JJWl+gv91KDL1bgCNHz2mKKVPvGsU+vaE0AeWNKrdFNIhAuGAB623fLJ+ApdHx0oCwv9BWsW1cis3Q2PQ7UTqHHb1I6ivkKyriHrozk8PPSieSSHMxcQeN5QgXqRODWDZklETdn4SL5Ene1UHcBFGtkMlmrnfCJq3bSuc2yEUbBeX9QhQ5FFJ43eKg5OrZgS4bXNe2EEDJKBA/gKqWp2Ew==",
+  "iv": "kyWMyC2FR9mttgl3",
+  "ct": "in1p9ofqKIR+KHfsIZhs2yP0plKOO+64mWq5cQc+1ZuKc5+un+1F/vQ4gNIqFKDJKfMJAYaQMGFEYToL7M7xELI7V3FyFIjW/PEQ+bAWjhAdMo6wkig6BKZE2yt328aa5GY3IW8XoDAXyiTBkf8Pgg=="
  }
 }
