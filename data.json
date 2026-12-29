@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "13:50",
+ "roomsUpdated": "14:50",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "13:50",
+ "tickerUpdated": "14:50",
  "ticker": [
   {
    "time": "07:14",
@@ -141,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "O08R2zhcAvJh+BNzFEWUmln+Psa60hOXpu2oxeuKHOk9q1cC2q6v/YGkXrl6ePp48yUzUpdkGq+X2zwqDRCTFrvzpvRCopRan+Gy6M0FW3aZLZDO0f5JyXzhE5SxlhsQwaYTOnWNjqNFiMMuDplCB/EE8E7ZzbKnQ73U/m7rS2GdDgc09IGON9Z7t7zVuqdvj3FKI+ssWYTmIWFMeTi8/ay2148jqjvMjH0cy57oY5x+koG0vcym1DbTQh36mER0zteMOK/DTzVI4T9T4tvWusbCIEGO5ELLGAVNYqtISFtM3ETZ3CEH9tmLHDM5DMN9fq+JWg2shKTv71nMHYjfvg==",
-  "iv": "/C5jMj1kaM+r9jLN",
-  "ct": "23RR4ibv9RLzrSru+3iYsuQrrWVEAqyznss4Di7Jm69fZWtj/0E0W4EkrqJGKqg9q1ZXGiWMD8OTEMvRvu+ZyR/a5F1zRCgEsqGKqXC2+1uTW6IGDu+skRDkVRpXCLta8Fx4jF+z0e2zokwealHS/g=="
+  "ek": "W0LaIZBYkkT1s6t6pACEj5mNj/qyh9M9cunNsbOL1w+vjdKQt2lQFqkZKNPMb+7xkQKM/JoZv91U574on9e/vBE1XvAC2OlEKhRK76VI1MtH/JxVcwYJkCg0Hlcm5NDVvT8/IBmXxaXaF4GkngRmUqWQJLR3UhRotMpDQUt4PVpdtL+UQPXasxHmSOoGsB61A+vDbyzWAb9mwToUUyImvmBQRPlGootrRbLCaFo9zp0ccQsNXd388cgGK90e9UDrs/8XGibcHiBOJ0QuZlSGf9t/+MDpn6MYI8wa1PX8daD1imAUG8nxxD6CVo8sqUtwLUo9RFvjmkJU8sEk1mAW/A==",
+  "iv": "dxT6yGao0r5BeDsd",
+  "ct": "E1tb/T7jWW+POJ1rdIDunDnxz6KLKxAZFz0bUYXQoAU65sF5Ix7piMWz9Z+pRdixebGG3lVGMvAgBouBYFPddXi1wahNJe8eBxqEdWlqNr3zzMDOotzkWvt2yvALAdDl0IUyUkIVuisZrunfUHwsQA=="
  }
 }
