@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "06:57",
+ "roomsUpdated": "07:55",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,55 +45,35 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "16:50",
+ "tickerUpdated": "07:55",
  "ticker": [
   {
-   "time": "07:14",
-   "text": "Jake Paul vurderer fremtiden etter boksetap"
-  },
-  {
-   "time": "05:43",
-   "text": "Cuba varsler svar etter USAs angrep"
-  },
-  {
-   "time": "04:13",
-   "text": "Kina fordømmer USAs angrep på Cuba"
-  },
-  {
-   "time": "03:22",
-   "text": "Emma Watson har tatt mastergrad ved Oxford"
+   "time": "I dag",
+   "text": "Norge tapte stort mot Canada i ishockey-VM for juniorer"
   },
   {
    "time": "I dag",
-   "text": "Mann fant spermhval i båthavnen"
+   "text": "Dart: Cor Dekker ristet superstjernen Luke Littler"
   },
   {
    "time": "I dag",
-   "text": "Rosépepper tilbakekalles fra Carl Heftye"
+   "text": "Rubio: USAs tålmodighet med Cuba er ikke uendelig"
   },
   {
    "time": "I dag",
-   "text": "Kamma-profil forlater klubben"
+   "text": "Værmeldingen for nyttårsaften: her er best forhold for fyrverkeri"
   },
   {
    "time": "I dag",
-   "text": "EU vil forby trange bokser for purker"
+   "text": "Husbrann i Rosendal"
   },
   {
    "time": "I dag",
-   "text": "Eksilcubanere hyller Trump etter USAs angrep"
+   "text": "19-åring tiltalt for telefonsvindel mot advokat"
   },
   {
    "time": "I dag",
-   "text": "Barnehagestreiken fortsetter inn i det nye året"
-  },
-  {
-   "time": "I dag",
-   "text": "Uvær i Sør-Norge kan gi kolonnekjøring"
-  },
-  {
-   "time": "I dag",
-   "text": "Utenriksministeren: Cuba-angrepet er ikke i tråd med folkeretten"
+   "text": "Ektepar fastholdt i Iran beskriver situasjonen som et mareritt"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +121,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "luLwyQA0+uP7M3fOQgCsrdGFXYLQClaqT2B+ONX8sIis/RLA86Sx6K7wNSRz4WbbPSBjanQm/OLPTqmta6ekFnd6vCOhyCOCnGbMU2sLL1wDMvigTGgBvishXffK7fdkjPu3Gm9917SQa1cUCCtdTpX7qYY2hNgJj20Jk0ryKx/pXinTyMNK0Air8qhXR5DXoQmKovL0whpfUEqxWsJ3xZoWyTgcE5PCKojX7w81Oawi6OioGWWWe2gu2Rzc7NHAQb9QD7n23FXEVNIfSuZ/p2wVwRXQHTPBpWo2o6xJCQJeqwNx0JgOOO7UVt23Dq2zIukNEdO4dhjUPnFKSXu+8A==",
-  "iv": "7ep61Q0YD+CimKrE",
-  "ct": "jyedWQs2svNSYjlF+NZiP0EQxpKpkpdDMHoxAIe5vCD/jsPPA9fcDOKr/EqMElhXUI2tcIrQVjivnVRjPcuXW/Rogb6UiLOQuF1yVFwLdSxW2uNHSeGX+ytJa8sVvJsyj39CIYCmyx31J3+pze9DCg=="
+  "ek": "tV5QQ6esugB/YpgKLzFkikVIlSAngiODnigTIkpD4MVN5ITl1LgmLhBnAqkKfnpxf19HmGpQe7T+h9+eEgv1PEceSdLxQJjTKubnHfSXmqX69ng5fFnKAimuK9diDiurfqwYZnUKqwlwCtg3pJBF27NtWEGcO4/isM5ulLvgOgLjYmT2CLjJKHb5bLgICRFqNinUu5RATH3mnnC0xndxBzPHiCMRZ3a3tsPGiLt9Hrwt/m1h/5lXFIVw6Lj3/a7pT0rH4M4up4sXAIEhlYWmSPwGfNUXBAa8N6AVqNhOYwNEoZWv3MC9cO+UwYw3KwVPVtr2QvaNGIpEwmkB/Wkwyw==",
+  "iv": "fqucan6akp/4lh4v",
+  "ct": "apAN0Iqtnh7+SiSQwAMqw27C5fqJqveVkJRzzH3ENTE0rjvsWKD4iOOzVpllxboSzOVQBDpkaF5jKrAnc/WpQkjKRZkDalKhzT8NsFRvi9a/SIwLj4h/juPrO5ULIOQ1clqPpoh656jtpzfZmLfjfQ=="
  }
 }
