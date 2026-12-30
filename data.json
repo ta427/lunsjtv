@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "roomsUpdated": "07:55",
+ "roomsUpdated": "08:55",
  "newsUpdated": "08:50",
  "rooms": [
   {
@@ -45,11 +45,11 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "07:55",
+ "tickerUpdated": "08:55",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Norge tapte stort mot Canada i ishockey-VM for juniorer"
+   "text": "Norge tapte 1–7 mot Canada i junior-VM i ishockey"
   },
   {
    "time": "I dag",
@@ -57,11 +57,11 @@
   },
   {
    "time": "I dag",
-   "text": "Rubio: USAs tålmodighet med Cuba er ikke uendelig"
+   "text": "Værmelding for nyttårsaften: her er best fyrverkeriforhold"
   },
   {
    "time": "I dag",
-   "text": "Værmeldingen for nyttårsaften: her er best forhold for fyrverkeri"
+   "text": "Køkaos på Gardermoen, folk har stått nesten en time"
   },
   {
    "time": "I dag",
@@ -121,8 +121,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "tV5QQ6esugB/YpgKLzFkikVIlSAngiODnigTIkpD4MVN5ITl1LgmLhBnAqkKfnpxf19HmGpQe7T+h9+eEgv1PEceSdLxQJjTKubnHfSXmqX69ng5fFnKAimuK9diDiurfqwYZnUKqwlwCtg3pJBF27NtWEGcO4/isM5ulLvgOgLjYmT2CLjJKHb5bLgICRFqNinUu5RATH3mnnC0xndxBzPHiCMRZ3a3tsPGiLt9Hrwt/m1h/5lXFIVw6Lj3/a7pT0rH4M4up4sXAIEhlYWmSPwGfNUXBAa8N6AVqNhOYwNEoZWv3MC9cO+UwYw3KwVPVtr2QvaNGIpEwmkB/Wkwyw==",
-  "iv": "fqucan6akp/4lh4v",
-  "ct": "apAN0Iqtnh7+SiSQwAMqw27C5fqJqveVkJRzzH3ENTE0rjvsWKD4iOOzVpllxboSzOVQBDpkaF5jKrAnc/WpQkjKRZkDalKhzT8NsFRvi9a/SIwLj4h/juPrO5ULIOQ1clqPpoh656jtpzfZmLfjfQ=="
+  "ek": "QzVoh+iCz73e9JemIDIAV7SyR5HxDs+K7s6HvS62MX7nbVpTsv3pO9aPmvStshjrC2Zy7ZuVtaJaRtN8iPQldIwwflKHY9BQkzswZDjim3Q9+aQyeP5dw4ARQGAlDf7cu8Bpzqs7D6/RMRcgSqDVTMbr7Fr37H5WNkYEGAtXnS2U8M+bPlas8OLgfj1xvnOc57OxsyBNUXx/V/o256XPXEFUO6eheAtneKaHuNpx1Z/X5jkJXw+9boe18EuilsBUo5Xu+d0o+0TJS0+2uTFFQATXd4AkV3bkEh2WyQhgLop0nUvtIu6YUPxFzQH4Jt3Uq4xnKfDo+fFEvVk+K7KiFg==",
+  "iv": "TfR8jBGTJBqmRNRt",
+  "ct": "uIRsXhb5egWhi1Jaj51WJte9ZTt4w0WMsbZfZEwIfJJkALFhpDGyqVDqyc7z2fIht5xyismLLpTeWpkoyPRV10B94dcjxl4U1zuj3gG5OImRXkpEj1AQVkQ8nk0chkumTbbdowjxKR702jE1oliDNg=="
  }
 }
