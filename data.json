@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "roomsUpdated": "14:51",
+ "roomsUpdated": "15:51",
  "newsUpdated": "09:55",
  "rooms": [
   {
@@ -45,8 +45,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "14:51",
+ "tickerUpdated": "15:51",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "11-åring overrasker i lynsjakk-VM"
+  },
+  {
+   "time": "I dag",
+   "text": "Finsk fengslet mann tar pause i sultestreik"
+  },
   {
    "time": "I dag",
    "text": "Gardermoen-kaos: nesten en time i kø"
@@ -86,10 +94,6 @@
   {
    "time": "I dag",
    "text": "Nyttårsværet kan ødelegge fyrverkeriet"
-  },
-  {
-   "time": "I dag",
-   "text": "Formel 1 2027 får flere sprintløp"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -137,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "bSrMVe153xpcsj2R/EGXPf3pOq63F2aHjaiWsyM8eclPP3cNmMGFoxXUnTfk+LlfNKVST8khPgIFo2/hCZEbF9DOMmVSiDUXUn0cFc/DPpmPbIs93VJIKeScbPd9SnPuS+7iDnMgAyv2WIFJJn4M33k2sX49g5sOdeE/pt4i5acTNiRpGxucLj2NWLe50zAt6UjeICxP+KwR8heg1yBKa8Bwgk4UdOH1eGow7GhDmuHqF64qZA80m3nAjxq08yqBsvCOBrvQbWw0N2roSduzxfsD9nRuln2mJQNp9kAObiiLTwjfQITcunkgk5nWNzkbqNwuM9KkbBwRB/gB5LVcug==",
-  "iv": "vi2EDCBUcFp7Snly",
-  "ct": "BTKqy7JKSl7elPnfEHHAXUObB1Q73DMZUf5uItp68M2Cx2fzjKZDm4qiYvC2IK472Edqw6+wVLsTT2lSlRq8D7nsbiR3G50rDqdvPf9iW04rgUN/DshcG08uKv5v2CjNs3SYT51S+8EavA5//D49xg=="
+  "ek": "mAw4vRo4eelODUg1I1L3pFlt7UILDj95UNx8AW7ot8cWAgNO1PKXPoL4xXj1MCgmKNoWNrqb2mMCzp208xnDTL1KUeQk/IxH7XJ6EhWLKsMJTjfgLDjO6Ho3hZy1iJI/PlrdwIWejHXcv24448838RRBTlHac+ljQy2xcaE6pah4Fhz7jf1HSkwY5Kpfkn6BaUmlvZK3vY7+KYHfySWO4R9i7LjE3busn3Arm9FQ2pIhBz7QaCnn2Aq6Liyd2elYimUvufEjCqPAUbP9luLWK+FXuKgyujxL8jjgM9HrvnjTtpi/HTWzP/dv/F/YzIbe99amPwsu2+SVow8JL3wOSg==",
+  "iv": "klkqEfhuoRveAetP",
+  "ct": "+2HtE1vWuubW7G+nd6noRM2oVpLXBhREm2SkKj7i9a5xuBJFj0ZeiWJm11ndZkiLqR69uTvlFDfWPJ23QvCeOhBBJpj4m54TsLTWh5+Ry/xRrTyrY9YWe4Hm+u5zzQ7zSiTXGTlw01i7YRxuSm8t/g=="
  }
 }
