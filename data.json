@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "roomsUpdated": "11:50",
+ "roomsUpdated": "12:50",
  "newsUpdated": "09:55",
  "rooms": [
   {
@@ -45,8 +45,20 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "11:50",
+ "tickerUpdated": "12:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Hundrevis av gruvearbeidere fanget i Ukraina"
+  },
+  {
+   "time": "I dag",
+   "text": "Brandsegg-Nygård noterte ny assist i NHL"
+  },
+  {
+   "time": "I dag",
+   "text": "Værprognose: hvor ser du nyttårsfyrverkeriet best?"
+  },
   {
    "time": "I dag",
    "text": "Nesten en time i kø på Gardermoen"
@@ -82,10 +94,6 @@
   {
    "time": "I dag",
    "text": "Formel 1 2027 får flere sprintløp"
-  },
-  {
-   "time": "I dag",
-   "text": "Heidi Vaule om isbading: livet er annerledes"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "gpqm/76EHjeJIM8Kh2IK/PUPyMmv4+4vb7Fdb8DjH/NHXk0GJOnXHVIiwflyCaqaf36adLyg61dpLWUOBehorknhLyOqIoeHQpuAs/DXV2CELbYf58NbDjj8/LW8eo5+uIGDPbZK14vxNQOdjRrg4yxUUAdrQSOVuu8NDChW8VtFZYN2U3hYPukgmEZgkNERY+6nAWQD+cNzWf/krZdJv++TmF6L3EM3EopIrEW2MWI/dn+PDvGyy9rCFk/+1SeoKne3eFFM/nQFNTXstoE2scPar+SuhjLwmdz2tAO1uBUc2qpFZTUzUR4LeIOAIDtJfRz+XJUlrBdy9ZF+Mk82Fw==",
-  "iv": "ab3pHOemY/unwFiN",
-  "ct": "QULRcUTYsbgB++WmpMXf5b7vgynivqVnxLauBXibrKrQUKs8X22BRKy06jlDvto9mcxIDHVk6htzaBCkw+w4L9x4ItPJ53dj7T9BXc2XKUQGQmv0R2ZKMy2kyd/ZWxk/p/go+Ha5YSBbq4+8mXGXdg=="
+  "ek": "Zx6OOpkJ3fOorKjbVdfStomku6D3nfFbJG/rj8HluM9DTAR3FWz90QmJD2bPI2/08xad8WkbUeCjUFw7vxsG/Z+Q2luFk20C+zYKYyyHEZxFMS8qVNxpYQ5RcmvrCAldpXNmJ2KHEY9z6ZjMgw55q1lf6vBhoIWsilI71+JP35BLcVPDrO3nbE5UUSttyHmQ9TaMnDdEeALiBjOEZS8GE/N2gjL4LtINQi/rOyfSNKPnP3aPSznNnB/dE/VF4YTJvsV3Gz/w6/pKFmBboksdbykbsGdOKbP1KYFI81PjjO3pqnz318LZeJXFpU8lWTVAesD5CRmA5qr/mN83Dh4dfQ==",
+  "iv": "UxpvNLL5T7GUwhxE",
+  "ct": "saczBTvdcC/z6ut4ksbdbJfLmyOoLJEY8ySSUlUNdQWZe6UzzZ6GYTQNiFAViMulUPKhbGZZO/HL2qJdzgd+bocJIIfX5NFV+k8TsjZR1U4K/vGbqFhSCUCs0RcDXdHo/ogfoTPS/ZrsLhkJ3/u0aA=="
  }
 }
