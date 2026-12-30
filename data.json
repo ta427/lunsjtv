@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "roomsUpdated": "13:50",
+ "roomsUpdated": "14:51",
  "newsUpdated": "09:55",
  "rooms": [
   {
@@ -45,15 +45,15 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "13:50",
+ "tickerUpdated": "14:51",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Hundrevis av gruvearbeidere fanget i Ukraina"
+   "text": "Gardermoen-kaos: nesten en time i kø"
   },
   {
    "time": "I dag",
-   "text": "Brandsegg-Nygård noterte ny assist i NHL"
+   "text": "Ole Rolfsrud takker for seg i NRK etter 23 år"
   },
   {
    "time": "I dag",
@@ -61,7 +61,11 @@
   },
   {
    "time": "I dag",
-   "text": "Nesten en time i kø på Gardermoen"
+   "text": "Norge tapte stort mot Canada i junior-VM"
+  },
+  {
+   "time": "I dag",
+   "text": "Brandsegg-Nygård noterte ny assist i NHL"
   },
   {
    "time": "I dag",
@@ -69,27 +73,19 @@
   },
   {
    "time": "I dag",
-   "text": "Norge tapte 1–7 mot Canada i junior-VM"
+   "text": "19-åring tiltalt for telefonsvindel mot advokat"
   },
   {
    "time": "I dag",
-   "text": "Dart: Cor Dekker ristet Luke Littler"
+   "text": "Bytte-bonanza: priskutt nesten hver dag"
+  },
+  {
+   "time": "I dag",
+   "text": "Hundrevis av gruvearbeidere fanget i Ukraina"
   },
   {
    "time": "I dag",
    "text": "Nyttårsværet kan ødelegge fyrverkeriet"
-  },
-  {
-   "time": "I dag",
-   "text": "Ole Rolfsrud slutter i NRK etter 23 år"
-  },
-  {
-   "time": "I dag",
-   "text": "Hoppuka kan være over for Isak Andreas Langmo"
-  },
-  {
-   "time": "I dag",
-   "text": "19-åring tiltalt for telefonsvindel mot advokat"
   },
   {
    "time": "I dag",
@@ -141,8 +137,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "V5hdZ6DqJglxVySkTq3+bKdw7vCC5fxjxp53bs9iwSeP8O3XPeiuipm0gZ2DzN2CxpQY4ZQ+LKu/UkNylIu5hGd/Y3+4/IRzD7avCCLHP/hIxuPCYseFluiQmZM2eYx9QZtrlp1TMDbOqeunaZTEwb020eZmBzBdNUorj6K0nMPTGHxcoNCPD9/YUXqONTYNYU40foU8vCRLpohZDAp8jp4Q75xFJ8iatvchuU9sgbdBs1j3j69d++xRLxAqKc73zkXYz/i/FuQ/ntZWqdv9xryqZuIzHQTe4JfGFpWivrbzcBPmjd/fMrBbVslk4iAMMYpo7I0zHpz/ZwbHF3Fbuw==",
-  "iv": "A0e9LzrZw1oh7dSL",
-  "ct": "9mYPJPwNA64/7jYLQUvOZtWFE3oVH1AZtZl1y8kvsyBmXB7Isjti1ga2d8o2CgPGFh+X1I3G8tLb686W/VDFwK40St8e0Bwj1KTHp2JsJbwZvKkI27SlrNBg2t53ai+W5RZxCb8dGm/ewt9OfoVdhw=="
+  "ek": "bSrMVe153xpcsj2R/EGXPf3pOq63F2aHjaiWsyM8eclPP3cNmMGFoxXUnTfk+LlfNKVST8khPgIFo2/hCZEbF9DOMmVSiDUXUn0cFc/DPpmPbIs93VJIKeScbPd9SnPuS+7iDnMgAyv2WIFJJn4M33k2sX49g5sOdeE/pt4i5acTNiRpGxucLj2NWLe50zAt6UjeICxP+KwR8heg1yBKa8Bwgk4UdOH1eGow7GhDmuHqF64qZA80m3nAjxq08yqBsvCOBrvQbWw0N2roSduzxfsD9nRuln2mJQNp9kAObiiLTwjfQITcunkgk5nWNzkbqNwuM9KkbBwRB/gB5LVcug==",
+  "iv": "vi2EDCBUcFp7Snly",
+  "ct": "BTKqy7JKSl7elPnfEHHAXUObB1Q73DMZUf5uItp68M2Cx2fzjKZDm4qiYvC2IK472Edqw6+wVLsTT2lSlRq8D7nsbiR3G50rDqdvPf9iW04rgUN/DshcG08uKv5v2CjNs3SYT51S+8EavA5//D49xg=="
  }
 }
