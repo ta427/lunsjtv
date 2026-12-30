@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "roomsUpdated": "09:55",
+ "roomsUpdated": "10:50",
  "newsUpdated": "09:55",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "09:55",
+ "tickerUpdated": "10:50",
  "ticker": [
   {
    "time": "I dag",
@@ -66,6 +66,14 @@
   {
    "time": "I dag",
    "text": "Nyttårsværet kan ødelegge fyrverkeriet"
+  },
+  {
+   "time": "I dag",
+   "text": "Ole Rolfsrud slutter i NRK etter 23 år"
+  },
+  {
+   "time": "I dag",
+   "text": "Hoppuka kan være over for Isak Andreas Langmo"
   },
   {
    "time": "I dag",
@@ -125,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "aGpS2z3ye7gi2R7kRv3ArCAA10EFlSCVmkaYqxH1l4h3kLhdb08hc8C88GHQIyh9teT/7J/GXaJ25IVS5RWc3PCf14tyz6+oNgSTRoxnQcW9VMEuLvwmzLsMvKtrbRGNsVX5Q1xd21AreJjb9M+Dx5MK85JK16Bj3GjLmPoxXj3F8X8E2ja7spDdFySPQ5ntaBfo/lhr+JeuSwfmY07qhXTtMDQGaYgBXdgMxL2s2cyEwrUs2AlrW0GxhGLwto8g1bVzIJi0tqLfvN05iRaNi1PMe5cRmmbh6sKNvMyOsyzILzMeb76Kj9MLQecUIdaDGjkNUaBmjCNg/6Ff76AcrA==",
-  "iv": "t/ZW7gdVoBUQBX2b",
-  "ct": "VGuMNCAvA5Lv/dGDhj9k8I4jLO3WOCGSeH7g2QVDUNghwr/baYxxL/EoE1PwVOfiYF6wLvx42o2JgHVY+EghyXp7X/frdw73z7npjjPC6vjphWBet5ltEv41AWPbhnm3fLTZHH1kOsv0mg63tVcQ+w=="
+  "ek": "eNgxQyIoA/NFHpWvAd6zJ/Oo7dahhY8lOW3HNKCSePelejyFNqVuCm4BgrUSRafuWpG8IY/iV0QcvA/J3hK8DBInC6TvCznQKS5NwIP4KUGMqb5a3rX7xPx5sSYRFVrtTNF9Ygo8iygTWwMKOKALDeixsol6s+/Hu5K6/DYfLPs+nNx3AMygwAi6JmT/8JOpAFW/zckO24oMO6Xv00IsE4fFaeHh8R0DUUhkuTxzwnwh8vvki5eM0zm6eZ6Op8VGnUlkJdaLpM88aqDU2TVE0IZK/oP+NZHuSOFqkXy7rt+63IxeXbFMbV51BQx2Y6HEyZDsXdWl3RxDV2jGCEeiZg==",
+  "iv": "D/qMl27HmfTMAqFA",
+  "ct": "TZIA7ArsjhI8B1w/0N4SBdDGDIeBcidr3Lh/dHZ1TMAEpdWmy2w0uoLInT68PSF5grFYnoJgFy4SJGJg1ZVOgSbFOHSAxURnsAxXjcdK7E/YKj4SQ+dgCYOydOQxiRPgfyX0cj3BVVS59304gvVNRQ=="
  }
 }
