@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "roomsUpdated": "08:55",
- "newsUpdated": "08:50",
+ "date": "2026-12-30",
+ "roomsUpdated": "09:55",
+ "newsUpdated": "09:55",
  "rooms": [
   {
    "name": "Langbordet",
@@ -16,56 +16,56 @@
   "title": "Kantinen er stengt",
   "desc": "",
   "allergens": [],
-  "tomorrow": "Kantinen er stengt"
+  "tomorrow": ""
  },
  "news": [
   {
-   "title": "Oslo Børs holder seg på topp",
-   "text": "Hovedindeksen står rundt 2.164 og er opp 0,42 prosent etter ny rekordnotering mandag.",
+   "title": "Oljeprisen faller før børsåpning",
+   "text": "Analytiker tror Oslo Børs åpner svakere onsdag etter at oljeprisen har gått ned.",
    "src": "Finansavisen"
   },
   {
-   "title": "Brikkeaksjer løfter Asia",
-   "text": "Asiatiske børser stiger på brikkeaksjer, selv om det kommer nye eksportrestriksjoner.",
-   "src": "DN"
+   "title": "Stoltenberg åpner for å bryte handlingsregelen",
+   "text": "Finansministeren utelukker ikke å bruke mer oljepenger enn regelen tillater.",
+   "src": "Finansavisen"
   },
   {
-   "title": "Kina fordømmer USAs Cuba-angrep",
-   "text": "Kina kritiserer det amerikanske angrepet, mens Cubas president sier landet er klart til å svare.",
+   "title": "Våpen blir hovedregel for politiet",
+   "text": "Generell bevæpning av politiet lovfestes, slik at våpen blir normalen i tjenesten.",
    "src": "VG"
   },
   {
-   "title": "Jake Paul tviler etter tap",
-   "text": "Bokseren lurer på om han kan fortsette etter å ha blitt slått ut av Cedric Doumbe i Dubai på julaften.",
+   "title": "Kaos på Gardermoen",
+   "text": "Reisende har stått nesten en time i kø på flyplassen i nyttårsuka.",
    "src": "VG"
   },
   {
-   "title": "Emma Watson har tatt mastergrad",
-   "text": "Skuespilleren har fullført en mastergrad i kreativ skriving ved University of Oxford.",
+   "title": "Isbading har endret Heidi Vaules liv",
+   "text": "Programleder Heidi Vaule forteller at hverdagen er helt annerledes etter at hun begynte med isbading.",
    "src": "VG"
   }
  ],
- "tickerUpdated": "08:55",
+ "tickerUpdated": "09:55",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Norge tapte 1–7 mot Canada i junior-VM i ishockey"
+   "text": "Nesten en time i kø på Gardermoen"
   },
   {
    "time": "I dag",
-   "text": "Dart: Cor Dekker ristet superstjernen Luke Littler"
+   "text": "Politiet får generell bevæpning lovfestet"
   },
   {
    "time": "I dag",
-   "text": "Værmelding for nyttårsaften: her er best fyrverkeriforhold"
+   "text": "Norge tapte 1–7 mot Canada i junior-VM"
   },
   {
    "time": "I dag",
-   "text": "Køkaos på Gardermoen, folk har stått nesten en time"
+   "text": "Dart: Cor Dekker ristet Luke Littler"
   },
   {
    "time": "I dag",
-   "text": "Husbrann i Rosendal"
+   "text": "Nyttårsværet kan ødelegge fyrverkeriet"
   },
   {
    "time": "I dag",
@@ -73,7 +73,11 @@
   },
   {
    "time": "I dag",
-   "text": "Ektepar fastholdt i Iran beskriver situasjonen som et mareritt"
+   "text": "Formel 1 2027 får flere sprintløp"
+  },
+  {
+   "time": "I dag",
+   "text": "Heidi Vaule om isbading: livet er annerledes"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -121,8 +125,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "QzVoh+iCz73e9JemIDIAV7SyR5HxDs+K7s6HvS62MX7nbVpTsv3pO9aPmvStshjrC2Zy7ZuVtaJaRtN8iPQldIwwflKHY9BQkzswZDjim3Q9+aQyeP5dw4ARQGAlDf7cu8Bpzqs7D6/RMRcgSqDVTMbr7Fr37H5WNkYEGAtXnS2U8M+bPlas8OLgfj1xvnOc57OxsyBNUXx/V/o256XPXEFUO6eheAtneKaHuNpx1Z/X5jkJXw+9boe18EuilsBUo5Xu+d0o+0TJS0+2uTFFQATXd4AkV3bkEh2WyQhgLop0nUvtIu6YUPxFzQH4Jt3Uq4xnKfDo+fFEvVk+K7KiFg==",
-  "iv": "TfR8jBGTJBqmRNRt",
-  "ct": "uIRsXhb5egWhi1Jaj51WJte9ZTt4w0WMsbZfZEwIfJJkALFhpDGyqVDqyc7z2fIht5xyismLLpTeWpkoyPRV10B94dcjxl4U1zuj3gG5OImRXkpEj1AQVkQ8nk0chkumTbbdowjxKR702jE1oliDNg=="
+  "ek": "aGpS2z3ye7gi2R7kRv3ArCAA10EFlSCVmkaYqxH1l4h3kLhdb08hc8C88GHQIyh9teT/7J/GXaJ25IVS5RWc3PCf14tyz6+oNgSTRoxnQcW9VMEuLvwmzLsMvKtrbRGNsVX5Q1xd21AreJjb9M+Dx5MK85JK16Bj3GjLmPoxXj3F8X8E2ja7spDdFySPQ5ntaBfo/lhr+JeuSwfmY07qhXTtMDQGaYgBXdgMxL2s2cyEwrUs2AlrW0GxhGLwto8g1bVzIJi0tqLfvN05iRaNi1PMe5cRmmbh6sKNvMyOsyzILzMeb76Kj9MLQecUIdaDGjkNUaBmjCNg/6Ff76AcrA==",
+  "iv": "t/ZW7gdVoBUQBX2b",
+  "ct": "VGuMNCAvA5Lv/dGDhj9k8I4jLO3WOCGSeH7g2QVDUNghwr/baYxxL/EoE1PwVOfiYF6wLvx42o2JgHVY+EghyXp7X/frdw73z7npjjPC6vjphWBet5ltEv41AWPbhnm3fLTZHH1kOsv0mg63tVcQ+w=="
  }
 }
