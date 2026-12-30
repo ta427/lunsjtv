@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "roomsUpdated": "10:50",
+ "roomsUpdated": "11:50",
  "newsUpdated": "09:55",
  "rooms": [
   {
@@ -16,7 +16,7 @@
   "title": "Kantinen er stengt",
   "desc": "",
   "allergens": [],
-  "tomorrow": ""
+  "tomorrow": "Kantinen er stengt"
  },
  "news": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:50",
+ "tickerUpdated": "11:50",
  "ticker": [
   {
    "time": "I dag",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "eNgxQyIoA/NFHpWvAd6zJ/Oo7dahhY8lOW3HNKCSePelejyFNqVuCm4BgrUSRafuWpG8IY/iV0QcvA/J3hK8DBInC6TvCznQKS5NwIP4KUGMqb5a3rX7xPx5sSYRFVrtTNF9Ygo8iygTWwMKOKALDeixsol6s+/Hu5K6/DYfLPs+nNx3AMygwAi6JmT/8JOpAFW/zckO24oMO6Xv00IsE4fFaeHh8R0DUUhkuTxzwnwh8vvki5eM0zm6eZ6Op8VGnUlkJdaLpM88aqDU2TVE0IZK/oP+NZHuSOFqkXy7rt+63IxeXbFMbV51BQx2Y6HEyZDsXdWl3RxDV2jGCEeiZg==",
-  "iv": "D/qMl27HmfTMAqFA",
-  "ct": "TZIA7ArsjhI8B1w/0N4SBdDGDIeBcidr3Lh/dHZ1TMAEpdWmy2w0uoLInT68PSF5grFYnoJgFy4SJGJg1ZVOgSbFOHSAxURnsAxXjcdK7E/YKj4SQ+dgCYOydOQxiRPgfyX0cj3BVVS59304gvVNRQ=="
+  "ek": "gpqm/76EHjeJIM8Kh2IK/PUPyMmv4+4vb7Fdb8DjH/NHXk0GJOnXHVIiwflyCaqaf36adLyg61dpLWUOBehorknhLyOqIoeHQpuAs/DXV2CELbYf58NbDjj8/LW8eo5+uIGDPbZK14vxNQOdjRrg4yxUUAdrQSOVuu8NDChW8VtFZYN2U3hYPukgmEZgkNERY+6nAWQD+cNzWf/krZdJv++TmF6L3EM3EopIrEW2MWI/dn+PDvGyy9rCFk/+1SeoKne3eFFM/nQFNTXstoE2scPar+SuhjLwmdz2tAO1uBUc2qpFZTUzUR4LeIOAIDtJfRz+XJUlrBdy9ZF+Mk82Fw==",
+  "iv": "ab3pHOemY/unwFiN",
+  "ct": "QULRcUTYsbgB++WmpMXf5b7vgynivqVnxLauBXibrKrQUKs8X22BRKy06jlDvto9mcxIDHVk6htzaBCkw+w4L9x4ItPJ53dj7T9BXc2XKUQGQmv0R2ZKMy2kyd/ZWxk/p/go+Ha5YSBbq4+8mXGXdg=="
  }
 }
