@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "10:50",
+ "roomsUpdated": "11:50",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:50",
+ "tickerUpdated": "11:50",
  "ticker": [
   {
    "time": "I dag",
@@ -57,15 +57,11 @@
   },
   {
    "time": "I dag",
-   "text": "NTNU har brukt Trumps angrepsdrone til å telle sel"
-  },
-  {
-   "time": "I dag",
    "text": "Været avgjør hvor fyrverkeriet sees best i kveld"
   },
   {
    "time": "I dag",
-   "text": "Norsk par sitter fast på Cuba etter amerikansk angrep"
+   "text": "NTNU har brukt angrepsdrone til å telle sel"
   },
   {
    "time": "I dag",
@@ -77,15 +73,15 @@
   },
   {
    "time": "I dag",
-   "text": "Medier: Trump vurderer nye angrep mot Iran"
+   "text": "Bytte-bonanza: bytteprisene faller nesten hver dag"
   },
   {
    "time": "I dag",
-   "text": "Nytt norsk tap i ishockey-U20-VM mot Canada"
+   "text": "Norsk par sitter fast på Cuba etter amerikansk angrep"
   },
   {
    "time": "I dag",
-   "text": "Trump viste frem drone brukt til seltelling"
+   "text": "Se nyttårsfeiringen verden rundt"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +129,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "KEwSmwRCc71mWLfcZ7O9t+NCN7/NqTnB4TI6USlJJYJ3mRjvxUD8oKlyjZWGZXKiS568pCU4irfs5e1PQu5/WAQoToo3HqqKIPYr/dwx9FaBQARjMCexykoV1dW2ZAdI71bLCzUR0FWAcUEAFriA+xmKjJdGMaPx5Ox7l34flBG9dFKTOGMQ2KRrbMlV0OBPEOCvG+7se4GgFnr77SfRNRWZngWBE6N5xX1nayqn0+rqjOs7mMxtxt5jMlRiUDRQfIRKcwDYt846x+JCg7xfgRg/TN2fcY+p3T85xBKkzJbp/12+23u8mYf9fySiKsEDHDe0ZwCAzx844qJRyf4oFA==",
-  "iv": "acTthGD6ImD+5p/e",
-  "ct": "/3Dwj/TJ7PnUsowUWKU3NoD724miNCBqMDrQekbDTPkDr70EGnMeteXwDyXQQv8yMxhaZmghp5RdhwTANx+Ou7cENK5/tCr822Bal3zUw9O1rFl0/7NRQyqRD3cZi81yIKOx5MD2AqUYd+6hwiGvRw=="
+  "ek": "NFfrhaqend52MGpGXrCMlJiWTeJENdBWtI9OfW1Ppo2TbsuThw/A7DpZzSouqE6alDARRg2CFQZVcwqsDgkpD2/CUEPiQ+VTVd7ZLr76sE8neihmIa73ydKRl/448YxOZzWvhF9vPTLK3Neph5KnI3W/RsB1RHctSiqtnPqWWBnep8eEuSccxmKjLZxWdsvCdAvJzP8nwCzCoqZA3FyK0lMZuz73k/zZh5Jy6Lo1qgooHBdVL02fI3ItRFjkMHnVNDHMjmp969DAxIxvqlpc10VY7XORFyHVAi137Z7j8lajptegZqjmnRR/iAtCXcP41YmKFcBwPkJP18Mg9GccOw==",
+  "iv": "vJ0Q+0Qofgdi/qEY",
+  "ct": "gdTuYySbR08scPFi+VIBLSxFrAiSwAFjeFoU7NVayzVhup19gBQxsOWzpF0Z00SvBZ5FwrqpyqZ5DEBb8FdwhN5Wa141Jb0GQZYtEzquxiiNMXoLhSryg0qipLZAhWZtjFbdxSlQQd8fZsuP7M9vtQ=="
  }
 }
