@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
- "roomsUpdated": "06:55",
- "newsUpdated": "09:55",
+ "date": "2026-12-31",
+ "roomsUpdated": "07:57",
+ "newsUpdated": "07:57",
  "rooms": [
   {
    "name": "Langbordet",
@@ -20,80 +20,64 @@
  },
  "news": [
   {
-   "title": "Oljeprisen faller før børsåpning",
-   "text": "Analytiker tror Oslo Børs åpner svakere onsdag etter at oljeprisen har gått ned.",
+   "title": "Dette skjer på nyttårsaften",
+   "text": "Finansavisen oppsummerer hva som skjer i markedene og på børsen den siste handelsdagen i året.",
    "src": "Finansavisen"
   },
   {
-   "title": "Stoltenberg åpner for å bryte handlingsregelen",
-   "text": "Finansministeren utelukker ikke å bruke mer oljepenger enn regelen tillater.",
-   "src": "Finansavisen"
+   "title": "Velkommen til 2027",
+   "text": "DN-kommentar om hvordan kunstig intelligens kan prege arbeidsmarkedet i det nye året.",
+   "src": "DN"
   },
   {
-   "title": "Våpen blir hovedregel for politiet",
-   "text": "Generell bevæpning av politiet lovfestes, slik at våpen blir normalen i tjenesten.",
+   "title": "Små bevegelser på Wall Street",
+   "text": "DN melder om rolig handel på Wall Street i den siste handelsuken i året.",
+   "src": "DN"
+  },
+  {
+   "title": "Været på nyttårsaften",
+   "text": "VG har sett på hvor i landet det er best vær for å se nyttårsfyrverkeriet.",
    "src": "VG"
   },
   {
-   "title": "Kaos på Gardermoen",
-   "text": "Reisende har stått nesten en time i kø på flyplassen i nyttårsuka.",
-   "src": "VG"
-  },
-  {
-   "title": "Isbading har endret Heidi Vaules liv",
-   "text": "Programleder Heidi Vaule forteller at hverdagen er helt annerledes etter at hun begynte med isbading.",
+   "title": "Bytte-bonanza",
+   "text": "VG skriver om at bytteprisene på årets siste dager faller nesten hver dag.",
    "src": "VG"
   }
  ],
- "tickerUpdated": "16:50",
+ "tickerUpdated": "07:57",
  "ticker": [
   {
    "time": "I dag",
-   "text": "11-åring overrasker i lynsjakk-VM"
+   "text": "Været avgjør hvor fyrverkeriet sees best i kveld"
   },
   {
    "time": "I dag",
-   "text": "Finsk fengslet mann tar pause i sultestreik"
+   "text": "Nesten hele Kyiv uten strøm"
   },
   {
    "time": "I dag",
-   "text": "Gardermoen-kaos: nesten en time i kø"
+   "text": "Norsk par sitter fast på Cuba"
   },
   {
    "time": "I dag",
-   "text": "Ole Rolfsrud takker for seg i NRK etter 23 år"
+   "text": "Skiforbundet stiller krav til landslagsdamene"
   },
   {
    "time": "I dag",
-   "text": "Værprognose: hvor ser du nyttårsfyrverkeriet best?"
+   "text": "Detektiv slo alarm om Epstein-ranchen"
   },
   {
    "time": "I dag",
-   "text": "Norge tapte stort mot Canada i junior-VM"
+   "text": "Ole Rolfsrud tar farvel med NRK"
   },
   {
    "time": "I dag",
-   "text": "Brandsegg-Nygård noterte ny assist i NHL"
-  },
-  {
-   "time": "I dag",
-   "text": "Politiet får generell bevæpning lovfestet"
-  },
-  {
-   "time": "I dag",
-   "text": "19-åring tiltalt for telefonsvindel mot advokat"
+   "text": "Ny film om Cliff Booth får omtale"
   },
   {
    "time": "I dag",
    "text": "Bytte-bonanza: priskutt nesten hver dag"
-  },
-  {
-   "time": "I dag",
-   "text": "Hundrevis av gruvearbeidere fanget i Ukraina"
-  },
-  {
-   "time": "I dag",
-   "text": "Nyttårsværet kan ødelegge fyrverkeriet"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +125,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "Ae9MtkLJFTtjESviXQh784Dynn47vUJbBHSrqgYEt5nldaOOk374kA4A4huZmqEd7qdODortcL2+aQ/f1RvQezY8oUNXhRELgngGb5FDMlwTOQrY2pmF1FEdS4KXJ0uPVNXaDjXlDaqUs40SPdiKhSB5iolvgUXucLJs1vBw+y4AWeuuNtYOtfjy4HUh3GV9MalYQqzW8MXazX60+YKGSNzYzA5d6ghbPV9sxrUk2LNNDON6eyFyR3/geAWmbqhglBUjICgtg92YVUD8sXZwCXwqfn8AhIhX9+nngzGOiJqMWppmdbHZrfT0JUSzm9Vy6eVGGVWAzK65R296cKUG2w==",
-  "iv": "95LQ00bRWjmUYL6M",
-  "ct": "bAYKv5IQqv4UTSQTaCJB7NHpVwxeduLQ3AQVUCI45+bFRnEpeorNreXIACdDwR6JSBzStUxnbH9fBtlu/UNmAumgR6/DdmkfDAFMUej2a8CQfFbDCfBMBqRTJDs+Palh4QRpSVqCOoVQTalVMrFztA=="
+  "ek": "jpT66uSz2Jbbdpwyc25IcIfn/e63ccIRWMtaFxIcTv+p6F1DFwIS0eW/remRddNkRBNtWtlGjLXu1aC5SQIsRltx5s3Rp0IwneOxx7rFhbNYz1nRHktM3PhBUq+IDHgGRo+dGA/z/7OUv98UJ2ZFwsi85ppS3cgCS0Z/bsNyKLVSfpombeaE+m1vLxyNfTVRQU6Vqx9iAnavm0iDp26JAb8nBpHY/Z5qOS9oyV1b9z3WDnTd6WhL+MnQHk8z7a2L1cPknxG/wEOZFhWXuonMn/i2FSEKp8a/oa3ZM2z1oIHm2inJPmN0U5DJv7AfS2tI0J6gcvEb0Y1dELbTTX9nRQ==",
+  "iv": "71nT3p4EPDO9vyag",
+  "ct": "VmCpOIGfI31d0GC9VHZ5PpDkTPmAPOgdPVTlC7yquL16fg4UXR/E206Asb5ufyt6H3U2tOosTxEOnhqMHES355UcLJvPuU+pEROGv7vkApcF9jL7HpuzaOquqlzzo3UIztcvZVEpbIkeT/JQkPveUw=="
  }
 }
