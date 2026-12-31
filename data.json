@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "13:51",
+ "roomsUpdated": "14:51",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,8 +45,12 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "13:51",
+ "tickerUpdated": "14:51",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Snøen laver ned: busser står fast i Oslo sentrum"
+  },
   {
    "time": "I dag",
    "text": "Tour de Ski: tung dag for Klæbo og resten"
@@ -82,10 +86,6 @@
   {
    "time": "I dag",
    "text": "Detektiv varslet om Epstein-ranchen, ingen fulgte opp"
-  },
-  {
-   "time": "I dag",
-   "text": "Bytte-bonanza: bytteprisene faller nesten hver dag"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "DbAaMhyNLE+sBCxB03ckc15Fj7eXyUd5+xEPfTJ79bOIb2zxLdfeRRn+Cth+00KnmCB2jwKmiesDZyNAHY2AGZvLF/m84A9UW75sIQ3+SwAX0hsGANzTHCdSj94T4IPCd6t79HSTB8tkHAPWGA8aiP0CXcDskwKMPZ4BdRwi5FCgs3YhTlNXi42efctS4oHf4NPYBpX4FIu+duehDbJYV+8s+mh8ekRHh937g0zdSgE0of0U5EldAiEBc7edqtRwM1fnR9VMPZw9g+c+iDgHrUvbO1bb0cqSAvDFoJv1TWKFRNXzMY3Q9jUCH9CueNSvuAyYnsGrqvhysxFgJsf8Tg==",
-  "iv": "vkUmzLnUNMwD0ciH",
-  "ct": "iaLFfhJR5qdgAHT+1bl8gHUc1m+tYMdoYAid3iexV2swdsLYZ9QIWdHhE1oC1a1zC1zPiXuF4cL2+eQDcfuSqA8qBM/HCFwcvzDCRTv0eYXd2qPkEdRfqbpMgXHwLZA8EXztIdECUIFHZYMUuP5GCQ=="
+  "ek": "hbbz+3AB6mhFoezQmGK74o+d88hDOLkD+RvIuVE6qGNS+tht8LwmSk8AfJd7/qd7rlONUQM4tw/t09MXF1bsY4UT4BKH5PBb3keqDLEbMOKg0AUcx7RUxuBqTAiUvrfFRi/BBil+i/eeRpVPBUaB8Xp6HoPhcnsdUUncTOzilxjvRI/UcIem9dc6Q/XPhE84Fhb0uPi8ITV3mwvRSHrgzJlo/h4fFofKfKv781asKCBBwaHX50Tzn/RUClGpiZ0e1WD1qbyzJL2rlNlBeDQMN/S03PKlXOppq3DsGCkOoq4W2GayxCU00Bd1urv1DpNLyMLQz5riL9edG7phn9fMxQ==",
+  "iv": "RwoOgKarmtUxncwz",
+  "ct": "vwet2oeBmfBuoaPpKqm0MteYcx2+UlbwiGH/WIXNpAWxV7Ofzfx8X+bnR4jNj89h6OXWPH4Vpbyc+6jS/pUcJZx60d8F+kgz/Z/UKO4pPMtj5+XUm1CkR4QBrZNzRJ7N8k+HGpXWYzvRFBqi7ugL/g=="
  }
 }
