@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "12:50",
+ "roomsUpdated": "13:51",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,15 +45,11 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "12:50",
+ "tickerUpdated": "13:51",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Tour de Ski: tøff dag for Klæbo og de andre"
-  },
-  {
-   "time": "I dag",
-   "text": "Norge tapte 1–7 mot Canada i ishockey-U20-VM"
+   "text": "Tour de Ski: tung dag for Klæbo og resten"
   },
   {
    "time": "I dag",
@@ -61,11 +57,11 @@
   },
   {
    "time": "I dag",
-   "text": "Kong Haakon VIII skal holde sin første nyttårstale"
+   "text": "Hoppkvinnenes kvalifisering i Garmisch er utsatt"
   },
   {
    "time": "I dag",
-   "text": "Arsenal slapp poeng mot tabelljumboen i Premier League"
+   "text": "Nesten hele Kyiv er uten strøm"
   },
   {
    "time": "I dag",
@@ -73,7 +69,7 @@
   },
   {
    "time": "I dag",
-   "text": "Ole Rolfsrud tar farvel med NRK"
+   "text": "Ole Rolfsrud tar farvel med NRK-sendingene"
   },
   {
    "time": "I dag",
@@ -81,11 +77,15 @@
   },
   {
    "time": "I dag",
-   "text": "Bytte-bonanza: bytteprisene faller nesten hver dag"
+   "text": "Ny Tarantino-relatert film om Cliff Booth vekker oppsikt"
   },
   {
    "time": "I dag",
-   "text": "Norsk par sitter fast på Cuba etter amerikansk angrep"
+   "text": "Detektiv varslet om Epstein-ranchen, ingen fulgte opp"
+  },
+  {
+   "time": "I dag",
+   "text": "Bytte-bonanza: bytteprisene faller nesten hver dag"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "U8OiVuCjnw9UwI7GxsdqHWPQ/Wx9vG+ssjaUEfl82WGMy3PmdfIoQF+ACD1T9voqUNeCftZUrq6Xqso56gV06JXRjvWeruWSNpZhY6RujvuD6wEiatn7uWU/oyx6W05VpItdbUA/7itiJJ6YI0bh9zK/phWGxRl2tIi/SS+9Hq93D7F9IXefDQzbvP7SKRMOUQho56w8hfyesGtGMwsYsbmOYdEBrCl7t97L7t9cArRCe1B97vPog9zJhOMmkvPYusb658t2JLw3l0Itl19m0qdCPOQIgX/HaCtKhN8Z6OQ+eZbXFgWrVJtVCVauLWlk6OLyoAeu8cwYfsNm7FQY7g==",
-  "iv": "sQapAZQxzQkV//yp",
-  "ct": "PrBeruOBokoc5csn7jSM1Yye/PPQzxq+CLHLBUxUDeiMXbfk/6kdURjMc4IKPr3Gjg3MzhbnoMqURExfcZ59K8PFSTKhdFMZ0BT+eBMDEZSs+kpsulBFvc556VTfPxAz/w3QTb0LjU0xJiJLaxegsA=="
+  "ek": "DbAaMhyNLE+sBCxB03ckc15Fj7eXyUd5+xEPfTJ79bOIb2zxLdfeRRn+Cth+00KnmCB2jwKmiesDZyNAHY2AGZvLF/m84A9UW75sIQ3+SwAX0hsGANzTHCdSj94T4IPCd6t79HSTB8tkHAPWGA8aiP0CXcDskwKMPZ4BdRwi5FCgs3YhTlNXi42efctS4oHf4NPYBpX4FIu+duehDbJYV+8s+mh8ekRHh937g0zdSgE0of0U5EldAiEBc7edqtRwM1fnR9VMPZw9g+c+iDgHrUvbO1bb0cqSAvDFoJv1TWKFRNXzMY3Q9jUCH9CueNSvuAyYnsGrqvhysxFgJsf8Tg==",
+  "iv": "vkUmzLnUNMwD0ciH",
+  "ct": "iaLFfhJR5qdgAHT+1bl8gHUc1m+tYMdoYAid3iexV2swdsLYZ9QIWdHhE1oC1a1zC1zPiXuF4cL2+eQDcfuSqA8qBM/HCFwcvzDCRTv0eYXd2qPkEdRfqbpMgXHwLZA8EXztIdECUIFHZYMUuP5GCQ=="
  }
 }
