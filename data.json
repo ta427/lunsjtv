@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "11:50",
+ "roomsUpdated": "12:50",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "11:50",
+ "tickerUpdated": "12:50",
  "ticker": [
   {
    "time": "I dag",
@@ -61,15 +61,23 @@
   },
   {
    "time": "I dag",
+   "text": "Kong Haakon VIII skal holde sin første nyttårstale"
+  },
+  {
+   "time": "I dag",
+   "text": "Arsenal slapp poeng mot tabelljumboen i Premier League"
+  },
+  {
+   "time": "I dag",
    "text": "NTNU har brukt angrepsdrone til å telle sel"
   },
   {
    "time": "I dag",
-   "text": "Detektiv slo alarm om Epstein-ranchen"
+   "text": "Ole Rolfsrud tar farvel med NRK"
   },
   {
    "time": "I dag",
-   "text": "Ole Rolfsrud tar farvel med NRK"
+   "text": "Se nyttårsfeiringen verden rundt"
   },
   {
    "time": "I dag",
@@ -78,10 +86,6 @@
   {
    "time": "I dag",
    "text": "Norsk par sitter fast på Cuba etter amerikansk angrep"
-  },
-  {
-   "time": "I dag",
-   "text": "Se nyttårsfeiringen verden rundt"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -129,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "NFfrhaqend52MGpGXrCMlJiWTeJENdBWtI9OfW1Ppo2TbsuThw/A7DpZzSouqE6alDARRg2CFQZVcwqsDgkpD2/CUEPiQ+VTVd7ZLr76sE8neihmIa73ydKRl/448YxOZzWvhF9vPTLK3Neph5KnI3W/RsB1RHctSiqtnPqWWBnep8eEuSccxmKjLZxWdsvCdAvJzP8nwCzCoqZA3FyK0lMZuz73k/zZh5Jy6Lo1qgooHBdVL02fI3ItRFjkMHnVNDHMjmp969DAxIxvqlpc10VY7XORFyHVAi137Z7j8lajptegZqjmnRR/iAtCXcP41YmKFcBwPkJP18Mg9GccOw==",
-  "iv": "vJ0Q+0Qofgdi/qEY",
-  "ct": "gdTuYySbR08scPFi+VIBLSxFrAiSwAFjeFoU7NVayzVhup19gBQxsOWzpF0Z00SvBZ5FwrqpyqZ5DEBb8FdwhN5Wa141Jb0GQZYtEzquxiiNMXoLhSryg0qipLZAhWZtjFbdxSlQQd8fZsuP7M9vtQ=="
+  "ek": "U8OiVuCjnw9UwI7GxsdqHWPQ/Wx9vG+ssjaUEfl82WGMy3PmdfIoQF+ACD1T9voqUNeCftZUrq6Xqso56gV06JXRjvWeruWSNpZhY6RujvuD6wEiatn7uWU/oyx6W05VpItdbUA/7itiJJ6YI0bh9zK/phWGxRl2tIi/SS+9Hq93D7F9IXefDQzbvP7SKRMOUQho56w8hfyesGtGMwsYsbmOYdEBrCl7t97L7t9cArRCe1B97vPog9zJhOMmkvPYusb658t2JLw3l0Itl19m0qdCPOQIgX/HaCtKhN8Z6OQ+eZbXFgWrVJtVCVauLWlk6OLyoAeu8cwYfsNm7FQY7g==",
+  "iv": "sQapAZQxzQkV//yp",
+  "ct": "PrBeruOBokoc5csn7jSM1Yye/PPQzxq+CLHLBUxUDeiMXbfk/6kdURjMc4IKPr3Gjg3MzhbnoMqURExfcZ59K8PFSTKhdFMZ0BT+eBMDEZSs+kpsulBFvc556VTfPxAz/w3QTb0LjU0xJiJLaxegsA=="
  }
 }
