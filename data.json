@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "09:50",
+ "roomsUpdated": "10:50",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,8 +45,12 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "09:50",
+ "tickerUpdated": "10:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Tour de Ski: tøff dag for Klæbo og de andre"
+  },
   {
    "time": "I dag",
    "text": "Norge tapte 1–7 mot Canada i ishockey-U20-VM"
@@ -82,10 +86,6 @@
   {
    "time": "I dag",
    "text": "Trump viste frem drone brukt til seltelling"
-  },
-  {
-   "time": "I dag",
-   "text": "Bytte-bonanza: priskutt nesten hver dag"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "eRWLV6gnoX+aaHFF4JB4cz7J+uru9sA+StFP54xRgPcJ6ihIiCFZv9As16scQLJ6CP9qzOj0MQxIVE5TzigNEYYtTlwPF2rBB5PJ/pc7KWz6ym++4H/G0ZDs3WP8xB5c+uTya6A/3dhj++EOPa6cYa+pzVLstPFGsFaM8AkfoVKpvGhScj1wvpAnpDtPJikfL5D56wB4qp30ZNFG9AsCJCY9hcnAQW6DoVev9ifpw9B6JeTOtFeJK2nlBUg5x8ulyeIBqBX2fuhQZorelIjxJgGVvLwD0y4D6/6hne25Jhzpa3mVjxCnhLUKNf7cNV9J00kUX3eT5TpQXM26QDIOYA==",
-  "iv": "cqjQwphP7RpatMRv",
-  "ct": "6Rhk7hdjheEtzYphUii6pPgkkCi+d/iEDskxXPqmzQK3G3ei2xS0ypOa+h/EYKI5mkt8kqaGGRU6304zbAERHkaDg20S1SNyzKkiyXUrrT1406J2ZRRxJNaZV6Rp1ts0soluW61+o+nePTV44H6qBw=="
+  "ek": "KEwSmwRCc71mWLfcZ7O9t+NCN7/NqTnB4TI6USlJJYJ3mRjvxUD8oKlyjZWGZXKiS568pCU4irfs5e1PQu5/WAQoToo3HqqKIPYr/dwx9FaBQARjMCexykoV1dW2ZAdI71bLCzUR0FWAcUEAFriA+xmKjJdGMaPx5Ox7l34flBG9dFKTOGMQ2KRrbMlV0OBPEOCvG+7se4GgFnr77SfRNRWZngWBE6N5xX1nayqn0+rqjOs7mMxtxt5jMlRiUDRQfIRKcwDYt846x+JCg7xfgRg/TN2fcY+p3T85xBKkzJbp/12+23u8mYf9fySiKsEDHDe0ZwCAzx844qJRyf4oFA==",
+  "iv": "acTthGD6ImD+5p/e",
+  "ct": "/3Dwj/TJ7PnUsowUWKU3NoD724miNCBqMDrQekbDTPkDr70EGnMeteXwDyXQQv8yMxhaZmghp5RdhwTANx+Ou7cENK5/tCr822Bal3zUw9O1rFl0/7NRQyqRD3cZi81yIKOx5MD2AqUYd+6hwiGvRw=="
  }
 }
