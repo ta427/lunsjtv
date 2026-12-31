@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "14:51",
+ "roomsUpdated": "15:51",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "14:51",
+ "tickerUpdated": "15:51",
  "ticker": [
   {
    "time": "I dag",
@@ -61,7 +61,7 @@
   },
   {
    "time": "I dag",
-   "text": "Hoppkvinnenes kvalifisering i Garmisch er utsatt"
+   "text": "Ung Arsenal-spiller fikk proffkontrakt på bursdagen"
   },
   {
    "time": "I dag",
@@ -78,10 +78,6 @@
   {
    "time": "I dag",
    "text": "Se nyttårsfeiringen verden rundt"
-  },
-  {
-   "time": "I dag",
-   "text": "Ny Tarantino-relatert film om Cliff Booth vekker oppsikt"
   },
   {
    "time": "I dag",
@@ -133,8 +129,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "hbbz+3AB6mhFoezQmGK74o+d88hDOLkD+RvIuVE6qGNS+tht8LwmSk8AfJd7/qd7rlONUQM4tw/t09MXF1bsY4UT4BKH5PBb3keqDLEbMOKg0AUcx7RUxuBqTAiUvrfFRi/BBil+i/eeRpVPBUaB8Xp6HoPhcnsdUUncTOzilxjvRI/UcIem9dc6Q/XPhE84Fhb0uPi8ITV3mwvRSHrgzJlo/h4fFofKfKv781asKCBBwaHX50Tzn/RUClGpiZ0e1WD1qbyzJL2rlNlBeDQMN/S03PKlXOppq3DsGCkOoq4W2GayxCU00Bd1urv1DpNLyMLQz5riL9edG7phn9fMxQ==",
-  "iv": "RwoOgKarmtUxncwz",
-  "ct": "vwet2oeBmfBuoaPpKqm0MteYcx2+UlbwiGH/WIXNpAWxV7Ofzfx8X+bnR4jNj89h6OXWPH4Vpbyc+6jS/pUcJZx60d8F+kgz/Z/UKO4pPMtj5+XUm1CkR4QBrZNzRJ7N8k+HGpXWYzvRFBqi7ugL/g=="
+  "ek": "g+vSr3rcy8C/Wg24fUE9vQzYkG7g6RxooIbJADEX4LFQKXUYYpdWE+oLfNpO1/PqNQtOiSawStqwbQtGSlyDOWnaqjWiLjepyP/vkqJlKv8XkZeWdn49EnARJ/x3gDmY5MZCzcHiah6X3qlMR9+JGue85DQ6r+4qSCnSnfGFl5wOwHR2BrRqXRpcaxBKOV45U8M609ectqjAWdlFBvgJp23HPpjjUP/woFxgyJSTu8WTNPslX5XkGg1JoCTOwm9sJqAtGYpqUqfvu5ssGOjyV0uWL17RxoiBR+Sh7gVHJEDWWnw/mIELeiJRfjK3QuqXhrRH0Px5BmTJU1YiAo02lQ==",
+  "iv": "diZxpqvnRME20JsV",
+  "ct": "Eh9o8GVsZbulZ2gz9BiDk0xfZkYgl4lGHPqVROgrWfnGty6j13JDQnIRRBcYHf6RDJs2eWVSUbY7vubhcGHYiXKSRd6x2MfMWgc76cBJn8jBs7lYQK4qONqy3TQCVC1Yhcu8Afo56e03zxQjs2C6rQ=="
  }
 }
