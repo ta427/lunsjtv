@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "15:51",
+ "roomsUpdated": "16:51",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "15:51",
+ "tickerUpdated": "16:51",
  "ticker": [
   {
    "time": "I dag",
@@ -53,19 +53,15 @@
   },
   {
    "time": "I dag",
+   "text": "Kaldere vær på vei, kan bli snø nyttårsaften"
+  },
+  {
+   "time": "I dag",
+   "text": "Nyttårsværet kan sette fyrverkeriet i fare"
+  },
+  {
+   "time": "I dag",
    "text": "Tour de Ski: tung dag for Klæbo og resten"
-  },
-  {
-   "time": "I dag",
-   "text": "Været avgjør hvor fyrverkeriet sees best i kveld"
-  },
-  {
-   "time": "I dag",
-   "text": "Ung Arsenal-spiller fikk proffkontrakt på bursdagen"
-  },
-  {
-   "time": "I dag",
-   "text": "Nesten hele Kyiv er uten strøm"
   },
   {
    "time": "I dag",
@@ -77,11 +73,15 @@
   },
   {
    "time": "I dag",
-   "text": "Se nyttårsfeiringen verden rundt"
+   "text": "Haaland ga bort julegave fra Beckham"
   },
   {
    "time": "I dag",
-   "text": "Detektiv varslet om Epstein-ranchen, ingen fulgte opp"
+   "text": "Kongens nyttårstale nærmer seg"
+  },
+  {
+   "time": "I dag",
+   "text": "Se nyttårsfeiringen verden rundt"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -129,8 +129,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "g+vSr3rcy8C/Wg24fUE9vQzYkG7g6RxooIbJADEX4LFQKXUYYpdWE+oLfNpO1/PqNQtOiSawStqwbQtGSlyDOWnaqjWiLjepyP/vkqJlKv8XkZeWdn49EnARJ/x3gDmY5MZCzcHiah6X3qlMR9+JGue85DQ6r+4qSCnSnfGFl5wOwHR2BrRqXRpcaxBKOV45U8M609ectqjAWdlFBvgJp23HPpjjUP/woFxgyJSTu8WTNPslX5XkGg1JoCTOwm9sJqAtGYpqUqfvu5ssGOjyV0uWL17RxoiBR+Sh7gVHJEDWWnw/mIELeiJRfjK3QuqXhrRH0Px5BmTJU1YiAo02lQ==",
-  "iv": "diZxpqvnRME20JsV",
-  "ct": "Eh9o8GVsZbulZ2gz9BiDk0xfZkYgl4lGHPqVROgrWfnGty6j13JDQnIRRBcYHf6RDJs2eWVSUbY7vubhcGHYiXKSRd6x2MfMWgc76cBJn8jBs7lYQK4qONqy3TQCVC1Yhcu8Afo56e03zxQjs2C6rQ=="
+  "ek": "sKl2FXcRMkBagVs93AGT12KntP933XwI3acUeK+J4/L7JdFLBgGaKMwOoQ9nOMEw9NdQEd4wei025M+zAF0GeyXUQFvH4iUVY2xiDCCPH74y/fCndXdSjMqyfcX2OtUjgvN4gCajDfsxTcD8uQgwSKiREXV9nqbNrIcKFTcZaLuD+hI7rZfmddKxwsmdcak/69H4RsNnhTrCuHJw3opWoJqiNf2CnZWm2T+drROd4ePWLtDfnWCeyXQLdozVCcYPcHmpX0BNja/Fo0CmKaH7v9ePpiFVhWYjAeENNt3jftOdTnX+/xqysDodbxa9sG6cCH041ESKpxvkYeZgroGoZg==",
+  "iv": "JsBxH1YUp/1kezlM",
+  "ct": "AY7l5PfD+/X3B1xKbvPB/aqAct2cp9fLigEuJv80mvliZCXP7IV+MWWH9SAyI6ToPB2hQ6l0PmbOCgD4xBOFdVqFngpbZiF8bEdRDk6YYVbBANOJBYHiPypJP2f97ZBkMqujjnC4tg0atpfyECwZrg=="
  }
 }
