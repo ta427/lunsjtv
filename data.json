@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "07:57",
+ "roomsUpdated": "08:52",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "07:57",
+ "tickerUpdated": "08:52",
  "ticker": [
   {
    "time": "I dag",
@@ -53,15 +53,7 @@
   },
   {
    "time": "I dag",
-   "text": "Nesten hele Kyiv uten strøm"
-  },
-  {
-   "time": "I dag",
-   "text": "Norsk par sitter fast på Cuba"
-  },
-  {
-   "time": "I dag",
-   "text": "Skiforbundet stiller krav til landslagsdamene"
+   "text": "Norsk par sitter fast på Cuba etter amerikansk angrep"
   },
   {
    "time": "I dag",
@@ -73,7 +65,15 @@
   },
   {
    "time": "I dag",
-   "text": "Ny film om Cliff Booth får omtale"
+   "text": "Medier: Trump vurderer nye angrep mot Iran"
+  },
+  {
+   "time": "I dag",
+   "text": "Nytt norsk tap i ishockey-U20-VM mot Canada"
+  },
+  {
+   "time": "I dag",
+   "text": "Trump viste frem drone brukt til seltelling"
   },
   {
    "time": "I dag",
@@ -125,8 +125,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "jpT66uSz2Jbbdpwyc25IcIfn/e63ccIRWMtaFxIcTv+p6F1DFwIS0eW/remRddNkRBNtWtlGjLXu1aC5SQIsRltx5s3Rp0IwneOxx7rFhbNYz1nRHktM3PhBUq+IDHgGRo+dGA/z/7OUv98UJ2ZFwsi85ppS3cgCS0Z/bsNyKLVSfpombeaE+m1vLxyNfTVRQU6Vqx9iAnavm0iDp26JAb8nBpHY/Z5qOS9oyV1b9z3WDnTd6WhL+MnQHk8z7a2L1cPknxG/wEOZFhWXuonMn/i2FSEKp8a/oa3ZM2z1oIHm2inJPmN0U5DJv7AfS2tI0J6gcvEb0Y1dELbTTX9nRQ==",
-  "iv": "71nT3p4EPDO9vyag",
-  "ct": "VmCpOIGfI31d0GC9VHZ5PpDkTPmAPOgdPVTlC7yquL16fg4UXR/E206Asb5ufyt6H3U2tOosTxEOnhqMHES355UcLJvPuU+pEROGv7vkApcF9jL7HpuzaOquqlzzo3UIztcvZVEpbIkeT/JQkPveUw=="
+  "ek": "CdFp9pDRfMZEe5OP4imUbYcuaedyf8Dl1lkxekjrrncaSBbaetRBglzrSOhyLkhmSmLmvBOHWKdV+J6PofDC1IhONrPdsj0OlU87j6lrc5HrGonZaRBbCNhPXmE3Jdpexyi1dklXzpdQ1MYTViBE45EdRHdxypPeygSqj1C5NIgWHXfsiuC+c2SLuDAmFyzSALkkP4VHVQlOktxXMJxVcKcq0vilJg3SLvFAD03qwRXGWruuLckoM1vTZb/ZURVsh86+Gj3BbHuEdW079LyjgKaAYfi9gvZFHV3Xm3+KhJo+KNTGvZBOW/WV5IRp883qbZoiTT+wBjNOrj9RBiMVEw==",
+  "iv": "FWdA1GYyiBfFDux1",
+  "ct": "SMKUqpjTIU8IoFNVRX1K+4U7qQ7zBSqQX9Ba90fh0/1rmf4+6WR662SuSdn1YknyO1Ni3XTldR/xzMRO5adRgBBZtKHLjoSrYOMbfKc+r8tMlxixKKeCaO2jj4ek27PJ0QDNx6HxyGfRkQNPRa8IBw=="
  }
 }
