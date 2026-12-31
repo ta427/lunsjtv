@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "roomsUpdated": "08:52",
+ "roomsUpdated": "09:50",
  "newsUpdated": "07:57",
  "rooms": [
   {
@@ -45,8 +45,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "08:52",
+ "tickerUpdated": "09:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Norge tapte 1–7 mot Canada i ishockey-U20-VM"
+  },
+  {
+   "time": "I dag",
+   "text": "NTNU har brukt Trumps angrepsdrone til å telle sel"
+  },
   {
    "time": "I dag",
    "text": "Været avgjør hvor fyrverkeriet sees best i kveld"
@@ -125,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "CdFp9pDRfMZEe5OP4imUbYcuaedyf8Dl1lkxekjrrncaSBbaetRBglzrSOhyLkhmSmLmvBOHWKdV+J6PofDC1IhONrPdsj0OlU87j6lrc5HrGonZaRBbCNhPXmE3Jdpexyi1dklXzpdQ1MYTViBE45EdRHdxypPeygSqj1C5NIgWHXfsiuC+c2SLuDAmFyzSALkkP4VHVQlOktxXMJxVcKcq0vilJg3SLvFAD03qwRXGWruuLckoM1vTZb/ZURVsh86+Gj3BbHuEdW079LyjgKaAYfi9gvZFHV3Xm3+KhJo+KNTGvZBOW/WV5IRp883qbZoiTT+wBjNOrj9RBiMVEw==",
-  "iv": "FWdA1GYyiBfFDux1",
-  "ct": "SMKUqpjTIU8IoFNVRX1K+4U7qQ7zBSqQX9Ba90fh0/1rmf4+6WR662SuSdn1YknyO1Ni3XTldR/xzMRO5adRgBBZtKHLjoSrYOMbfKc+r8tMlxixKKeCaO2jj4ek27PJ0QDNx6HxyGfRkQNPRa8IBw=="
+  "ek": "eRWLV6gnoX+aaHFF4JB4cz7J+uru9sA+StFP54xRgPcJ6ihIiCFZv9As16scQLJ6CP9qzOj0MQxIVE5TzigNEYYtTlwPF2rBB5PJ/pc7KWz6ym++4H/G0ZDs3WP8xB5c+uTya6A/3dhj++EOPa6cYa+pzVLstPFGsFaM8AkfoVKpvGhScj1wvpAnpDtPJikfL5D56wB4qp30ZNFG9AsCJCY9hcnAQW6DoVev9ifpw9B6JeTOtFeJK2nlBUg5x8ulyeIBqBX2fuhQZorelIjxJgGVvLwD0y4D6/6hne25Jhzpa3mVjxCnhLUKNf7cNV9J00kUX3eT5TpQXM26QDIOYA==",
+  "iv": "cqjQwphP7RpatMRv",
+  "ct": "6Rhk7hdjheEtzYphUii6pPgkkCi+d/iEDskxXPqmzQK3G3ei2xS0ypOa+h/EYKI5mkt8kqaGGRU6304zbAERHkaDg20S1SNyzKkiyXUrrT1406J2ZRRxJNaZV6Rp1ts0soluW61+o+nePTV44H6qBw=="
  }
 }
