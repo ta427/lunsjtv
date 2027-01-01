@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "roomsUpdated": "16:51",
- "newsUpdated": "07:57",
+ "date": "2027-01-01",
+ "roomsUpdated": "06:55",
+ "newsUpdated": "06:55",
  "rooms": [
   {
    "name": "Langbordet",
@@ -20,52 +20,56 @@
  },
  "news": [
   {
-   "title": "Dette skjer på nyttårsaften",
-   "text": "Finansavisen oppsummerer hva som skjer i markedene og på børsen den siste handelsdagen i året.",
+   "title": "Norgespris 2027 kan sjekkes",
+   "text": "VG melder at du nå kan se hva Norgespris betyr for din husholdning i 2027.",
+   "src": "VG"
+  },
+  {
+   "title": "Nesten 20 milliarder spart",
+   "text": "DN skriver at nordmenn har spart store summer på Norgespris, men snart må ordningen bestilles på nytt.",
+   "src": "DN"
+  },
+  {
+   "title": "Norgespris stiger i 2027",
+   "text": "DN viser til at prisen per kilowattime blir høyere enn i fjor.",
+   "src": "DN"
+  },
+  {
+   "title": "Børsutsikter for 2027",
+   "text": "Finansavisen ser fremover mot det nye børsåret og hva som kan prege Oslo Børs.",
    "src": "Finansavisen"
   },
   {
-   "title": "Velkommen til 2027",
-   "text": "DN-kommentar om hvordan kunstig intelligens kan prege arbeidsmarkedet i det nye året.",
-   "src": "DN"
-  },
-  {
-   "title": "Små bevegelser på Wall Street",
-   "text": "DN melder om rolig handel på Wall Street i den siste handelsuken i året.",
-   "src": "DN"
-  },
-  {
-   "title": "Været på nyttårsaften",
-   "text": "VG har sett på hvor i landet det er best vær for å se nyttårsfyrverkeriet.",
-   "src": "VG"
-  },
-  {
-   "title": "Bytte-bonanza",
-   "text": "VG skriver om at bytteprisene på årets siste dager faller nesten hver dag.",
+   "title": "Nyttårsbarnet er født",
+   "text": "VG melder om årets første baby på Sørlandet sykehus.",
    "src": "VG"
   }
  ],
- "tickerUpdated": "16:51",
+ "tickerUpdated": "06:55",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Snøen laver ned: busser står fast i Oslo sentrum"
+   "text": "Nyttårsbarnet på Sørlandet sykehus er ei jente"
   },
   {
    "time": "I dag",
-   "text": "Kaldere vær på vei, kan bli snø nyttårsaften"
+   "text": "Politiet advarer mot uforsvarlig bruk av fyrverkeri"
   },
   {
    "time": "I dag",
-   "text": "Nyttårsværet kan sette fyrverkeriet i fare"
+   "text": "Nå kan du sjekke Norgespris for 2027"
   },
   {
    "time": "I dag",
-   "text": "Tour de Ski: tung dag for Klæbo og resten"
+   "text": "Kjendisene oppsummerer og tar farvel med 2026"
   },
   {
    "time": "I dag",
-   "text": "NTNU har brukt angrepsdrone til å telle sel"
+   "text": "Tour de Ski: program og sendeskjema på plass"
+  },
+  {
+   "time": "I dag",
+   "text": "Hoppuka starter: se programmet"
   },
   {
    "time": "I dag",
@@ -73,15 +77,11 @@
   },
   {
    "time": "I dag",
-   "text": "Haaland ga bort julegave fra Beckham"
+   "text": "Lovfesting av generell bevæpning for politiet"
   },
   {
    "time": "I dag",
-   "text": "Kongens nyttårstale nærmer seg"
-  },
-  {
-   "time": "I dag",
-   "text": "Se nyttårsfeiringen verden rundt"
+   "text": "Musgrave vil legge opp etter nytt meldesystem"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -129,8 +129,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "sKl2FXcRMkBagVs93AGT12KntP933XwI3acUeK+J4/L7JdFLBgGaKMwOoQ9nOMEw9NdQEd4wei025M+zAF0GeyXUQFvH4iUVY2xiDCCPH74y/fCndXdSjMqyfcX2OtUjgvN4gCajDfsxTcD8uQgwSKiREXV9nqbNrIcKFTcZaLuD+hI7rZfmddKxwsmdcak/69H4RsNnhTrCuHJw3opWoJqiNf2CnZWm2T+drROd4ePWLtDfnWCeyXQLdozVCcYPcHmpX0BNja/Fo0CmKaH7v9ePpiFVhWYjAeENNt3jftOdTnX+/xqysDodbxa9sG6cCH041ESKpxvkYeZgroGoZg==",
-  "iv": "JsBxH1YUp/1kezlM",
-  "ct": "AY7l5PfD+/X3B1xKbvPB/aqAct2cp9fLigEuJv80mvliZCXP7IV+MWWH9SAyI6ToPB2hQ6l0PmbOCgD4xBOFdVqFngpbZiF8bEdRDk6YYVbBANOJBYHiPypJP2f97ZBkMqujjnC4tg0atpfyECwZrg=="
+  "ek": "L0IRTX+xWu23A9INVQbZWf5BmCRu9bY9KuYHW8+pUa4h5twqfSvbKn+bWmzGnn5jjQDmEfdRvmy+DC6BY1FNtxge6J0AfZljBKBCcaQSD4uPCOr1Lwe+YMw07yKV0642jxG97cP6y9KyamyEBFM6lgc6QakghFcaYV9lM6k+tzneHBq36QLlcYoyYQd7LzJ7aauhADRhuSeEaYL2RwsGUn3xvmz91SsW0jt1FhzKxL/QJgStC08yK/gocKHIyj8KrXgp5h1gnm6kaT3J3YmdQYfWCFdz5J+sMxcB4Q/yjxoo/BO5EtyL8FC6fz6/B2Z3xOL3dfSMyuv3/WTCxq7slw==",
+  "iv": "nphYQsboIxCWqtrB",
+  "ct": "tPtsQKqeJpswPZRqadDsaQ87gwoGRPHfaDU3R1pfX2zPysI9RKCZhV5wi3b8jrFoDpCVDoF28fNahD9AlHwLKYISphG3ByXa40KjU84FTq+He0MChH1+barTbstFfQ082Ed4RJ1h1OER7OB+HCKeHw=="
  }
 }
