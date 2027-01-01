@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "07:55",
+ "roomsUpdated": "08:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,8 +45,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "07:55",
+ "tickerUpdated": "08:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Oskar Opstad Vike dropper Tour de Ski"
+  },
+  {
+   "time": "I dag",
+   "text": "Antidoping-regler får Musgrave til å vurdere å legge opp"
+  },
   {
    "time": "I dag",
    "text": "Snøkaos: busser står fast i Oslo sentrum"
@@ -78,14 +86,6 @@
   {
    "time": "I dag",
    "text": "Tour de Ski: program og sendeskjema på plass"
-  },
-  {
-   "time": "I dag",
-   "text": "Ole Rolfsrud tar farvel med NRK-sendingene"
-  },
-  {
-   "time": "I dag",
-   "text": "Lovfesting av generell bevæpning for politiet"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -133,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "ulu96/2HMJm9VxLa36L8TkmyGMItjkoiouXf2t1tS92aBrsP8NSEVmBlIj9MGELohJpo922ic8YuNqIuuiVExqRJnKzQmt4lXUAkybeg8zHXIBYAzuUpTYJxK60JOLxE1+BYWa++np4+et3urHVjBGTQTi2KBTZtgZHAWLKmMtsG8nlzlWSZ+bW6hNTQt1YxL40EIuxApQDHkl3HevAaOB6Y8RVOtnGhc2xR8ExMq0EZ8GzDfoojQjbX1drkGwlM3LMdV87CCRXmaDJ/6TkWuK/ZCeUoHhLOhz4jJxF6CUnAVDeE0U/ymeYsC8rlxyh7X4CobhGaHUeelSl9p2TOPw==",
-  "iv": "/k7HtG0QRbiKjsW7",
-  "ct": "MxQJoN6BAY16PNJMPvGDy6mArG6JaCejcL4odw6rjUOP1m5LP7972Zzb3KVIv5pLbjDjQXYaPHj7UOBwpPjfuWvHYDVZ6hwXychmuywKwoRsf+AhXRS+EJ2EcAXDx+zjDQmzY6dU6DxLIk/bxCB0Yw=="
+  "ek": "hG9Y4ZMtA/frkM31NwAXxlk5IZrlMI5atkGa1TVt7/JMF/281mGHpG1yzVTIP0mIMI5BxYpsoE9dCgulNF5R0eDvNuNh50sL24abTqlg1qhXXPx+xB5qTakDjhCUyyOUe7q8bkbsrjmUWr8AUOFvwKTukqM7vycDRz1N/OuYgxBEtnwY7GyavANhbrj4Su0mD32lvsCw3Na1MWC70dbl4yT81FavO6TarAGkhrkzFGll14S22AWzQK2KS7rNjIyF6FSRdWHKhGyhFUNiRfrUcOx/oECiA1d2cxoi2Z2Xwmq3hp0DsGAoPE8xo6oPLIgx6R7Hd4cFPQuur4ShKYuJqw==",
+  "iv": "Q2s1dVnpwVFE3Q0l",
+  "ct": "h+fA/inc+fUMzUkoTCo9iAyZAuaI4DYn2qgwKAOu/nqOIhmxBo4Y8g7Zm2wAuEqHNBt9uKjcHkd3PZ+5JLqkGhJyLAJyxTR1u1f1M12evSPkSVoQ2HwUJscGaMk4p7MFjLbvFE4AU/rZBzQfO6P6pw=="
  }
 }
