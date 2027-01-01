@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "12:50",
+ "roomsUpdated": "13:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,11 +45,15 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "12:50",
+ "tickerUpdated": "13:50",
  "ticker": [
   {
    "time": "I dag",
-   "text": "Ti personer fikk øyeskader av fyrverkeri, fire alvorlig"
+   "text": "Norgespris 2027: nå kan du sjekke hva det betyr for deg"
+  },
+  {
+   "time": "I dag",
+   "text": "Ung fotballspiller får enda en tung dag etter gule kort"
   },
   {
    "time": "I dag",
@@ -73,10 +77,6 @@
   },
   {
    "time": "I dag",
-   "text": "Brann i parkeringskjeller i Drammen under kontroll"
-  },
-  {
-   "time": "I dag",
    "text": "Oskar Opstad Vike dropper Tour de Ski"
   },
   {
@@ -90,10 +90,6 @@
   {
    "time": "I dag",
    "text": "Norge overtar formannskapet i OSSE"
-  },
-  {
-   "time": "I dag",
-   "text": "Politiet advarer etter uforsvarlig fyrverkeribruk"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +137,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "MeFzHC1MhnEJO8/CfyC9aYVI6EDrAPnWoJHXwvVAJ0hijSQ754EDE1bimzySLD0WRcFABbrGC70uCXbdrId2CeY2OfmznsFylzcoySlwGBCxKoxaoIh4vYvaToT0Qdfjlab7aREb2lgbhAgf8JwJBuBDicL0i/NS/4gPGjE/Jnk3fDQ+u6DCi5LY0Vi7txg8S1CIva5hdd6HBALf8ChzzegADqiDqH1wZAMYJuNf7ndv2f3SV7Ey6Dxc3V4ooKm5JRQdx96G6OWRLsicexXHcejHy6OUGzJyzhSH59TojnGYrSKQljXrIQsqsZteVJhX4mqnArLbdu9DjyxyII0sRg==",
-  "iv": "n5hiQjQ6w89cvn0s",
-  "ct": "CNFqRij0M6NitcjqhT0UhRDs1fOdM7rVLEq4QlDpR0RFXfKfLt9hRUCKky0GWYjkC48qLw63q+XE3BxMmZIEOf/hY0b0ErQ1Eu1qn7XVFQnh/6rEjztWoNrcC2wOPRQ+/DeZLHyE+girdMELvYXOQw=="
+  "ek": "BMJsjLdb9o54ofIvkFP8nX8gXpdOmvrfvarhbw+zpuECdGi4uB4FaoBVY/h7JpUwcRVayVDeZEkvUX+2O7ZqULEmI9IdrXCYjQSSXZq7UkySqAn3J4GmMHuqW3M6j8iub1PM7IpP6o1Tco59V0Jx1cbykieDcydqJhlv9YX4JdHBrutQ29+VIXc4zckGvXak4wKZhNs06Ukd8ubdsPsXuR8k5P0vHuVlAMLd9CdGslL2UIP3KJU2+ST009YP8CB/hQ8ynEisCZ6ISAs/IWKfTxS8/UMEcK8hWFvp+GWbRd/QF1KKKxEyjayxfGeByJdE64JzkTdDL51NjExQ5bvjzg==",
+  "iv": "eriGSNmG5yE2Reqq",
+  "ct": "v68Kl/Y4HVvISwAYoKdEtM6/2E5L6ZEAHOxIILo2FbRpFQ0s+CVdLuKAz8Yfb20XoW0OH3XAwCzO1HIwjZLjon8u8Ma6AdcZpLixlYVdlTEQuEnI2B02MMnQu1nJUqugx2UVIk0i21kvTw2IMBlXIQ=="
  }
 }
