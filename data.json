@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "10:50",
+ "roomsUpdated": "11:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,8 +45,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "10:50",
+ "tickerUpdated": "11:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Trump ble advart om mulige cubanske droner mot Mar-a-Lago"
+  },
+  {
+   "time": "I dag",
+   "text": "Lovfesting: væpnet politi blir hovedregel"
+  },
   {
    "time": "I dag",
    "text": "Ole Rolfsrud slutter i NRK etter 23 år"
@@ -86,14 +94,6 @@
   {
    "time": "I dag",
    "text": "Nå kan du sjekke Norgespris for 2027"
-  },
-  {
-   "time": "I dag",
-   "text": "Kjendisene tar farvel med 2026"
-  },
-  {
-   "time": "I dag",
-   "text": "Tour de Ski: program og sendeskjema på plass"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "TrUxxUTIjjI86VsH2JY30rdbz2fT9v1aNrAFLNCe8+x7DKwDdATwjbmaYvSIqj6E7Rbcis9oEpg41RgHaAI4c23nldh9tcM2U7UHWWfbgCNq0AhcLEeXe00V5auBrfQehaQXsCS9W1+bvcPtn5bXW1r+SbsTAl8C+iB26qwORpPtHEQvHbJnDa4GCw+b938xZ/hxrtvhfPHidl+xIXLMHAOFxPKM13TN5naQKGz1nzatRceY1vhWNJ286nEnb+tQncVfus62RcBNKfj7gX6QAxTyY0d4e3rzQyb3aZAnFOB+BL9QFZf8u60ijWjbDLYJPD4E5OS35ctcdJ9eWYBm4A==",
-  "iv": "7cN4i6WIsm7ncMCl",
-  "ct": "sEeWQXW3xsIfa38xRxIbMEMP5U2Flg1qw6ScsqvZeX7ryngBlINllMSG+9iT0clLbN3Z+vwFT/zFGGH11jj9EtDEF5U7K90qjJVMP1dQnvMQVENpT5xxgL3PYAFpDzaT21h2j5JUXJrSFkoCJg6dKw=="
+  "ek": "JL/PYaLE29SM8ATWUr2KhaIZKfZZqm6z95ZFHSmFpYPIzjNmhwRrKGv2+6Qt3Okd8ROKiDloMUtlfb/sTvcq8DEPcI6+UZdT7aIrr0WLy/t5SpAIytxp6JhkZUOKIlWOIdaA9qWldLsPyB2fL3lMRz3FcDN7QO6FccP2SS/UI3FiSp+kagouZdn/d7eFwYrVK/DrSLBmCg1RqDqVkau1qGirb3uzo9jhvFdgmBeYQQSyeWQA9R8ZTNbq6mEr9R7TgL4rAH8piv29JSyL+KeYMNB9Bp3aqN4mQ1OvxNirMeXgwiTv7pxumDbBWu30Qnmb4YKMWEa8Prue1pvWYg4EFw==",
+  "iv": "NEiSOvaod6eHqhh/",
+  "ct": "8l8Y0rw8NlwBKfypFtTO7FxzK38EsVLR3FpkamPkP4tP9Ol50QMtPwN6Fer3hyO1zygwyxiciDEaymQ/cT+w6zyHYe9kA3+WvXq1zGRb3+ujukzrz0fFKMp+GdGStwcMpJmftwzjYFproUgX+yXILw=="
  }
 }
