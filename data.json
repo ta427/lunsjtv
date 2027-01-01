@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "09:50",
+ "roomsUpdated": "10:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,8 +45,16 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "08:50",
+ "tickerUpdated": "10:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Ole Rolfsrud slutter i NRK etter 23 år"
+  },
+  {
+   "time": "I dag",
+   "text": "Brann i parkeringskjeller i Drammen under kontroll"
+  },
   {
    "time": "I dag",
    "text": "Oskar Opstad Vike dropper Tour de Ski"
@@ -133,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "rnTgwZIHG5uFmgSwmABuv9uYWgniP6nTa7a0siB/TF+l2kIx8wH2WvbGXhebzyHcbwqPVMIOdJQ/MD/sbSdVP24Yy1Tu80r1fSyji0athgohNd8kydZJooxiHScr5WHbSjU2kUIYaCVHeietD5teBk4YsTiyQ6M9JQi+8GKlXgRYK3a1mhVbAJz4tsZCtwwvDfcZl4Zo9Abd+M/hKo6/NGyL+b/EzGO34V/hb4D33npop/CBakzyZbOU72xXm0BqweagkDf6zcjLsrd9oIdfRxc74rs/Y6RwXljJb3oqcqjz89JtxKbjK/SaBIQMtbEHkUzpK5s3ZOo4z6aQ5beadQ==",
-  "iv": "aGYJoeoPQ2EAK80I",
-  "ct": "V6TEHzShb0q5dXdep2RXjBuM3YNyKzpA7LAhZ3joFvSTQTIRt/u3UnwEPH8Gnqw/kkr51qWMLId1SxB6VsH1HAdUmle6JqpeKt5QhjMSbeojmATBmCwoTSVIPv+lfqXejbCZuG2I/cQJ+vdaitiVtQ=="
+  "ek": "TrUxxUTIjjI86VsH2JY30rdbz2fT9v1aNrAFLNCe8+x7DKwDdATwjbmaYvSIqj6E7Rbcis9oEpg41RgHaAI4c23nldh9tcM2U7UHWWfbgCNq0AhcLEeXe00V5auBrfQehaQXsCS9W1+bvcPtn5bXW1r+SbsTAl8C+iB26qwORpPtHEQvHbJnDa4GCw+b938xZ/hxrtvhfPHidl+xIXLMHAOFxPKM13TN5naQKGz1nzatRceY1vhWNJ286nEnb+tQncVfus62RcBNKfj7gX6QAxTyY0d4e3rzQyb3aZAnFOB+BL9QFZf8u60ijWjbDLYJPD4E5OS35ctcdJ9eWYBm4A==",
+  "iv": "7cN4i6WIsm7ncMCl",
+  "ct": "sEeWQXW3xsIfa38xRxIbMEMP5U2Flg1qw6ScsqvZeX7ryngBlINllMSG+9iT0clLbN3Z+vwFT/zFGGH11jj9EtDEF5U7K90qjJVMP1dQnvMQVENpT5xxgL3PYAFpDzaT21h2j5JUXJrSFkoCJg6dKw=="
  }
 }
