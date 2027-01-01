@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "14:50",
+ "roomsUpdated": "15:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,7 +45,7 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "14:50",
+ "tickerUpdated": "15:50",
  "ticker": [
   {
    "time": "I dag",
@@ -53,7 +53,19 @@
   },
   {
    "time": "I dag",
-   "text": "Ung fotballspiller får enda en tung dag etter gule kort"
+   "text": "Nyttårsbarnet på Sørlandet sykehus er ei jente"
+  },
+  {
+   "time": "I dag",
+   "text": "Britenes livslange tobakkssalgsforbud har startet"
+  },
+  {
+   "time": "I dag",
+   "text": "Norske håp sjanseløse i vindfull Tour de Ski-prolog"
+  },
+  {
+   "time": "I dag",
+   "text": "Fiasko for Lindvik i Innsbruck"
   },
   {
    "time": "I dag",
@@ -65,10 +77,6 @@
   },
   {
    "time": "I dag",
-   "text": "Trump ble advart om mulige cubanske droner mot Mar-a-Lago"
-  },
-  {
-   "time": "I dag",
    "text": "Lovfesting: væpnet politi blir hovedregel"
   },
   {
@@ -77,19 +85,7 @@
   },
   {
    "time": "I dag",
-   "text": "Oskar Opstad Vike dropper Tour de Ski"
-  },
-  {
-   "time": "I dag",
    "text": "Antidoping-regler får Musgrave til å vurdere å legge opp"
-  },
-  {
-   "time": "I dag",
-   "text": "Snøkaos: busser står fast i Oslo sentrum"
-  },
-  {
-   "time": "I dag",
-   "text": "Norge overtar formannskapet i OSSE"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -137,8 +133,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "Sqj812ZTeKFvlJy5kzzZlhYv++XJP/Et8NeVPFRLtEoXy4IUq5Dd1YLxAt3OKEFuDZO+tdMH6aUvJaozDrpyxMRpr4hvZzdMQSTZYH4eXymgT/9PdLO0vPmzrP4ef2LK5cHJEZet5fYGOMK/vquMuCTe/aGDoyehO6DJnuipuCqOaiGZLssECMsZk4GCXAv0VWK+CPsvb0fZT9I/XPugNexc0py2JGNu9bG8TqAysIhayhupdJifbcjJiJ5nfEfyaF1KalrOcRUY4vyGRgKFWaDUG/E01B9e56CORZA442d9UayZhdKaY5SMsKXEn+ujiOE2MyHdcsX2JtrukDFyuA==",
-  "iv": "/TJgccgbpRFE5GOv",
-  "ct": "9h/8cysmgZu35EGOVTFPelK20/QdlyIyQkKyJc0jQJ+1HBv3nOP2+DDl83vLIO7wOKoi667vK6q8ST/xMAJRriXBu9cOKvHnKJhWF/AO+RA+elUmkVXDAOhucTxAJhIwnTd6ybJf0ErUwvwqA4Kt0Q=="
+  "ek": "iuSzuPelzt59mYQG0pGpdagSoS9qYNUq7iSzXD5Hn70cWKVcUNfvAXCSx0VjZdX4vZf5/6R3jsgEe++pe1cMO2nwOJBHE8wVGZNP7qsSQ2JulqOFiLWmsmuEvGTb+fDP9u5cvReDtw5m38T7DaHwYxpRSDVAnHgC5cPhVbNX30/D2D4WyMWz/n005QZU+8ry+gf+O8K1qEjEK4bVi5DFj2NcYpRcsaAz8UU3eYjbSWtN3UUdKjHTFcktb+rUTWFB8yhfWfJP0OsqBZefD5uUjFPZSlGRUdWkqyY2jA81h4s/sqvqSPOahQQJmTnWaEmxd3wAeM8GjzU98+QPNwQxQA==",
+  "iv": "d3h9RH3AzqSGePZ6",
+  "ct": "az7JwgxNAC5iI3dqNy7n6VzkoEY5MhIBpAlGpbCmtHOcwhVoSB/CEsWPnKTmYpKUNOTPP9wbB9e3IUXEV6AwJmX+KPpXOp7Ul0SvxVOh2GjEfGotqkiVKbnrx0d3Vv8JKPjGLoQZD69k3xo+AyFVqQ=="
  }
 }
