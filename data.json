@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "roomsUpdated": "11:50",
+ "roomsUpdated": "12:50",
  "newsUpdated": "06:55",
  "rooms": [
   {
@@ -45,8 +45,20 @@
    "src": "VG"
   }
  ],
- "tickerUpdated": "11:50",
+ "tickerUpdated": "12:50",
  "ticker": [
+  {
+   "time": "I dag",
+   "text": "Ti personer fikk øyeskader av fyrverkeri, fire alvorlig"
+  },
+  {
+   "time": "I dag",
+   "text": "Få ekstra fridager i 2027, viser kalenderen"
+  },
+  {
+   "time": "I dag",
+   "text": "KI-topp spår dramatisk 2027"
+  },
   {
    "time": "I dag",
    "text": "Trump ble advart om mulige cubanske droner mot Mar-a-Lago"
@@ -82,18 +94,6 @@
   {
    "time": "I dag",
    "text": "Politiet advarer etter uforsvarlig fyrverkeribruk"
-  },
-  {
-   "time": "I dag",
-   "text": "Se bildene: slik feiret verden nyttår"
-  },
-  {
-   "time": "I dag",
-   "text": "Nyttårsbarnet på Sørlandet sykehus er ei jente"
-  },
-  {
-   "time": "I dag",
-   "text": "Nå kan du sjekke Norgespris for 2027"
   }
  ],
  "fagUpdated": "29.12 kl. 08:12",
@@ -141,8 +141,8 @@
  ],
  "roomsEnc": {
   "v": 1,
-  "ek": "JL/PYaLE29SM8ATWUr2KhaIZKfZZqm6z95ZFHSmFpYPIzjNmhwRrKGv2+6Qt3Okd8ROKiDloMUtlfb/sTvcq8DEPcI6+UZdT7aIrr0WLy/t5SpAIytxp6JhkZUOKIlWOIdaA9qWldLsPyB2fL3lMRz3FcDN7QO6FccP2SS/UI3FiSp+kagouZdn/d7eFwYrVK/DrSLBmCg1RqDqVkau1qGirb3uzo9jhvFdgmBeYQQSyeWQA9R8ZTNbq6mEr9R7TgL4rAH8piv29JSyL+KeYMNB9Bp3aqN4mQ1OvxNirMeXgwiTv7pxumDbBWu30Qnmb4YKMWEa8Prue1pvWYg4EFw==",
-  "iv": "NEiSOvaod6eHqhh/",
-  "ct": "8l8Y0rw8NlwBKfypFtTO7FxzK38EsVLR3FpkamPkP4tP9Ol50QMtPwN6Fer3hyO1zygwyxiciDEaymQ/cT+w6zyHYe9kA3+WvXq1zGRb3+ujukzrz0fFKMp+GdGStwcMpJmftwzjYFproUgX+yXILw=="
+  "ek": "MeFzHC1MhnEJO8/CfyC9aYVI6EDrAPnWoJHXwvVAJ0hijSQ754EDE1bimzySLD0WRcFABbrGC70uCXbdrId2CeY2OfmznsFylzcoySlwGBCxKoxaoIh4vYvaToT0Qdfjlab7aREb2lgbhAgf8JwJBuBDicL0i/NS/4gPGjE/Jnk3fDQ+u6DCi5LY0Vi7txg8S1CIva5hdd6HBALf8ChzzegADqiDqH1wZAMYJuNf7ndv2f3SV7Ey6Dxc3V4ooKm5JRQdx96G6OWRLsicexXHcejHy6OUGzJyzhSH59TojnGYrSKQljXrIQsqsZteVJhX4mqnArLbdu9DjyxyII0sRg==",
+  "iv": "n5hiQjQ6w89cvn0s",
+  "ct": "CNFqRij0M6NitcjqhT0UhRDs1fOdM7rVLEq4QlDpR0RFXfKfLt9hRUCKky0GWYjkC48qLw63q+XE3BxMmZIEOf/hY0b0ErQ1Eu1qn7XVFQnh/6rEjztWoNrcC2wOPRQ+/DeZLHyE+girdMELvYXOQw=="
  }
 }
